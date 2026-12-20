@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete my account | BricksMela</title>
+<meta name="description" content="Delete your BricksMela account and personal data.">
+<link rel="canonical" href="https://bricksmela.com/delete-account">
+<meta property="og:title" content="Delete my account | BricksMela">
+<meta property="og:image" content="https://bricksmela.com/assets/og-image-1200x630.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<meta name="bm-turnstile-site-key" content="">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" defer></script>
+<script src="/config.js" defer></script>
+<script src="/site.js" defer></script>
+</head>
+<body>
+<header><img src="/assets/logo.svg" alt=""><a href="/">BricksMela</a></header>
+<main>
+<h1>Delete my account</h1>
+<p>You can delete your BricksMela account here or in the app (Account, Privacy, Delete account).</p>
+<ul>
+<li>Auto-renew is cancelled. No refund is given for an active plan.</li>
+<li>Your listings and photos are deleted.</li>
+<li>Your personal data is deleted or anonymised within 30 days.</li>
+<li>Payment, invoice, declaration and audit records are kept only as long as the law requires.</li>
+</ul>
+<form id="deletion-form" class="card" novalidate>
+<label for="email">Email address of your account</label>
+<input id="email" name="email" type="email" autocomplete="email" required>
+<div id="code-row" hidden>
+<label for="code">6-digit code from your email</label>
+<input id="code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6">
+</div>
+<div id="turnstile" class="spaced"></div>
+<button type="submit">Email me a code</button>
+</form>
+<p id="message" class="notice" role="status" hidden></p>
+</main>
+<footer>
+<p><a href="/terms">Terms of use</a> &middot; <a href="/privacy">Privacy notice</a> &middot; <a href="/refund">Refund policy</a> &middot; <a href="/grievance">Grievance officer</a> &middot; <a href="/delete-account">Delete account</a></p>
+<p>Powered by ORBELYON TECHNOLOGIES.</p>
+<p class="credit">PIN code data: Department of Posts, Government of India, from the <a href="https://www.data.gov.in" rel="noopener">Open Government Data Platform India</a> (Government Open Data Licence - India).</p>
+</footer>
+</body>
+</html>

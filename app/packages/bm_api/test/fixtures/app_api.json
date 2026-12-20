@@ -1,0 +1,1847 @@
+{
+  "GET /catalog/amenities": {
+    "amenities": [
+      {
+        "code": "ac",
+        "label": "Air conditioning"
+      },
+      {
+        "code": "wifi",
+        "label": "Wi-Fi"
+      },
+      {
+        "code": "lift",
+        "label": "Lift"
+      },
+      {
+        "code": "powerBackup",
+        "label": "Power backup"
+      },
+      {
+        "code": "bikeParking",
+        "label": "Bike parking"
+      },
+      {
+        "code": "carParking",
+        "label": "Car parking"
+      },
+      {
+        "code": "gasPipeline",
+        "label": "Gas pipeline"
+      },
+      {
+        "code": "gated",
+        "label": "Gated / security"
+      },
+      {
+        "code": "cctv",
+        "label": "CCTV"
+      },
+      {
+        "code": "waterPurifier",
+        "label": "Water purifier"
+      },
+      {
+        "code": "washingMachine",
+        "label": "Washing machine"
+      },
+      {
+        "code": "geyser",
+        "label": "Geyser"
+      },
+      {
+        "code": "housekeeping",
+        "label": "Housekeeping"
+      },
+      {
+        "code": "laundry",
+        "label": "Laundry"
+      },
+      {
+        "code": "gym",
+        "label": "Gym"
+      }
+    ],
+    "furnishingItems": [
+      {
+        "code": "bed",
+        "label": "Bed"
+      },
+      {
+        "code": "wardrobe",
+        "label": "Wardrobe"
+      },
+      {
+        "code": "diningTable",
+        "label": "Dining table"
+      },
+      {
+        "code": "modularKitchen",
+        "label": "Modular kitchen"
+      },
+      {
+        "code": "sofa",
+        "label": "Sofa"
+      },
+      {
+        "code": "fridge",
+        "label": "Fridge"
+      },
+      {
+        "code": "tv",
+        "label": "TV"
+      },
+      {
+        "code": "curtains",
+        "label": "Curtains"
+      },
+      {
+        "code": "storage",
+        "label": "Storage"
+      },
+      {
+        "code": "studyTable",
+        "label": "Study table"
+      }
+    ]
+  },
+  "GET /config": {
+    "fairUse": {
+      "detailViews": 300,
+      "showNumber": 40,
+      "tags": 20
+    },
+    "features": {
+      "boost": false,
+      "compare": true,
+      "ekyc": false,
+      "favourites": true,
+      "googleSignIn": true,
+      "honestSignals": true,
+      "priceInsight": true,
+      "promoCodes": true,
+      "reviews": true,
+      "roommateListings": true,
+      "savedSearchAlerts": true,
+      "smsOtp": false,
+      "tag": true,
+      "voiceSearch": true
+    },
+    "forceUpdate": false,
+    "grievanceOfficerEmail": "",
+    "grievanceOfficerName": "",
+    "gstRateBasisPoints": 1800,
+    "maintenanceMessage": null,
+    "maxPhotosPerListing": 10,
+    "minAppVersion": "",
+    "pausedRetentionDays": 7,
+    "supportEmail": "support@bricksmela.com"
+  },
+  "GET /help/faq": {
+    "items": [
+      {
+        "id": "01a29261-815d-77b7-a838-ae589271cd95",
+        "category": "payments",
+        "question": "How do refunds work?",
+        "answer": "Refunds go back to the original payment method."
+      }
+    ]
+  },
+  "GET /legal/terms": {
+    "publishedAt": "2026-11-02T11:02:12+05:30",
+    "sections": [
+      {
+        "body": "Renting only.",
+        "heading": "1. Use"
+      }
+    ],
+    "title": "Terms of use",
+    "type": "terms",
+    "version": 1
+  },
+  "GET /listings/search": {
+    "items": [
+      {
+        "id": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+        "name": "Lake View Residency",
+        "category": "flat",
+        "publisherRole": "owner",
+        "city": "Kolkata",
+        "coverUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp",
+        "coverThumbUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp",
+        "coverBlurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+        "rentPaise": 1800000,
+        "rentIsFrom": false,
+        "ratingAvg": 0,
+        "ratingCount": 0,
+        "lockedPhotoCount": 0,
+        "featured": false
+      }
+    ],
+    "total": 1,
+    "nextCursor": null,
+    "typicalRent": null,
+    "nearbyLocalities": []
+  },
+  "GET /listings/search/count": {
+    "total": 1
+  },
+  "GET /listings/{id}": {
+    "access": "full",
+    "listing": {
+      "preview": {
+        "id": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+        "name": "Lake View Residency",
+        "category": "flat",
+        "publisherRole": "owner",
+        "city": "Kolkata",
+        "coverUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp",
+        "coverThumbUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp",
+        "coverBlurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+        "rentPaise": 1800000,
+        "rentIsFrom": false,
+        "ratingAvg": 0,
+        "ratingCount": 0,
+        "lockedPhotoCount": 0,
+        "featured": false
+      },
+      "content": {
+        "category": "flat",
+        "name": "Lake View Residency",
+        "address": {
+          "fullAddress": "12 Lake Road, Block AB",
+          "pincode": "700091",
+          "locality": "Salt Lake",
+          "city": "Kolkata",
+          "district": "",
+          "state": "West Bengal",
+          "street": "",
+          "landmark": "Near City Centre",
+          "floorLabel": "",
+          "directions": "",
+          "hasExactGps": false,
+          "showFullAddress": true
+        },
+        "keyword": "Salt Lake",
+        "aliases": [
+          "Bidhannagar"
+        ],
+        "nearby": null,
+        "photos": [
+          {
+            "id": "01a29261-7ce5-77c6-aec0-f4ca853e1954",
+            "label": "mainRoom",
+            "roomOptionId": null,
+            "isCover": true,
+            "url": "https://r2.test/private/photos/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp?signed=get",
+            "thumbUrl": "https://r2.test/private/photos/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp?signed=get",
+            "blurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+            "bytes": 22680
+          }
+        ],
+        "specs": {
+          "bhk": "bhk2",
+          "livingRooms": null,
+          "washrooms": null,
+          "areaSqft": 950,
+          "floor": null,
+          "totalFloors": null,
+          "propertyAgeYears": null,
+          "capacity": null,
+          "facing": ""
+        },
+        "roomOptions": null,
+        "furnishing": "semiFurnished",
+        "furnishingItems": [],
+        "amenities": [
+          "lift",
+          "wifi"
+        ],
+        "food": {
+          "availability": null,
+          "meals": [],
+          "diet": null,
+          "extraCostPaise": null
+        },
+        "rent": {
+          "rentPaise": 1800000,
+          "depositPaise": 3600000,
+          "depositTerms": "",
+          "advanceRentMonths": 1,
+          "firstMonthAtMoveIn": null,
+          "maintenanceIncluded": null,
+          "maintenancePaise": null,
+          "electricityIncluded": false,
+          "electricityNote": "",
+          "waterNote": "",
+          "oneTimeChargesPaise": 0,
+          "negotiable": null,
+          "brokeragePaise": null,
+          "brokerageNote": ""
+        },
+        "rules": {
+          "whoCanStay": [
+            "family",
+            "workingProfessionals"
+          ],
+          "gender": null,
+          "unmarriedCouples": null,
+          "visitors": null,
+          "overnightGuests": null,
+          "smoking": null,
+          "alcohol": null,
+          "pets": true,
+          "nonVegCooking": null,
+          "ownerOnPremises": null,
+          "otherRules": ""
+        },
+        "gate": {
+          "access24h": true,
+          "opensAtMinutes": null,
+          "closesAtMinutes": null,
+          "notes": ""
+        },
+        "terms": {
+          "availableFrom": "2026-11-04T04:30:00Z",
+          "agreementMonths": 11,
+          "lockInMonths": null,
+          "noticeDays": null,
+          "callWindow": "10 am to 7 pm"
+        },
+        "description": "Bright two-bedroom flat. Call for a visit."
+      },
+      "signals": {
+        "publishedAt": "2026-11-02T11:01:10+05:30",
+        "updatedAt": "2026-11-02T10:00:10+05:30",
+        "viewedToday": null,
+        "savedBy": null,
+        "belowTypicalRent": false,
+        "recentlyConfirmed": true
+      },
+      "publisher": {
+        "displayName": "Sunil G.",
+        "role": "owner",
+        "memberSince": "2026-11-01T00:00:00Z",
+        "whatsappVerified": true,
+        "idVerified": false
+      },
+      "moveInCost": {
+        "items": {
+          "advanceRent": 1800000,
+          "deposit": 3600000
+        },
+        "notStated": []
+      },
+      "strengthPct": 27,
+      "reviews": [],
+      "alsoListedBy": [],
+      "locationExact": false,
+      "distanceKm": null,
+      "myTag": null,
+      "myReview": null,
+      "viewerIsPublisher": false
+    }
+  },
+  "GET /listings/{id} (preview)": {
+    "access": "preview",
+    "preview": {
+      "id": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+      "name": "Lake View Residency",
+      "category": "flat",
+      "publisherRole": "owner",
+      "city": "Kolkata",
+      "coverUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp",
+      "coverThumbUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp",
+      "coverBlurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+      "rentPaise": 1800000,
+      "rentIsFrom": false,
+      "ratingAvg": 0,
+      "ratingCount": 0,
+      "lockedPhotoCount": 0,
+      "featured": false
+    }
+  },
+  "GET /locations/pincodes/700091": {
+    "pincode": "700091",
+    "city": "Kolkata",
+    "district": "North 24 Parganas",
+    "state": "West Bengal",
+    "localities": [
+      "Salt Lake",
+      "Salt Lake Sector-1"
+    ]
+  },
+  "GET /locations/regions": {
+    "primeCities": [
+      {
+        "id": "city:01936b2f-0000-7000-8000-00000000c001",
+        "name": "Kolkata",
+        "kind": "city",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": null
+      }
+    ],
+    "states": [
+      {
+        "id": "state:andaman-and-nicobar-islands",
+        "name": "Andaman and Nicobar Islands",
+        "kind": "state",
+        "city": "",
+        "state": "Andaman and Nicobar Islands",
+        "pincode": null
+      },
+      {
+        "id": "state:andhra-pradesh",
+        "name": "Andhra Pradesh",
+        "kind": "state",
+        "city": "",
+        "state": "Andhra Pradesh",
+        "pincode": null
+      },
+      {
+        "id": "state:arunachal-pradesh",
+        "name": "Arunachal Pradesh",
+        "kind": "state",
+        "city": "",
+        "state": "Arunachal Pradesh",
+        "pincode": null
+      },
+      {
+        "id": "state:assam",
+        "name": "Assam",
+        "kind": "state",
+        "city": "",
+        "state": "Assam",
+        "pincode": null
+      },
+      {
+        "id": "state:bihar",
+        "name": "Bihar",
+        "kind": "state",
+        "city": "",
+        "state": "Bihar",
+        "pincode": null
+      },
+      {
+        "id": "state:chandigarh",
+        "name": "Chandigarh",
+        "kind": "state",
+        "city": "",
+        "state": "Chandigarh",
+        "pincode": null
+      },
+      {
+        "id": "state:chhattisgarh",
+        "name": "Chhattisgarh",
+        "kind": "state",
+        "city": "",
+        "state": "Chhattisgarh",
+        "pincode": null
+      },
+      {
+        "id": "state:dadra-and-nagar-haveli-and-daman-and-diu",
+        "name": "Dadra and Nagar Haveli and Daman and Diu",
+        "kind": "state",
+        "city": "",
+        "state": "Dadra and Nagar Haveli and Daman and Diu",
+        "pincode": null
+      },
+      {
+        "id": "state:delhi",
+        "name": "Delhi",
+        "kind": "state",
+        "city": "",
+        "state": "Delhi",
+        "pincode": null
+      },
+      {
+        "id": "state:goa",
+        "name": "Goa",
+        "kind": "state",
+        "city": "",
+        "state": "Goa",
+        "pincode": null
+      },
+      {
+        "id": "state:gujarat",
+        "name": "Gujarat",
+        "kind": "state",
+        "city": "",
+        "state": "Gujarat",
+        "pincode": null
+      },
+      {
+        "id": "state:haryana",
+        "name": "Haryana",
+        "kind": "state",
+        "city": "",
+        "state": "Haryana",
+        "pincode": null
+      },
+      {
+        "id": "state:himachal-pradesh",
+        "name": "Himachal Pradesh",
+        "kind": "state",
+        "city": "",
+        "state": "Himachal Pradesh",
+        "pincode": null
+      },
+      {
+        "id": "state:jammu-and-kashmir",
+        "name": "Jammu and Kashmir",
+        "kind": "state",
+        "city": "",
+        "state": "Jammu and Kashmir",
+        "pincode": null
+      },
+      {
+        "id": "state:jharkhand",
+        "name": "Jharkhand",
+        "kind": "state",
+        "city": "",
+        "state": "Jharkhand",
+        "pincode": null
+      },
+      {
+        "id": "state:karnataka",
+        "name": "Karnataka",
+        "kind": "state",
+        "city": "",
+        "state": "Karnataka",
+        "pincode": null
+      },
+      {
+        "id": "state:kerala",
+        "name": "Kerala",
+        "kind": "state",
+        "city": "",
+        "state": "Kerala",
+        "pincode": null
+      },
+      {
+        "id": "state:ladakh",
+        "name": "Ladakh",
+        "kind": "state",
+        "city": "",
+        "state": "Ladakh",
+        "pincode": null
+      },
+      {
+        "id": "state:lakshadweep",
+        "name": "Lakshadweep",
+        "kind": "state",
+        "city": "",
+        "state": "Lakshadweep",
+        "pincode": null
+      },
+      {
+        "id": "state:madhya-pradesh",
+        "name": "Madhya Pradesh",
+        "kind": "state",
+        "city": "",
+        "state": "Madhya Pradesh",
+        "pincode": null
+      },
+      {
+        "id": "state:maharashtra",
+        "name": "Maharashtra",
+        "kind": "state",
+        "city": "",
+        "state": "Maharashtra",
+        "pincode": null
+      },
+      {
+        "id": "state:manipur",
+        "name": "Manipur",
+        "kind": "state",
+        "city": "",
+        "state": "Manipur",
+        "pincode": null
+      },
+      {
+        "id": "state:meghalaya",
+        "name": "Meghalaya",
+        "kind": "state",
+        "city": "",
+        "state": "Meghalaya",
+        "pincode": null
+      },
+      {
+        "id": "state:mizoram",
+        "name": "Mizoram",
+        "kind": "state",
+        "city": "",
+        "state": "Mizoram",
+        "pincode": null
+      },
+      {
+        "id": "state:nagaland",
+        "name": "Nagaland",
+        "kind": "state",
+        "city": "",
+        "state": "Nagaland",
+        "pincode": null
+      },
+      {
+        "id": "state:odisha",
+        "name": "Odisha",
+        "kind": "state",
+        "city": "",
+        "state": "Odisha",
+        "pincode": null
+      },
+      {
+        "id": "state:puducherry",
+        "name": "Puducherry",
+        "kind": "state",
+        "city": "",
+        "state": "Puducherry",
+        "pincode": null
+      },
+      {
+        "id": "state:punjab",
+        "name": "Punjab",
+        "kind": "state",
+        "city": "",
+        "state": "Punjab",
+        "pincode": null
+      },
+      {
+        "id": "state:rajasthan",
+        "name": "Rajasthan",
+        "kind": "state",
+        "city": "",
+        "state": "Rajasthan",
+        "pincode": null
+      },
+      {
+        "id": "state:sikkim",
+        "name": "Sikkim",
+        "kind": "state",
+        "city": "",
+        "state": "Sikkim",
+        "pincode": null
+      },
+      {
+        "id": "state:tamil-nadu",
+        "name": "Tamil Nadu",
+        "kind": "state",
+        "city": "",
+        "state": "Tamil Nadu",
+        "pincode": null
+      },
+      {
+        "id": "state:telangana",
+        "name": "Telangana",
+        "kind": "state",
+        "city": "",
+        "state": "Telangana",
+        "pincode": null
+      },
+      {
+        "id": "state:tripura",
+        "name": "Tripura",
+        "kind": "state",
+        "city": "",
+        "state": "Tripura",
+        "pincode": null
+      },
+      {
+        "id": "state:uttar-pradesh",
+        "name": "Uttar Pradesh",
+        "kind": "state",
+        "city": "",
+        "state": "Uttar Pradesh",
+        "pincode": null
+      },
+      {
+        "id": "state:uttarakhand",
+        "name": "Uttarakhand",
+        "kind": "state",
+        "city": "",
+        "state": "Uttarakhand",
+        "pincode": null
+      },
+      {
+        "id": "state:west-bengal",
+        "name": "West Bengal",
+        "kind": "state",
+        "city": "",
+        "state": "West Bengal",
+        "pincode": null
+      }
+    ]
+  },
+  "GET /locations/suggest": {
+    "items": [
+      {
+        "id": "loc:01936b2f-0000-7000-8000-00000000a001",
+        "name": "Salt Lake",
+        "kind": "locality",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": "700091"
+      },
+      {
+        "id": "po:700091:salt-lake-sector-1",
+        "name": "Salt Lake Sector-1",
+        "kind": "area",
+        "city": "North 24 Parganas",
+        "state": "West Bengal",
+        "pincode": "700091"
+      }
+    ]
+  },
+  "GET /me": {
+    "id": "01a29261-7e90-7640-86ed-80fa2b0f2472",
+    "role": "tenant",
+    "email": "tina@example.com",
+    "fullName": "Tina Paul",
+    "createdAt": "2026-11-02T11:01:10+05:30",
+    "status": "active",
+    "whatsappNumber": "9123456780",
+    "whatsappVerified": true,
+    "callingNumber": null,
+    "idVerified": false,
+    "promoConsent": false,
+    "hasPassword": false,
+    "suspensionReason": null,
+    "suspendedUntil": null,
+    "pendingLegalVersion": null
+  },
+  "GET /me/compare": {
+    "items": [
+      {
+        "preview": {
+          "id": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+          "name": "Lake View Residency",
+          "category": "flat",
+          "publisherRole": "owner",
+          "city": "Kolkata",
+          "coverUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp",
+          "coverThumbUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp",
+          "coverBlurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+          "rentPaise": 1800000,
+          "rentIsFrom": false,
+          "ratingAvg": 0,
+          "ratingCount": 0,
+          "lockedPhotoCount": 0,
+          "featured": false
+        },
+        "content": {
+          "category": "flat",
+          "name": "Lake View Residency",
+          "address": {
+            "fullAddress": "12 Lake Road, Block AB",
+            "pincode": "700091",
+            "locality": "Salt Lake",
+            "city": "Kolkata",
+            "district": "",
+            "state": "West Bengal",
+            "street": "",
+            "landmark": "Near City Centre",
+            "floorLabel": "",
+            "directions": "",
+            "hasExactGps": false,
+            "showFullAddress": true
+          },
+          "keyword": "Salt Lake",
+          "aliases": [
+            "Bidhannagar"
+          ],
+          "nearby": null,
+          "photos": [
+            {
+              "id": "01a29261-7ce5-77c6-aec0-f4ca853e1954",
+              "label": "mainRoom",
+              "roomOptionId": null,
+              "isCover": true,
+              "url": "https://r2.test/private/photos/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp?signed=get",
+              "thumbUrl": "https://r2.test/private/photos/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp?signed=get",
+              "blurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+              "bytes": 22680
+            }
+          ],
+          "specs": {
+            "bhk": "bhk2",
+            "livingRooms": null,
+            "washrooms": null,
+            "areaSqft": 950,
+            "floor": null,
+            "totalFloors": null,
+            "propertyAgeYears": null,
+            "capacity": null,
+            "facing": ""
+          },
+          "roomOptions": null,
+          "furnishing": "semiFurnished",
+          "furnishingItems": [],
+          "amenities": [
+            "lift",
+            "wifi"
+          ],
+          "food": {
+            "availability": null,
+            "meals": [],
+            "diet": null,
+            "extraCostPaise": null
+          },
+          "rent": {
+            "rentPaise": 1800000,
+            "depositPaise": 3600000,
+            "depositTerms": "",
+            "advanceRentMonths": 1,
+            "firstMonthAtMoveIn": null,
+            "maintenanceIncluded": null,
+            "maintenancePaise": null,
+            "electricityIncluded": false,
+            "electricityNote": "",
+            "waterNote": "",
+            "oneTimeChargesPaise": 0,
+            "negotiable": null,
+            "brokeragePaise": null,
+            "brokerageNote": ""
+          },
+          "rules": {
+            "whoCanStay": [
+              "family",
+              "workingProfessionals"
+            ],
+            "gender": null,
+            "unmarriedCouples": null,
+            "visitors": null,
+            "overnightGuests": null,
+            "smoking": null,
+            "alcohol": null,
+            "pets": true,
+            "nonVegCooking": null,
+            "ownerOnPremises": null,
+            "otherRules": ""
+          },
+          "gate": {
+            "access24h": true,
+            "opensAtMinutes": null,
+            "closesAtMinutes": null,
+            "notes": ""
+          },
+          "terms": {
+            "availableFrom": "2026-11-04T04:30:00Z",
+            "agreementMonths": 11,
+            "lockInMonths": null,
+            "noticeDays": null,
+            "callWindow": "10 am to 7 pm"
+          },
+          "description": "Bright two-bedroom flat. Call for a visit."
+        },
+        "signals": {
+          "publishedAt": "2026-11-02T11:01:10+05:30",
+          "updatedAt": "2026-11-02T10:00:10+05:30",
+          "viewedToday": null,
+          "savedBy": null,
+          "belowTypicalRent": false,
+          "recentlyConfirmed": true
+        },
+        "publisher": {
+          "displayName": "Sunil G.",
+          "role": "owner",
+          "memberSince": "2026-11-01T00:00:00Z",
+          "whatsappVerified": true,
+          "idVerified": false
+        },
+        "moveInCost": {
+          "items": {
+            "advanceRent": 1800000,
+            "deposit": 3600000
+          },
+          "notStated": []
+        },
+        "strengthPct": 27,
+        "reviews": [],
+        "alsoListedBy": [],
+        "locationExact": false,
+        "distanceKm": null,
+        "myTag": null,
+        "myReview": null,
+        "viewerIsPublisher": false
+      }
+    ]
+  },
+  "GET /me/dashboard/analytics": {
+    "favourites": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "from": "2026-10-26T18:30:00Z",
+    "numberTaps": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "tags": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "uniqueViewers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "views": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  },
+  "GET /me/dashboard/leads": {
+    "items": [
+      {
+        "id": "01a29261-823b-7a04-a9c5-07394e92d6f2",
+        "listingId": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+        "listingName": "Lake View Residency",
+        "tenantName": "Tina P.",
+        "shareCall": true,
+        "shareWhatsApp": true,
+        "createdAt": "2026-11-02T11:02:12+05:30",
+        "status": "fresh",
+        "phone": "+919123456780",
+        "whatsapp": "+919123456780",
+        "message": "Can I visit on Sunday?",
+        "roomOptionLabel": null,
+        "visitAt": null,
+        "notes": "",
+        "history": [
+          {
+            "status": "fresh",
+            "at": "2026-11-02T11:02:12+05:30"
+          }
+        ]
+      }
+    ]
+  },
+  "GET /me/dashboard/overview": {
+    "entitlement": {
+      "audience": "publisher",
+      "status": "active",
+      "planDays": 7,
+      "autoRenew": false,
+      "startsAt": "2026-11-02T11:01:10+05:30",
+      "endsAt": "2026-11-09T23:59:59+05:30",
+      "renewalPricePaise": null
+    },
+    "liveListings": 1,
+    "newLeads": 1,
+    "pendingAvailability": 0,
+    "ratingAvg": 4,
+    "ratingCount": 1,
+    "viewsThisWeek": 2
+  },
+  "GET /me/dashboard/reviews": {
+    "items": [
+      {
+        "id": "01a29261-824e-735a-b93e-dbb33ec4943d",
+        "listingId": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+        "listingName": "Lake View Residency",
+        "authorName": "Tina P.",
+        "stars": 4,
+        "text": "Bright rooms and a helpful owner.",
+        "createdAt": "2026-11-02T11:02:12+05:30",
+        "isMine": false,
+        "reply": {
+          "text": "Thank you, Tina.",
+          "at": "2026-11-02T11:02:12+05:30"
+        }
+      }
+    ]
+  },
+  "GET /me/dashboard/tagged": {
+    "items": [
+      {
+        "myRating": null,
+        "preview": {
+          "id": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+          "name": "Lake View Residency",
+          "category": "flat",
+          "publisherRole": "owner",
+          "city": "Kolkata",
+          "coverUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp",
+          "coverThumbUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp",
+          "coverBlurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+          "rentPaise": 1800000,
+          "rentIsFrom": false,
+          "ratingAvg": 0,
+          "ratingCount": 0,
+          "lockedPhotoCount": 0,
+          "featured": false
+        },
+        "tag": {
+          "leadId": "01a29261-823b-7a04-a9c5-07394e92d6f2",
+          "listingId": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+          "shareCall": true,
+          "shareWhatsApp": true,
+          "taggedAt": "2026-11-02T11:02:12+05:30",
+          "message": "Can I visit on Sunday?",
+          "roomOptionId": null,
+          "withdrawnAt": null
+        }
+      }
+    ]
+  },
+  "GET /me/declaration": {
+    "role": "owner",
+    "version": 1,
+    "common": [
+      "The property details, address, photographs, rent, charges and other information are accurate and not misleading.",
+      "The property is advertised for rent only (agreement up to 11 months); it is not for sale, not a builder or project promotion, and not incomplete or under construction.",
+      "I have disclosed my capacity (owner, broker or tenant) and any brokerage or commission charged to the tenant or another party. BricksMela's own fees are disclosed separately by BricksMela.",
+      "I will not upload fraudulent, unauthorised, duplicate, prohibited or materially misleading listings, aliases or photos.",
+      "BricksMela may request supporting documents, review, reject, suspend or remove the listing when there are reasonable compliance, fraud or policy concerns, under applicable law and the published terms.",
+      "I accept responsibility for this declaration and agree to follow applicable laws and BricksMela's terms and policies."
+    ],
+    "roleSpecific": "I am the legal owner of this property (or a co-owner with the consent of all co-owners) and have the right to rent it."
+  },
+  "GET /me/favourites": {
+    "items": [
+      {
+        "id": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+        "name": "Lake View Residency",
+        "category": "flat",
+        "publisherRole": "owner",
+        "city": "Kolkata",
+        "coverUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp",
+        "coverThumbUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp",
+        "coverBlurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+        "rentPaise": 1800000,
+        "rentIsFrom": false,
+        "ratingAvg": 0,
+        "ratingCount": 0,
+        "lockedPhotoCount": 0,
+        "featured": false
+      }
+    ]
+  },
+  "GET /me/invoices": {
+    "items": [
+      {
+        "number": "BM/2026-27/000002",
+        "issuedAt": "2026-11-02T11:01:10+05:30",
+        "description": "BricksMela tenant plan - 7 days",
+        "buyerName": "Tina Paul",
+        "buyerGstin": null,
+        "placeOfSupply": "West Bengal",
+        "sacCode": "",
+        "taxablePaise": 5000,
+        "cgstPaise": 0,
+        "sgstPaise": 0,
+        "igstPaise": 900,
+        "isCreditNote": false
+      }
+    ]
+  },
+  "GET /me/kyc": {
+    "status": "none",
+    "verifiedAt": null,
+    "aadhaarLast4": null
+  },
+  "GET /me/listings": {
+    "items": [
+      {
+        "id": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+        "content": {
+          "category": "flat",
+          "name": "Lake View Residency",
+          "address": {
+            "fullAddress": "12 Lake Road, Block AB",
+            "pincode": "700091",
+            "locality": "Salt Lake",
+            "city": "Kolkata",
+            "district": "",
+            "state": "West Bengal",
+            "street": "",
+            "landmark": "Near City Centre",
+            "floorLabel": "",
+            "directions": "",
+            "hasExactGps": false,
+            "showFullAddress": true
+          },
+          "keyword": "Salt Lake",
+          "aliases": [
+            "Bidhannagar"
+          ],
+          "nearby": null,
+          "photos": [
+            {
+              "id": "01a29261-7ce5-77c6-aec0-f4ca853e1954",
+              "label": "mainRoom",
+              "roomOptionId": null,
+              "isCover": true,
+              "url": "https://r2.test/private/photos/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp?signed=get",
+              "thumbUrl": "https://r2.test/private/photos/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp?signed=get",
+              "blurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+              "bytes": 22680
+            }
+          ],
+          "specs": {
+            "bhk": "bhk2",
+            "livingRooms": null,
+            "washrooms": null,
+            "areaSqft": 950,
+            "floor": null,
+            "totalFloors": null,
+            "propertyAgeYears": null,
+            "capacity": null,
+            "facing": ""
+          },
+          "roomOptions": null,
+          "furnishing": "semiFurnished",
+          "furnishingItems": [],
+          "amenities": [
+            "lift",
+            "wifi"
+          ],
+          "food": {
+            "availability": null,
+            "meals": [],
+            "diet": null,
+            "extraCostPaise": null
+          },
+          "rent": {
+            "rentPaise": 1800000,
+            "depositPaise": 3600000,
+            "depositTerms": "",
+            "advanceRentMonths": 1,
+            "firstMonthAtMoveIn": null,
+            "maintenanceIncluded": null,
+            "maintenancePaise": null,
+            "electricityIncluded": false,
+            "electricityNote": "",
+            "waterNote": "",
+            "oneTimeChargesPaise": 0,
+            "negotiable": null,
+            "brokeragePaise": null,
+            "brokerageNote": ""
+          },
+          "rules": {
+            "whoCanStay": [
+              "family",
+              "workingProfessionals"
+            ],
+            "gender": null,
+            "unmarriedCouples": null,
+            "visitors": null,
+            "overnightGuests": null,
+            "smoking": null,
+            "alcohol": null,
+            "pets": true,
+            "nonVegCooking": null,
+            "ownerOnPremises": null,
+            "otherRules": ""
+          },
+          "gate": {
+            "access24h": true,
+            "opensAtMinutes": null,
+            "closesAtMinutes": null,
+            "notes": ""
+          },
+          "terms": {
+            "availableFrom": "2026-11-04T04:30:00Z",
+            "agreementMonths": 11,
+            "lockInMonths": null,
+            "noticeDays": null,
+            "callWindow": "10 am to 7 pm"
+          },
+          "description": "Bright two-bedroom flat. Call for a visit."
+        },
+        "status": "live",
+        "strengthPct": 27,
+        "createdAt": "2026-11-02T10:00:00+05:30",
+        "updatedAt": "2026-11-02T11:01:10+05:30",
+        "statusNote": null,
+        "previousStatus": "pendingReview",
+        "publishedAt": "2026-11-02T11:01:10+05:30",
+        "lastConfirmedAt": "2026-11-02T11:01:10+05:30",
+        "stats": {
+          "views": 0,
+          "uniqueViewers": 0,
+          "favourites": 1,
+          "numberTaps": 1,
+          "tags": 1
+        },
+        "ratingAvg": 4,
+        "ratingCount": 1,
+        "documentsRequested": false
+      }
+    ]
+  },
+  "GET /me/listings/{id}": {
+    "id": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+    "content": {
+      "category": "flat",
+      "name": "Lake View Residency",
+      "address": {
+        "fullAddress": "12 Lake Road, Block AB",
+        "pincode": "700091",
+        "locality": "Salt Lake",
+        "city": "Kolkata",
+        "district": "",
+        "state": "West Bengal",
+        "street": "",
+        "landmark": "Near City Centre",
+        "floorLabel": "",
+        "directions": "",
+        "hasExactGps": false,
+        "showFullAddress": true
+      },
+      "keyword": "Salt Lake",
+      "aliases": [
+        "Bidhannagar"
+      ],
+      "nearby": null,
+      "photos": [
+        {
+          "id": "01a29261-7ce5-77c6-aec0-f4ca853e1954",
+          "label": "mainRoom",
+          "roomOptionId": null,
+          "isCover": true,
+          "url": "https://r2.test/private/photos/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp?signed=get",
+          "thumbUrl": "https://r2.test/private/photos/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp?signed=get",
+          "blurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+          "bytes": 22680
+        }
+      ],
+      "specs": {
+        "bhk": "bhk2",
+        "livingRooms": null,
+        "washrooms": null,
+        "areaSqft": 950,
+        "floor": null,
+        "totalFloors": null,
+        "propertyAgeYears": null,
+        "capacity": null,
+        "facing": ""
+      },
+      "roomOptions": null,
+      "furnishing": "semiFurnished",
+      "furnishingItems": [],
+      "amenities": [
+        "lift",
+        "wifi"
+      ],
+      "food": {
+        "availability": null,
+        "meals": [],
+        "diet": null,
+        "extraCostPaise": null
+      },
+      "rent": {
+        "rentPaise": 1800000,
+        "depositPaise": 3600000,
+        "depositTerms": "",
+        "advanceRentMonths": 1,
+        "firstMonthAtMoveIn": null,
+        "maintenanceIncluded": null,
+        "maintenancePaise": null,
+        "electricityIncluded": false,
+        "electricityNote": "",
+        "waterNote": "",
+        "oneTimeChargesPaise": 0,
+        "negotiable": null,
+        "brokeragePaise": null,
+        "brokerageNote": ""
+      },
+      "rules": {
+        "whoCanStay": [
+          "family",
+          "workingProfessionals"
+        ],
+        "gender": null,
+        "unmarriedCouples": null,
+        "visitors": null,
+        "overnightGuests": null,
+        "smoking": null,
+        "alcohol": null,
+        "pets": true,
+        "nonVegCooking": null,
+        "ownerOnPremises": null,
+        "otherRules": ""
+      },
+      "gate": {
+        "access24h": true,
+        "opensAtMinutes": null,
+        "closesAtMinutes": null,
+        "notes": ""
+      },
+      "terms": {
+        "availableFrom": "2026-11-04T04:30:00Z",
+        "agreementMonths": 11,
+        "lockInMonths": null,
+        "noticeDays": null,
+        "callWindow": "10 am to 7 pm"
+      },
+      "description": "Bright two-bedroom flat. Call for a visit."
+    },
+    "status": "live",
+    "strengthPct": 27,
+    "createdAt": "2026-11-02T10:00:00+05:30",
+    "updatedAt": "2026-11-02T11:01:10+05:30",
+    "statusNote": null,
+    "previousStatus": "pendingReview",
+    "publishedAt": "2026-11-02T11:01:10+05:30",
+    "lastConfirmedAt": "2026-11-02T11:01:10+05:30",
+    "stats": {
+      "views": 0,
+      "uniqueViewers": 0,
+      "favourites": 1,
+      "numberTaps": 1,
+      "tags": 1
+    },
+    "ratingAvg": 4,
+    "ratingCount": 1,
+    "documentsRequested": false
+  },
+  "GET /me/listings/{id}/documents": {
+    "items": []
+  },
+  "GET /me/notifications": {
+    "enabled": [
+      "leads",
+      "listingStatus",
+      "plan",
+      "availability",
+      "reviews",
+      "savedSearch",
+      "support",
+      "refunds"
+    ],
+    "promotional": false
+  },
+  "GET /me/recent-searches": {
+    "items": [
+      {
+        "id": "loc:01936b2f-0000-7000-8000-00000000a001",
+        "city": "Kolkata",
+        "kind": "locality",
+        "name": "Salt Lake",
+        "state": "West Bengal",
+        "pincode": "700091"
+      }
+    ]
+  },
+  "GET /me/recently-viewed": {
+    "items": [
+      {
+        "id": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+        "name": "Lake View Residency",
+        "category": "flat",
+        "publisherRole": "owner",
+        "city": "Kolkata",
+        "coverUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954.webp",
+        "coverThumbUrl": "https://cdn.test/covers/01a29261-7cc8-7e55-a983-ee467d8a6c43/01a29261-7ce5-77c6-aec0-f4ca853e1954-thumb.webp",
+        "coverBlurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+        "rentPaise": 1800000,
+        "rentIsFrom": false,
+        "ratingAvg": 0,
+        "ratingCount": 0,
+        "lockedPhotoCount": 0,
+        "featured": false
+      }
+    ]
+  },
+  "GET /me/saved-searches": {
+    "items": [
+      {
+        "id": "01a29261-8220-7695-a8d8-635910a0f06a",
+        "query": {
+          "sort": "bestMatch",
+          "place": {
+            "id": "loc:01936b2f-0000-7000-8000-00000000a001",
+            "city": "Kolkata",
+            "kind": "locality",
+            "name": "Salt Lake",
+            "state": "West Bengal",
+            "pincode": "700091"
+          },
+          "nearMe": false,
+          "filters": {
+            "bhk": [
+              "bhk2"
+            ]
+          },
+          "radiusKm": 5
+        },
+        "createdAt": "2026-11-02T11:02:12+05:30"
+      }
+    ]
+  },
+  "GET /me/subscriptions": {
+    "entitlement": {
+      "audience": "tenant",
+      "status": "active",
+      "planDays": 7,
+      "autoRenew": false,
+      "startsAt": "2026-11-02T11:01:10+05:30",
+      "endsAt": "2026-11-09T23:59:59+05:30",
+      "renewalPricePaise": null
+    }
+  },
+  "GET /plans": {
+    "items": [
+      {
+        "code": "tenant7",
+        "audience": "tenant",
+        "days": 7,
+        "shownPaise": 30000,
+        "pricePaise": 5000,
+        "priceVersion": 1
+      },
+      {
+        "code": "tenant30",
+        "audience": "tenant",
+        "days": 30,
+        "shownPaise": 50000,
+        "pricePaise": 10000,
+        "priceVersion": 1
+      }
+    ]
+  },
+  "GET /search/helpers": {
+    "featured": [],
+    "popularLocalities": [],
+    "quickChips": [
+      {
+        "id": "01936b2e-0000-7000-8000-000000000001",
+        "label": "Under 10k",
+        "filters": {
+          "rentMaxPaise": 1000000
+        }
+      },
+      {
+        "id": "01936b2e-0000-7000-8000-000000000002",
+        "label": "1 BHK",
+        "filters": {
+          "bhk": [
+            "bhk1"
+          ]
+        }
+      },
+      {
+        "id": "01936b2e-0000-7000-8000-000000000003",
+        "label": "2 BHK",
+        "filters": {
+          "bhk": [
+            "bhk2"
+          ]
+        }
+      },
+      {
+        "id": "01936b2e-0000-7000-8000-000000000004",
+        "label": "PG for women",
+        "filters": {
+          "gender": "female",
+          "category": "pg"
+        }
+      },
+      {
+        "id": "01936b2e-0000-7000-8000-000000000005",
+        "label": "PG for men",
+        "filters": {
+          "gender": "male",
+          "category": "pg"
+        }
+      },
+      {
+        "id": "01936b2e-0000-7000-8000-000000000006",
+        "label": "Furnished",
+        "filters": {
+          "furnishing": [
+            "furnished"
+          ]
+        }
+      },
+      {
+        "id": "01936b2e-0000-7000-8000-000000000007",
+        "label": "Owner only",
+        "filters": {
+          "publishers": [
+            "owner"
+          ]
+        }
+      },
+      {
+        "id": "01936b2e-0000-7000-8000-000000000008",
+        "label": "Food included",
+        "filters": {
+          "flags": [
+            "foodIncluded"
+          ]
+        }
+      }
+    ]
+  },
+  "GET /search/parse": {
+    "filters": {
+      "category": "pg",
+      "rentMaxPaise": 800000
+    },
+    "place": {
+      "id": "loc:01936b2f-0000-7000-8000-00000000a001",
+      "name": "Salt Lake",
+      "kind": "locality",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": "700091"
+    }
+  },
+  "GET /search/suggest": {
+    "items": [
+      {
+        "id": "loc:01936b2f-0000-7000-8000-00000000a001",
+        "name": "Salt Lake",
+        "kind": "locality",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": "700091"
+      },
+      {
+        "id": "lmk:01936b2f-0000-7000-8000-00000000b001",
+        "name": "Bidhannagar",
+        "kind": "landmark",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": "700091"
+      },
+      {
+        "id": "po:700091:salt-lake-sector-1",
+        "name": "Salt Lake Sector-1",
+        "kind": "area",
+        "city": "North 24 Parganas",
+        "state": "West Bengal",
+        "pincode": "700091"
+      }
+    ],
+    "filters": {
+      "category": "pg",
+      "rentMaxPaise": 800000
+    }
+  },
+  "GET /support/categories": {
+    "items": [
+      {
+        "code": "account",
+        "label": "Account"
+      },
+      {
+        "code": "payment",
+        "label": "Payment / refund"
+      },
+      {
+        "code": "listing",
+        "label": "Listing"
+      },
+      {
+        "code": "reportFollowUp",
+        "label": "Report follow-up"
+      },
+      {
+        "code": "technical",
+        "label": "Technical problem"
+      },
+      {
+        "code": "other",
+        "label": "Other"
+      }
+    ]
+  },
+  "GET /support/tickets": {
+    "items": [
+      {
+        "id": "01a29261-8270-7298-8879-224cefde02d1",
+        "category": "other",
+        "categoryLabel": "Other",
+        "status": "open",
+        "createdAt": "2026-11-02T11:02:12+05:30",
+        "resolvedAt": null,
+        "messages": [
+          {
+            "text": "How do I change my plan?",
+            "at": "2026-11-02T11:02:12+05:30",
+            "fromStaff": false
+          }
+        ]
+      }
+    ]
+  },
+  "POST /auth/email/verify": {
+    "accessToken": "redacted-accessToken",
+    "refreshToken": "redacted-refreshToken",
+    "user": {
+      "callingNumber": null,
+      "createdAt": "2026-11-02T11:01:10+05:30",
+      "email": "tina@example.com",
+      "fullName": "Tina Paul",
+      "hasPassword": false,
+      "id": "01a29261-7e90-7640-86ed-80fa2b0f2472",
+      "idVerified": false,
+      "pendingLegalVersion": null,
+      "promoConsent": false,
+      "role": "tenant",
+      "status": "active",
+      "suspendedUntil": null,
+      "suspensionReason": null,
+      "whatsappNumber": "9123456780",
+      "whatsappVerified": true
+    }
+  },
+  "POST /listings/{id}/reveal-number": {
+    "bestTimeToCall": "10 am to 7 pm",
+    "phone": "+919830012345",
+    "tapsLeftToday": 39,
+    "whatsapp": "+919830012345"
+  },
+  "POST /listings/{id}/reviews": {
+    "id": "01a29261-824e-735a-b93e-dbb33ec4943d",
+    "listingId": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+    "listingName": "Lake View Residency",
+    "authorName": "Tina P.",
+    "stars": 4,
+    "text": "Bright rooms and a helpful owner.",
+    "createdAt": "2026-11-02T11:02:12+05:30",
+    "isMine": true,
+    "reply": null
+  },
+  "POST /listings/{id}/tag": {
+    "leadId": "01a29261-823b-7a04-a9c5-07394e92d6f2",
+    "listingId": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+    "shareCall": true,
+    "shareWhatsApp": true,
+    "taggedAt": "2026-11-02T11:02:12+05:30",
+    "message": "Can I visit on Sunday?",
+    "roomOptionId": null,
+    "withdrawnAt": null
+  },
+  "POST /me/listings": {
+    "id": "01a29261-82a4-70af-96a4-af4130f771f3",
+    "content": {
+      "category": "flat",
+      "name": "Second Home",
+      "address": {
+        "fullAddress": "",
+        "pincode": "",
+        "locality": "",
+        "city": "",
+        "district": "",
+        "state": "",
+        "street": "",
+        "landmark": "",
+        "floorLabel": "",
+        "directions": "",
+        "hasExactGps": false,
+        "showFullAddress": false
+      },
+      "keyword": "",
+      "aliases": [],
+      "nearby": null,
+      "photos": null,
+      "specs": {
+        "bhk": null,
+        "livingRooms": null,
+        "washrooms": null,
+        "areaSqft": null,
+        "floor": null,
+        "totalFloors": null,
+        "propertyAgeYears": null,
+        "capacity": null,
+        "facing": ""
+      },
+      "roomOptions": null,
+      "furnishing": null,
+      "furnishingItems": [],
+      "amenities": [],
+      "food": {
+        "availability": null,
+        "meals": [],
+        "diet": null,
+        "extraCostPaise": null
+      },
+      "rent": {
+        "rentPaise": null,
+        "depositPaise": null,
+        "depositTerms": "",
+        "advanceRentMonths": null,
+        "firstMonthAtMoveIn": null,
+        "maintenanceIncluded": null,
+        "maintenancePaise": null,
+        "electricityIncluded": null,
+        "electricityNote": "",
+        "waterNote": "",
+        "oneTimeChargesPaise": null,
+        "negotiable": null,
+        "brokeragePaise": null,
+        "brokerageNote": ""
+      },
+      "rules": {
+        "whoCanStay": [],
+        "gender": null,
+        "unmarriedCouples": null,
+        "visitors": null,
+        "overnightGuests": null,
+        "smoking": null,
+        "alcohol": null,
+        "pets": null,
+        "nonVegCooking": null,
+        "ownerOnPremises": null,
+        "otherRules": ""
+      },
+      "gate": {
+        "access24h": null,
+        "opensAtMinutes": null,
+        "closesAtMinutes": null,
+        "notes": ""
+      },
+      "terms": {
+        "availableFrom": null,
+        "agreementMonths": null,
+        "lockInMonths": null,
+        "noticeDays": null,
+        "callWindow": ""
+      },
+      "description": ""
+    },
+    "status": "draft",
+    "strengthPct": 0,
+    "createdAt": "2026-11-02T11:02:12+05:30",
+    "updatedAt": "2026-11-02T11:02:12+05:30",
+    "statusNote": null,
+    "previousStatus": null,
+    "publishedAt": null,
+    "lastConfirmedAt": null,
+    "stats": {
+      "views": 0,
+      "uniqueViewers": 0,
+      "favourites": 0,
+      "numberTaps": 0,
+      "tags": 0
+    },
+    "ratingAvg": 0,
+    "ratingCount": 0,
+    "documentsRequested": false
+  },
+  "POST /me/saved-searches": {
+    "id": "01a29261-8220-7695-a8d8-635910a0f06a",
+    "query": {
+      "place": {
+        "id": "loc:01936b2f-0000-7000-8000-00000000a001",
+        "name": "Salt Lake",
+        "kind": "locality",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": "700091"
+      },
+      "nearMe": false,
+      "radiusKm": 5,
+      "sort": "bestMatch",
+      "filters": {
+        "bhk": [
+          "bhk2"
+        ]
+      }
+    },
+    "createdAt": "2026-11-02T05:32:12Z"
+  },
+  "POST /orders": {
+    "id": "01a29261-8264-7071-8122-ffbffae4d118",
+    "plan": {
+      "code": "tenant30",
+      "audience": "tenant",
+      "days": 30,
+      "shownPaise": 50000,
+      "pricePaise": 10000,
+      "priceVersion": 1
+    },
+    "breakdown": {
+      "basePaise": 10000,
+      "discountPaise": 0,
+      "gstPaise": 1800,
+      "gstRateBasisPoints": 1800,
+      "shownTotalPaise": 59000,
+      "days": 30,
+      "extraDays": 0,
+      "promoCode": null
+    },
+    "channel": "online",
+    "autoRenew": false,
+    "state": "pending",
+    "createdAt": "2026-11-02T05:32:12Z",
+    "gateway": "cashfree",
+    "checkout": {
+      "gateway": "cashfree",
+      "orderRef": "01a29261-8264-7071-8122-ffbffae4d118",
+      "session": "session_01a29261-8264-7071-8122-ffbffae4d118"
+    },
+    "razorpayOrderId": null,
+    "razorpayKeyId": null,
+    "razorpaySubscriptionId": null,
+    "playProductId": null
+  },
+  "POST /promo/validate": {
+    "basePaise": 10000,
+    "discountPaise": 0,
+    "gstPaise": 1800,
+    "gstRateBasisPoints": 1800,
+    "shownTotalPaise": 59000,
+    "days": 30,
+    "extraDays": 0,
+    "promoCode": null
+  },
+  "POST /reviews/{id}/reply": {
+    "id": "01a29261-824e-735a-b93e-dbb33ec4943d",
+    "listingId": "01a29261-7cc8-7e55-a983-ee467d8a6c43",
+    "listingName": "Lake View Residency",
+    "authorName": "Tina P.",
+    "stars": 4,
+    "text": "Bright rooms and a helpful owner.",
+    "createdAt": "2026-11-02T11:02:12+05:30",
+    "isMine": false,
+    "reply": {
+      "text": "Thank you, Tina.",
+      "at": "2026-11-02T11:02:12+05:30"
+    }
+  },
+  "POST /support/tickets": {
+    "id": "01a29261-8270-7298-8879-224cefde02d1",
+    "category": "other",
+    "categoryLabel": "Other",
+    "status": "open",
+    "createdAt": "2026-11-02T11:02:12+05:30",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "text": "How do I change my plan?",
+        "at": "2026-11-02T11:02:12+05:30",
+        "fromStaff": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "@@locale": "en",
+  "guestTitle": "Welcome to BricksMela",
+  "guestBody": "Sign in to save homes, unlock listings and post your own.",
+  "sectionPlan": "Plan and payments",
+  "subscription": "Subscription",
+  "subscriptionActive": "{count, plural, =1{1 day left} other{{count} days left}}",
+  "@subscriptionActive": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subscriptionNone": "No active plan",
+  "subscriptionWaiting": "Waiting for your first live listing",
+  "invoices": "Invoices",
+  "roommateListings": "My roommate listings",
+  "savedSearches": "Saved searches",
+  "sectionSettings": "Settings",
+  "profile": "Profile",
+  "notifications": "Notifications",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "haptics": "Haptic feedback",
+  "hapticsHint": "Subtle vibration on save, filter and success.",
+  "sectionHelp": "Help and legal",
+  "help": "Help and support",
+  "terms": "Terms of use",
+  "privacyNotice": "Privacy notice",
+  "refundPolicy": "Refund policy",
+  "privacy": "Privacy and your data",
+  "signOut": "Sign out",
+  "signOutAll": "Sign out of all devices",
+  "signOutTitle": "Sign out?",
+  "signOutBody": "You will need to sign in again on this device.",
+  "signOutAllBody": "You will be signed out on every device, including this one.",
+  "version": "BricksMela {version}",
+  "@version": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "profileTitle": "Profile",
+  "name": "Full name",
+  "nameNote": "Used for the signature on your declarations. Earlier declarations keep the earlier name.",
+  "changeName": "Change name",
+  "nameChanged": "Your name has been changed.",
+  "nameError": "Enter your first and last name.",
+  "email": "Email address",
+  "changeEmail": "Change email",
+  "newEmail": "New email address",
+  "emailError": "Enter a valid email address.",
+  "emailChangeBody": "We will send one code to your current email and one to the new email. Other devices are signed out.",
+  "codeOld": "Code sent to {email}",
+  "@codeOld": {
+    "placeholders": {
+      "email": {}
+    }
+  },
+  "codeNew": "Code sent to {email}",
+  "@codeNew": {
+    "placeholders": {
+      "email": {}
+    }
+  },
+  "emailChanged": "Your email has been changed.",
+  "codeSent": "We sent a code to {email}. It is valid for 10 minutes.",
+  "@codeSent": {
+    "placeholders": {
+      "email": {}
+    }
+  },
+  "role": "Role",
+  "roleFixed": "Your role is fixed and cannot be changed.",
+  "memberSince": "On BricksMela since {date}",
+  "@memberSince": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "whatsapp": "WhatsApp number",
+  "whatsappNone": "Not verified yet",
+  "whatsappVerified": "Verified",
+  "whatsappVerify": "Verify number",
+  "whatsappChange": "Change number",
+  "callingNumber": "Calling number",
+  "callingNumberNone": "Calls go to your WhatsApp number",
+  "callingNumberAdd": "Add",
+  "callingNumberRemove": "Remove",
+  "callingNumberRemoveTitle": "Remove your calling number?",
+  "callingNumberRemoveBody": "Calls will go to your WhatsApp number again.",
+  "suspendedTitle": "Your account is suspended",
+  "suspendedUntil": "Until {date}. Reason: {reason}",
+  "@suspendedUntil": {
+    "placeholders": {
+      "date": {},
+      "reason": {}
+    }
+  },
+  "suspendedOpen": "Until it is resolved. Reason: {reason}",
+  "@suspendedOpen": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "appeal": "Appeal through a support ticket",
+  "notificationsTitle": "Notifications",
+  "pushSection": "Push notifications",
+  "pushNote": "Security, sign-in codes and payment messages are always sent.",
+  "quietHours": "Alerts and offers are held between 10 pm and 8 am IST and sent at 8 am.",
+  "promoSection": "Offers and news",
+  "promoTitle": "Promotional notifications",
+  "promoBody": "Offers, promo codes and new features. Off unless you choose it; turn it off any time.",
+  "saved": "Saved",
+  "helpTitle": "Help and support",
+  "faqSearch": "Search help articles",
+  "faqEmpty": "No article matches your search.",
+  "contactSupport": "Contact support",
+  "myTickets": "My tickets",
+  "newTicket": "Open a ticket",
+  "ticketCategory": "What is it about?",
+  "ticketMessage": "How can we help?",
+  "ticketMessageHint": "Describe the problem. Do not share passwords or card details.",
+  "ticketSend": "Send",
+  "ticketSent": "Ticket {id} opened. We aim to reply within 24 hours.",
+  "@ticketSent": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "ticketsEmptyTitle": "No tickets yet",
+  "ticketsEmptyBody": "Open a ticket and our team will reply here and by notification.",
+  "ticketTitle": "Ticket {id}",
+  "@ticketTitle": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "ticketOpened": "Opened {date}",
+  "@ticketOpened": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "ticketReply": "Write a reply",
+  "ticketClosed": "This ticket is closed. Open a new ticket if you still need help.",
+  "ticketReopenNote": "Replying reopens this ticket.",
+  "fromSupport": "BricksMela support",
+  "fromYou": "You",
+  "emailSupport": "Email {email}",
+  "@emailSupport": {
+    "placeholders": {
+      "email": {}
+    }
+  },
+  "grievance": "Grievance officer",
+  "firstReply": "First reply target: 24 hours, every day.",
+  "privacyTitle": "Privacy and your data",
+  "downloadData": "Download my data",
+  "downloadBody": "We prepare a ZIP of JSON files and a readable PDF summary of your profile, listings, leads, favourites, orders and reviews, and email you a link valid for 7 days.",
+  "downloadRequest": "Request my data",
+  "downloadRequested": "We are preparing your data. A link will be emailed to you.",
+  "deleteAccount": "Delete account",
+  "deleteBody": "Deleting your account is permanent.",
+  "deletePoint1": "Auto-renew is cancelled. No refund is given for an active plan.",
+  "deletePoint2": "Your listings and photos are deleted.",
+  "deletePoint3": "Your personal data is deleted or anonymised within 30 days.",
+  "deletePoint4": "Payment, invoice, declaration and audit records are kept only as long as the law requires.",
+  "deleteConfirmTitle": "Delete your account?",
+  "deleteConfirmBody": "This cannot be undone. We will email you a code to confirm.",
+  "deleteContinue": "Email me a code",
+  "deleted": "Your account has been deleted.",
+  "legalVersion": "Version {version}, published {date}",
+  "@legalVersion": {
+    "placeholders": {
+      "version": {},
+      "date": {}
+    }
+  },
+  "idVerification": "ID verification",
+  "idVerifiedStatus": "Verified ID",
+  "idNotVerified": "Not verified",
+  "idVerify": "Verify",
+  "kycTitle": "Verify your ID with DigiLocker",
+  "kycBody": "Verify your Aadhaar through DigiLocker to earn the Verified ID badge. We keep only the result and the last 4 digits, and our access to your DigiLocker ends straight away.",
+  "kycOpen": "Open DigiLocker",
+  "kycOpenAgain": "Open DigiLocker again",
+  "kycDone": "I have finished in DigiLocker",
+  "kycPending": "DigiLocker has not confirmed yet. Finish there, then tap again.",
+  "kycVerified": "Your ID is verified.",
+  "kycNameMismatch": "The name on your Aadhaar does not match your account name. Change your name in your profile, then verify again.",
+  "kycFailed": "The verification did not complete. Please try again.",
+  "kycCannotOpen": "DigiLocker could not be opened on this device."
+}

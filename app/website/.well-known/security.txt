@@ -1,0 +1,4 @@
+Contact: mailto:security@bricksmela.com
+Preferred-Languages: en
+Canonical: https://bricksmela.com/.well-known/security.txt
+Policy: https://bricksmela.com/terms

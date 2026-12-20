@@ -1,0 +1,235 @@
+{
+  "@@locale": "en",
+  "homeGreeting": "Find a home you will love",
+  "homeGreetingName": "Hello {name}, find a home you will love",
+  "@homeGreetingName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchHint": "Locality, city or PIN",
+  "searchBoxLabel": "Search for a place",
+  "voiceSearch": "Search by voice",
+  "voiceListening": "Listening… say something like “PG near Salt Lake under 8000”",
+  "voiceUnavailable": "Voice search is not available on this device.",
+  "voiceNotUnderstood": "We couldn't find a place in that. Please try again or type it.",
+  "nearMe": "Near me",
+  "nearMeDenied": "Location permission is off. You can still search by place.",
+  "nearMeUnavailable": "We couldn't get your location. Search by place instead.",
+  "quickFilters": "Quick filters",
+  "recentSearches": "Recent searches",
+  "clearRecent": "Clear",
+  "popularLocalities": "Popular localities",
+  "recentlyViewed": "Recently viewed",
+  "featuredHomes": "Featured",
+  "browseAll": "Browse all homes",
+  "noSuggestions": "No place matches “{query}”. Check the spelling or try a PIN code.",
+  "@noSuggestions": {
+    "placeholders": {
+      "query": {}
+    }
+  },
+  "typeToSearch": "Type a locality, city, landmark or PIN code. You can also describe the home: “2 BHK in Salt Lake under 15k”.",
+  "showingFor": "Showing places for “{name}”",
+  "@showingFor": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "typedFilters": "Also applied: {filters}",
+  "@typedFilters": {
+    "placeholders": {
+      "filters": {}
+    }
+  },
+  "typedInArea": "Search in {area}",
+  "@typedInArea": {
+    "placeholders": {
+      "area": {}
+    }
+  },
+  "typedChooseArea": "Choose where to search",
+  "resultsAll": "All homes",
+  "resultsNearMe": "Homes near you",
+  "resultCount": "{count, plural, =0{No homes} =1{1 home} other{{formatted} homes}}",
+  "@resultCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "formatted": {}
+    }
+  },
+  "resultCountCapped": "1,000+ homes",
+  "typicalRent": "Typical rent here: {low} - {high}",
+  "@typicalRent": {
+    "placeholders": {
+      "low": {},
+      "high": {}
+    }
+  },
+  "filters": "Filters",
+  "filtersCount": "Filters ({count})",
+  "@filtersCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "sort": "Sort",
+  "sortTitle": "Sort by",
+  "bestMatchInfo": "Best Match balances how well a home matches your search, distance, your budget, freshness and listing quality. Featured homes are never mixed in.",
+  "sortNeedsPlace": "Choose a place or Near me to sort by distance.",
+  "withinKm": "Within {km} km",
+  "@withinKm": {
+    "placeholders": {
+      "km": {}
+    }
+  },
+  "viewCards": "Show large photo cards",
+  "viewList": "Show compact list",
+  "saveSearch": "Save search and alert me",
+  "searchSaved": "Search saved. We will alert you when a matching home goes live.",
+  "savedLimit": "You can keep up to 10 saved searches. Delete one to save another.",
+  "signInToSave": "Sign in as a tenant to save searches and get alerts.",
+  "fewResultsTitle": "Looking for more?",
+  "moreWithinKm": "More within {km} km",
+  "@moreWithinKm": {
+    "placeholders": {
+      "km": {}
+    }
+  },
+  "nearbyLocalities": "Nearby localities",
+  "emptyTitle": "No homes match yet",
+  "emptyBody": "Try a wider area or fewer filters, or save this search and we will alert you.",
+  "clearFilters": "Clear filters",
+  "endOfResults": "You have seen all the homes for this search.",
+  "showHomes": "Show {count} homes",
+  "@showHomes": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "showHomesCapped": "Show 1,000+ homes",
+  "reset": "Reset",
+  "filterCategory": "Category",
+  "filterRent": "Monthly rent",
+  "rentAny": "Any rent",
+  "rentRange": "{low} to {high}",
+  "@rentRange": {
+    "placeholders": {
+      "low": {},
+      "high": {}
+    }
+  },
+  "rentUpTo": "Up to {high}",
+  "@rentUpTo": {
+    "placeholders": {
+      "high": {}
+    }
+  },
+  "rentFrom": "From {low}",
+  "@rentFrom": {
+    "placeholders": {
+      "low": {}
+    }
+  },
+  "filterBhk": "BHK",
+  "filterSharing": "Sharing type",
+  "filterFurnishing": "Furnishing",
+  "filterWho": "Who can stay",
+  "filterGender": "PG / hostel / roommate for",
+  "filterPublisher": "Listed by",
+  "filterFood": "Food and amenities",
+  "filterMeals": "Meals",
+  "filterDiet": "Diet",
+  "filterTrust": "Trust",
+  "filterCosts": "Costs",
+  "filterMaxDeposit": "Maximum deposit",
+  "filterMaxMoveIn": "Maximum move-in cost",
+  "anyAmount": "Any",
+  "upTo": "Up to {amount}",
+  "@upTo": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "filterRules": "Rules and access",
+  "filterFacilities": "Facilities",
+  "filterNearby": "Nearby",
+  "savedSearchesTitle": "Saved searches",
+  "savedEmptyTitle": "No saved searches",
+  "savedEmptyBody": "Save a search from the results screen to be alerted when a matching home goes live.",
+  "savedOn": "Saved on {date}",
+  "@savedOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "deleteSaved": "Delete saved search",
+  "filtersApplied": "{count, plural, =0{No filters} =1{1 filter} other{{count} filters}}",
+  "@filtersApplied": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filterArea": "Built-up area",
+  "areaAny": "Any size",
+  "areaFrom": "{min}+ sq ft",
+  "@areaFrom": {
+    "placeholders": {
+      "min": {}
+    }
+  },
+  "areaUpTo": "Up to {max} sq ft",
+  "@areaUpTo": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "areaRange": "{min} to {max} sq ft",
+  "@areaRange": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "filterMoveInBy": "Move in by",
+  "moveInWithin": "{when, select, now{Now} twoWeeks{In 2 weeks} oneMonth{In a month} threeMonths{In 3 months} other{Later}}",
+  "@moveInWithin": {
+    "placeholders": {
+      "when": {}
+    }
+  },
+  "browseAllIn": "Browse all homes in {area}",
+  "@browseAllIn": {
+    "placeholders": {
+      "area": {}
+    }
+  },
+  "areaTitle": "Where are you looking?",
+  "areaSubtitle": "Choose a prime city or your state. A search without a locality or PIN code shows homes there. You can change it any time.",
+  "areaFilterHint": "Search a city or state",
+  "areaPrimeCities": "Prime cities",
+  "areaAllStates": "All states and union territories",
+  "areaNoMatch": "No city or state matches “{query}”.",
+  "@areaNoMatch": {
+    "placeholders": {
+      "query": {}
+    }
+  },
+  "areaSearchingIn": "Searching in {area}",
+  "@areaSearchingIn": {
+    "placeholders": {
+      "area": {}
+    }
+  },
+  "areaChoose": "Choose your city or state",
+  "areaChange": "Change area",
+  "areaSelected": "Selected",
+  "areaClose": "Close",
+  "areaLoadFailedTitle": "Could not load places",
+  "areaLoadFailed": "Check your connection and try again.",
+  "areaRetry": "Try again"
+}

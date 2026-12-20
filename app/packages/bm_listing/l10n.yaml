@@ -1,0 +1,6 @@
+arb-dir: lib/l10n
+template-arb-file: listing_en.arb
+output-localization-file: listing_l10n.dart
+output-class: ListingL10n
+output-dir: lib/l10n/gen
+nullable-getter: false

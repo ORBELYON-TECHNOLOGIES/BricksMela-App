@@ -1,0 +1,129 @@
+{
+  "@@locale": "en",
+  "hello": "Hello, {name}",
+  "@hello": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "liveListings": "Live listings",
+  "newLeads": "New leads",
+  "viewsWeek": "Views this week",
+  "avgRating": "Average rating",
+  "noRating": "—",
+  "planCard": "Your plan",
+  "planActive": "Active until {date}",
+  "@planActive": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "planWaiting": "Waiting for your first live listing",
+  "planNone": "No active plan",
+  "planEnded": "Your plan has ended",
+  "managePlan": "Manage plan",
+  "choosePlan": "Choose a plan",
+  "availabilityBanner": "{count, plural, =1{1 listing needs an availability confirmation.} other{{count} listings need an availability confirmation.}}",
+  "@availabilityBanner": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "review": "Review",
+  "analytics": "Analytics",
+  "analyticsCaption": "Views, saves, number taps and Tags",
+  "reviews": "Reviews",
+  "reviewsCaption": "Read ratings and reply",
+  "postFirst": "Post your first property",
+  "postFirstBody": "Your dashboard fills with leads and analytics once a listing is live.",
+  "postProperty": "Post property",
+  "range7": "7 days",
+  "range30": "30 days",
+  "range90": "90 days",
+  "rangeCustom": "Custom",
+  "rangeCustomDays": "{count} days",
+  "@rangeCustomDays": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "allListings": "All listings",
+  "viewsChart": "Views per day",
+  "viewsChartSemantics": "Views per day over the last {count} days, {total} in total",
+  "@viewsChartSemantics": {
+    "placeholders": {
+      "count": {},
+      "total": {}
+    }
+  },
+  "views": "Views",
+  "uniqueViewers": "Unique viewers",
+  "favourites": "Favourites",
+  "numberTaps": "Number taps",
+  "tags": "Tags",
+  "conversion": "Conversion (Tags / unique viewers)",
+  "countsOnly": "Counts only. A tenant's name and number reach you only through a Tag they confirm.",
+  "reviewsEmptyTitle": "No reviews yet",
+  "reviewsEmptyBody": "Tenants who Tagged your listing can rate it. Their reviews appear here.",
+  "reply": "Reply",
+  "editReply": "Edit reply",
+  "replyTitle": "Your public reply",
+  "replyHint": "Be courteous. One public reply per review. Contact details are removed.",
+  "replySaved": "Your reply has been posted.",
+  "yourReply": "Your reply",
+  "reportReview": "Report this review",
+  "reportSent": "Thank you. A moderator will review it.",
+  "starsCount": "{count, plural, =1{1 star} other{{count} stars}}",
+  "@starsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "leadsTitle": "Leads",
+  "leadsSearch": "Search by name or listing",
+  "leadsAll": "All",
+  "leadsEmptyTitle": "No leads yet",
+  "leadsEmptyBody": "When a tenant Tags your property, their details appear here at once.",
+  "leadsNoMatch": "No leads match your search.",
+  "leadFor": "For {listing}",
+  "@leadFor": {
+    "placeholders": {
+      "listing": {}
+    }
+  },
+  "leadOption": "Room option",
+  "withdrawn": "Interest withdrawn",
+  "withdrawnBody": "The tenant withdrew their interest, so their number is no longer available.",
+  "call": "Call",
+  "whatsapp": "WhatsApp",
+  "whatsappMessage": "Hi {name}, thank you for your interest in “{listing}” on BricksMela.",
+  "@whatsappMessage": {
+    "placeholders": {
+      "name": {},
+      "listing": {}
+    }
+  },
+  "cannotOpen": "We couldn't open that app on this device.",
+  "leadTitle": "Lead",
+  "leadId": "Lead ID",
+  "received": "Received",
+  "sharedContact": "Shared contact",
+  "message": "Message",
+  "status": "Status",
+  "statusHint": "Set any status at any time. A closed lead can be reopened.",
+  "visitAt": "Visit date and time",
+  "visitSet": "Set visit time",
+  "visitClear": "Clear",
+  "notes": "Private notes",
+  "notesHint": "Only you can see these notes.",
+  "notesSave": "Save notes",
+  "notesSaved": "Notes saved.",
+  "history": "Status history",
+  "convertedHint": "Converted? Mark the listing as rented, or reduce the available beds, from Listings.",
+  "openListings": "Open Listings",
+  "noExport": "Leads cannot be exported, to protect tenants' privacy."
+}

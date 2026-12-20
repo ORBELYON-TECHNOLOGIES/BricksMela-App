@@ -1,0 +1,654 @@
+{
+  "@@locale": "en",
+  "appName": "BricksMela Admin",
+  "poweredBy": "Powered by ORBELYON TECHNOLOGIES",
+  "more": "More",
+  "retry": "Try again",
+  "cancel": "Cancel",
+  "save": "Save",
+  "confirm": "Confirm",
+  "close": "Close",
+  "search": "Search",
+  "refresh": "Refresh",
+  "none": "None",
+  "yes": "Yes",
+  "no": "No",
+  "errTitle": "Something went wrong",
+  "errNetwork": "We couldn't reach the server. Check your connection and try again.",
+  "errServer": "Something went wrong on the server. Please try again.",
+  "errForbidden": "You do not have permission to do this.",
+  "errUnauthorized": "The email, password or code is not correct.",
+  "errInvalidCode": "That code is wrong or has expired.",
+  "errValidation": "Please correct the highlighted fields.",
+  "errRateLimited": "Too many attempts. Please wait a moment.",
+  "errNotFound": "That record no longer exists.",
+  "errConflict": "This was changed by someone else. Refresh and try again.",
+  "configMissingTitle": "App not configured",
+  "configMissingBody": "This build has no API address. Build it with --dart-define=BM_ADMIN_API_BASE_URL=https://api.bricksmela.com/admin/v1",
+  "loginTitle": "Staff sign in",
+  "loginSubtitle": "For BricksMela Super Admins and Admins only.",
+  "email": "Email address",
+  "emailError": "Enter a valid email address.",
+  "password": "Password",
+  "passwordError": "Enter your password.",
+  "showPassword": "Show or hide password",
+  "signIn": "Sign in",
+  "totpTitle": "Authenticator code",
+  "totpBody": "Enter the 6-digit code from your authenticator app.",
+  "totpConfirmBody": "This action needs your authenticator code again.",
+  "totpLabel": "6-digit code",
+  "signOut": "Sign out",
+  "sessionNote": "Staff sessions end after 8 hours.",
+  "superAdmin": "Super Admin",
+  "admin": "Admin",
+  "noAccessTitle": "No access",
+  "noAccessBody": "Your account has not been given this permission. Ask a Super Admin if you need it.",
+  "featureLabel": "{feature, select, dashboard{Dashboard} moderation{Moderation} users{Users} tickets{Support tickets} refunds{Refunds} prices{Plan prices} promoCodes{Promo codes} settings{Settings} staff{Staff and permissions} audit{Audit log} content{Content} other{Section}}",
+  "@featureLabel": {
+    "placeholders": {
+      "feature": {}
+    }
+  },
+  "actionLabel": "{action, select, view{View} create{Create} edit{Edit} approve{Approve} delete{Delete} other{Action}}",
+  "@actionLabel": {
+    "placeholders": {
+      "action": {}
+    }
+  },
+  "roleLabel": "{role, select, owner{Owner} broker{Broker} tenant{Tenant} other{User}}",
+  "@roleLabel": {
+    "placeholders": {
+      "role": {}
+    }
+  },
+  "accountStatusLabel": "{status, select, active{Active} suspended{Suspended} banned{Banned} other{Unknown}}",
+  "@accountStatusLabel": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "decisionLabel": "{decision, select, approve{Approve} requestChanges{Request changes} reject{Reject} askDocuments{Ask for documents} suspend{Suspend} banPublisher{Ban publisher} other{Decide}}",
+  "@decisionLabel": {
+    "placeholders": {
+      "decision": {}
+    }
+  },
+  "ticketStatusLabel": "{status, select, open{Open} inProgress{In progress} waitingForUser{Waiting for user} resolved{Resolved} closed{Closed} other{Unknown}}",
+  "@ticketStatusLabel": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "refundStatusLabel": "{status, select, due{Refund due} approved{Approved} paid{Paid} rejected{Rejected} failed{Failed} other{Unknown}}",
+  "@refundStatusLabel": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "promoKindLabel": "{kind, select, percentOff{Percent off} flatOff{Flat amount off} extraDays{Extra free days} freeTrial{Free trial} other{Promo}}",
+  "@promoKindLabel": {
+    "placeholders": {
+      "kind": {}
+    }
+  },
+  "listingStatusLabel": "{status, select, draft{Draft} pendingReview{Pending review} changesRequested{Changes requested} live{Live} liveNotConfirmed{Live - not confirmed} pausedNotConfirmed{Paused - not confirmed} pausedPlanExpired{Paused - plan expired} pausedByPublisher{Paused by publisher} full{Full} rented{Rented} suspended{Suspended} rejected{Rejected} deleted{Deleted} other{Unknown}}",
+  "@listingStatusLabel": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "kpiNewUsers": "New users today",
+  "kpiQueue": "Moderation queue",
+  "kpiQueueAge": "Oldest item: {hours} h",
+  "@kpiQueueAge": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "kpiSubscriptions": "Active subscriptions",
+  "kpiTags": "Tags today",
+  "kpiRevenue": "Revenue this month",
+  "kpiRefunds": "Refunds pending",
+  "kpiErrors": "Server error rate",
+  "listingsByStatus": "Listings by status",
+  "revenueByPlan": "Revenue by plan",
+  "usersByRole": "New users by role",
+  "topCities": "Top cities",
+  "queueEmptyTitle": "The queue is clear",
+  "queueEmptyBody": "Every flagged listing has been decided.",
+  "queueAge": "Waiting {hours} h",
+  "@queueAge": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "queueTarget": "Decide within 24 hours. Amber at 12 hours, red at 24.",
+  "flags": "Flags",
+  "noFlags": "No automatic flags",
+  "submittedBy": "{name} ({role})",
+  "@submittedBy": {
+    "placeholders": {
+      "name": {},
+      "role": {}
+    }
+  },
+  "reviewTitle": "Review listing",
+  "photos": "Photos and safety check",
+  "photoSafe": "Clear",
+  "photoFlagged": "Flagged: {reason}",
+  "@photoFlagged": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "publisherHistory": "Publisher history",
+  "historyLine": "{live} live, {rejected} rejected, {reports} reports",
+  "@historyLine": {
+    "placeholders": {
+      "live": {},
+      "rejected": {},
+      "reports": {}
+    }
+  },
+  "duplicates": "Possible duplicates",
+  "declaration": "Signed declaration",
+  "declarationLine": "Version {version}, signed {date} as “{name}”",
+  "@declarationLine": {
+    "placeholders": {
+      "version": {},
+      "date": {},
+      "name": {}
+    }
+  },
+  "declarationHash": "SHA-256",
+  "exportPdf": "Export PDF",
+  "exportRequested": "The PDF is being prepared and will open when ready.",
+  "keyword": "Top keyword",
+  "aliases": "Search aliases",
+  "description": "Description",
+  "decide": "Decision",
+  "reasonCode": "Reason code",
+  "reasonRequired": "Choose a reason code.",
+  "messageToPublisher": "Message to the publisher",
+  "decisionSaved": "Decision recorded. The publisher has been notified.",
+  "usersSearch": "Search by name or email",
+  "usersEmpty": "No users match your search.",
+  "joined": "Joined {date}",
+  "@joined": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "userListings": "{count} listings",
+  "@userListings": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "suspend7": "Suspend 7 days",
+  "suspend30": "Suspend 30 days",
+  "suspendOpen": "Suspend until resolved",
+  "ban": "Ban permanently",
+  "reinstate": "Lift suspension",
+  "resetSessions": "Sign out all devices",
+  "exportData": "Export user's data",
+  "userActionTitle": "Reason for this action",
+  "userActionSaved": "Done. The user has been notified.",
+  "banWarning": "A ban removes all listings, ends plans without refund and blocks the email and number forever.",
+  "readOnlyNote": "Staff see read-only records. There is no “view as user”.",
+  "ticketsEmpty": "No tickets need a reply.",
+  "ticketFrom": "{name}  ·  {category}",
+  "@ticketFrom": {
+    "placeholders": {
+      "name": {},
+      "category": {}
+    }
+  },
+  "ticketAge": "Opened {hours} h ago",
+  "@ticketAge": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "reply": "Reply",
+  "replyHint": "Write a reply to the user",
+  "markResolved": "Mark resolved",
+  "replySent": "Reply sent.",
+  "refundsEmpty": "No refunds are waiting.",
+  "refundLine": "{plan}  ·  {amount} incl. GST",
+  "@refundLine": {
+    "placeholders": {
+      "plan": {},
+      "amount": {}
+    }
+  },
+  "refundReason": "Every listing under this plan was rejected and none went live.",
+  "approveRefund": "Approve refund",
+  "refundApproved": "Refund approved. It goes back through the original channel with a credit note.",
+  "pricesNote": "A price change creates a new version. It never changes a past order, and existing auto-renew subscriptions keep their agreed price.",
+  "planLine": "{audience} plan, {days} days",
+  "@planLine": {
+    "placeholders": {
+      "audience": {},
+      "days": {}
+    }
+  },
+  "audienceLabel": "{audience, select, publisher{Publisher} tenant{Tenant} boost{Boost} other{Plan}}",
+  "@audienceLabel": {
+    "placeholders": {
+      "audience": {}
+    }
+  },
+  "price": "Price (before GST)",
+  "shownPrice": "Reference price (before GST)",
+  "priceVersion": "Version {version}",
+  "@priceVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "playSynced": "Google Play matches",
+  "playPending": "Google Play sync pending",
+  "editPrice": "Change price",
+  "priceSaved": "New price version published.",
+  "amountError": "Enter a whole number of rupees.",
+  "promoNew": "New promo code",
+  "promoCode": "Code",
+  "promoCodeError": "Use 4 to 20 letters or digits.",
+  "promoKind": "Type",
+  "promoValue": "Value (percent, rupees or days)",
+  "promoTotalLimit": "Total uses",
+  "promoPerUser": "Uses per user",
+  "promoFirstOnly": "First purchase only",
+  "promoUsage": "{used} of {limit} used",
+  "@promoUsage": {
+    "placeholders": {
+      "used": {},
+      "limit": {}
+    }
+  },
+  "promoPause": "Pause",
+  "promoResume": "Resume",
+  "promoPaused": "Paused",
+  "promoActive": "Active",
+  "promoSaved": "Promo code saved.",
+  "promosEmpty": "No promo codes yet.",
+  "promoRazorpayNote": "Promo codes apply to online payments only. One code per order; codes are never combined.",
+  "settingsNote": "Every change is audited and takes effect without an app release.",
+  "settingSaved": "Setting saved.",
+  "numberError": "Enter a number between {min} and {max}.",
+  "@numberError": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "staffNew": "New Admin",
+  "staffName": "Full name",
+  "staffNameError": "Enter the full name.",
+  "staffTemplate": "Start from a template",
+  "templateLabel": "{template, select, moderator{Moderator} support{Support} finance{Finance} custom{Custom} other{Template}}",
+  "@templateLabel": {
+    "placeholders": {
+      "template": {}
+    }
+  },
+  "permissions": "Permissions",
+  "permissionsNote": "Grant exactly what this person needs, per feature and per action.",
+  "staffDisable": "Disable account",
+  "staffDisabled": "Disabled",
+  "staffDisableNote": "Disabling revokes this person's sessions at once.",
+  "staffSaved": "Staff account saved.",
+  "superAdminNote": "There are exactly two Super Admin accounts. A third cannot be created.",
+  "auditSearch": "Search by staff, action or target",
+  "auditEmpty": "No audit entries match.",
+  "auditLine": "{staff}  ·  {date}",
+  "@auditLine": {
+    "placeholders": {
+      "staff": {},
+      "date": {}
+    }
+  },
+  "auditReason": "Reason: {reason}",
+  "@auditReason": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "auditBefore": "Before",
+  "auditAfter": "After",
+  "auditNote": "The audit log cannot be edited or deleted.",
+  "faqNew": "New article",
+  "faqQuestion": "Question",
+  "faqAnswer": "Answer",
+  "faqCategory": "Category",
+  "faqPublished": "Published",
+  "faqDraft": "Draft",
+  "faqSaved": "Article saved. It appears in the app within a minute.",
+  "faqEmpty": "No articles yet.",
+  "fieldRequired": "This field is required.",
+  "edit": "Edit",
+  "delete": "Delete",
+  "deleteConfirm": "Delete this permanently?",
+  "deleted": "Deleted.",
+  "changePasswordTitle": "Change your password",
+  "changePasswordBody": "Your account has a temporary password. Choose a new one to continue.",
+  "changePasswordAction": "Change password",
+  "currentPassword": "Current password",
+  "newPassword": "New password",
+  "repeatPassword": "Repeat new password",
+  "passwordRule": "At least 12 characters, and not your email.",
+  "passwordTooShort": "Use at least 12 characters.",
+  "passwordMismatch": "The passwords do not match.",
+  "passwordChanged": "Password changed. Other sessions were signed out.",
+  "storeProducts": "Store products",
+  "playProductId": "Google Play product ID",
+  "razorpayPlanId": "Razorpay plan ID (auto-renew)",
+  "notSetUp": "Not set up",
+  "providersSaved": "Store products saved",
+  "providerIdError": "Use letters, digits, dots, dashes or underscores.",
+  "markPlaySynced": "Mark Play price updated",
+  "markPlaySyncedNote": "Change the price in the Play Console first, then mark it here.",
+  "playSyncedSaved": "Marked as matching Google Play",
+  "planInactive": "Inactive until priced",
+  "contentFaq": "FAQ",
+  "contentLegal": "Legal documents",
+  "contentWords": "Word lists",
+  "contentLocalities": "Localities",
+  "contentReasonCodes": "Reason codes",
+  "reasonNew": "New reason code",
+  "reasonCodeHint": "Letters and digits, such as saleOrRera. It cannot be changed later.",
+  "reasonCodeInvalid": "Start with a letter and use only letters and digits (at most 40).",
+  "reasonCodeTaken": "This code already exists.",
+  "reasonLabel": "Label shown to the publisher",
+  "reasonDecision": "Used for",
+  "reasonActive": "Offered to moderators",
+  "reasonInactive": "Inactive",
+  "reasonSaved": "Reason codes saved",
+  "reasonEmpty": "No reason codes yet.",
+  "moderationListings": "Listings",
+  "moderationReports": "Reports",
+  "moderationReviews": "Reviews",
+  "reportsEmptyTitle": "No open reports",
+  "reportsEmptyBody": "Reports from users appear here.",
+  "reportUnderReview": "Hidden until you decide",
+  "reportTargetListing": "Listing",
+  "reportTargetReview": "Review",
+  "reportReporters": "{count, plural, =1{1 reporter} other{{count} reporters}}",
+  "@reportReporters": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportReasonLabel": "{reason, select, fake{Fake} rented{Already rented} wrongDetails{Wrong details} wrongLocation{Wrong location} duplicate{Duplicate} offensive{Offensive} brokerNotDisclosed{Broker not disclosed} discriminatoryRule{Discriminatory rule} other{Other}}",
+  "@reportReasonLabel": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "reportDismiss": "Dismiss",
+  "reportTakeAction": "Take action",
+  "reportDismissConfirm": "No breach found. The item is shown again and every reporter is told.",
+  "reportActionReviewConfirm": "The review stays hidden and every reporter is told.",
+  "reportActionListingTitle": "Reject this listing",
+  "reportMessage": "Message to the publisher (optional)",
+  "reportDecided": "Decision saved; reporters told",
+  "reviewsFilterLabel": "{filter, select, attention{Needs attention} hidden{Hidden} visible{Visible} other{All}}",
+  "@reviewsFilterLabel": {
+    "placeholders": {
+      "filter": {}
+    }
+  },
+  "reviewsSearch": "Search by listing or review text",
+  "reviewsEmpty": "No reviews here.",
+  "reviewStateLabel": "{state, select, visible{Visible} flagged{Flagged} hidden{Hidden} other{Unknown}}",
+  "@reviewStateLabel": {
+    "placeholders": {
+      "state": {}
+    }
+  },
+  "reviewHide": "Hide review",
+  "reviewShow": "Show review",
+  "replyHide": "Hide reply",
+  "replyShow": "Show reply",
+  "reviewReason": "Reason (kept in the audit log)",
+  "reviewUpdated": "Review updated",
+  "reviewReplyLabel": "Reply",
+  "gapsTitle": "Searches with no results",
+  "gapsNote": "Places people searched where nothing was found. Add localities and aliases for them.",
+  "gapsEmptyTitle": "No empty searches",
+  "gapsEmptyBody": "Every searched place found homes in this period.",
+  "gapsDays": "{days, plural, =1{Last day} other{Last {days} days}}",
+  "@gapsDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "gapsLine": "{zero} of {searches} searches found nothing",
+  "@gapsLine": {
+    "placeholders": {
+      "zero": {},
+      "searches": {}
+    }
+  },
+  "gapsFiltered": "{count} of them with filters applied",
+  "@gapsFiltered": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "trafficTitle": "Blocked scraping",
+  "trafficNote": "Accounts, devices and networks blocked for reading listings too fast in the last 30 days. Devices and networks are anonymous.",
+  "trafficEmptyTitle": "No blocks",
+  "trafficEmptyBody": "No one was blocked in the last 30 days.",
+  "trafficKind": "{kind, select, account{Account} device{Device} network{Network} other{Other}}",
+  "@trafficKind": {
+    "placeholders": {
+      "kind": {}
+    }
+  },
+  "trafficBlocks": "{count, plural, =1{Blocked once} other{Blocked {count} times}}",
+  "@trafficBlocks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trafficEndpoint": "{endpoint, select, search{Search} details{Listing details} other{Other}}",
+  "@trafficEndpoint": {
+    "placeholders": {
+      "endpoint": {}
+    }
+  },
+  "trafficLast": "Last {when}",
+  "@trafficLast": {
+    "placeholders": {
+      "when": {}
+    }
+  },
+  "contentTicketCategories": "Ticket categories",
+  "ticketCatNew": "New category",
+  "ticketCatCode": "Code",
+  "ticketCatCodeHint": "Letters and digits starting with a small letter, such as billingQuestion. It cannot be changed later.",
+  "ticketCatCodeInvalid": "Start with a small letter and use only letters and digits (at most 40).",
+  "ticketCatLabel": "Label shown in the app",
+  "ticketCatActive": "Offered in the app",
+  "ticketCatOtherFixed": "Always offered: emailed tickets use it.",
+  "ticketCatSaved": "Categories saved",
+  "ticketCatEmpty": "No categories yet.",
+  "legalEmpty": "Nothing published yet. The app and website show these pages once published.",
+  "legalPublish": "Publish new version",
+  "legalVersion": "Version {version}, published {date}",
+  "@legalVersion": {
+    "placeholders": {
+      "version": {},
+      "date": {}
+    }
+  },
+  "legalTypeLabel": "{type, select, terms{Terms of use} privacy{Privacy notice} refund{Refund policy} other{Document}}",
+  "@legalTypeLabel": {
+    "placeholders": {
+      "type": {}
+    }
+  },
+  "legalTitle": "Title",
+  "legalMaterial": "Material change: every user must accept it again",
+  "legalSectionHeading": "Section heading",
+  "legalSectionBody": "Section text",
+  "legalAddSection": "Add section",
+  "legalRemoveSection": "Remove section",
+  "legalPublished": "New version published",
+  "legalReviewNote": "Publish only text approved by your legal adviser. Versions are kept and never edited.",
+  "legalSections": "{count, plural, =1{1 section} other{{count} sections}}",
+  "@legalSections": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordsBlocked": "Blocked phrases (listings)",
+  "wordsAbusive": "Abusive words (reviews and replies)",
+  "wordsHint": "One phrase per line",
+  "wordsSaved": "List saved",
+  "wordsCount": "{count, plural, =0{No phrases} =1{1 phrase} other{{count} phrases}}",
+  "@wordsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "localitySearch": "Search by name, city or PIN code",
+  "localityNew": "New locality",
+  "localityName": "Locality name",
+  "city": "City",
+  "state": "State",
+  "district": "District",
+  "pincodesLabel": "PIN codes, separated by commas",
+  "pincodesError": "Each PIN code must be 6 digits and not start with 0.",
+  "latitude": "Latitude of the centre",
+  "longitude": "Longitude of the centre",
+  "coordError": "Enter a point in India.",
+  "aliasesHint": "Aliases, one per line (old names, short names, landmarks)",
+  "localitySaved": "Locality saved. Search suggestions update within seconds.",
+  "localityEmpty": "No localities found.",
+  "localityLine": "{city}, {state} - {pincodes}",
+  "@localityLine": {
+    "placeholders": {
+      "city": {},
+      "state": {},
+      "pincodes": {}
+    }
+  },
+  "costsTitle": "Monthly costs",
+  "costsOpen": "Open",
+  "costsNote": "Enter each provider's cost from its invoice. Usage beside each line is measured by BricksMela.",
+  "back": "Back",
+  "previousMonth": "Previous month",
+  "nextMonth": "Next month",
+  "costTotal": "Total this month",
+  "costPrevious": "Previous month",
+  "costLines": "Costs by provider",
+  "costNotEntered": "Not entered",
+  "costAmount": "Amount from the invoice",
+  "costNote": "Note (invoice number)",
+  "costClear": "Clear this cost",
+  "costSaved": "Cost saved.",
+  "costItemLabel": "{item, select, vps{VPS} r2{Cloudflare R2} zeptomail{ZeptoMail} firebase{Firebase} metaWhatsapp{Meta WhatsApp} razorpayFees{Razorpay fees} cashfreeFees{Cashfree fees} googleFees{Google Play fees} msg91{MSG91} setu{Setu} other{Other}}",
+  "@costItemLabel": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "measureStorage": "{photos} photos, {gb} GB",
+  "@measureStorage": {
+    "placeholders": {
+      "photos": {},
+      "gb": {}
+    }
+  },
+  "measureEmails": "{count} emails sent",
+  "@measureEmails": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "measurePushes": "{count} pushes sent",
+  "@measurePushes": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "measureWhatsApp": "{codes} codes, {messages} messages",
+  "@measureWhatsApp": {
+    "placeholders": {
+      "codes": {},
+      "messages": {}
+    }
+  },
+  "measureSms": "{codes} codes, {messages} messages",
+  "@measureSms": {
+    "placeholders": {
+      "codes": {},
+      "messages": {}
+    }
+  },
+  "measureKyc": "{count} verifications started",
+  "@measureKyc": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "measurePayments": "{count} payments, {amount}",
+  "@measurePayments": {
+    "placeholders": {
+      "count": {},
+      "amount": {}
+    }
+  },
+  "duplicateReason": "{reason, select, address{Same address} location{Same spot, same type} photo{Same photo} name{Same name} other{Similar}}",
+  "@duplicateReason": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "duplicateSamePublisher": "Same publisher",
+  "duplicateConfirmed": "Confirmed: same property",
+  "duplicateSame": "Same property",
+  "duplicateSeparate": "Separate",
+  "duplicateConfirmedToast": "Confirmed. Search shows one card with \"Also listed by\".",
+  "duplicateSeparated": "Separated. Both listings show on their own again.",
+  "documentsSent": "Documents sent by the publisher",
+  "documentItem": "Document {number}",
+  "@documentItem": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "documentsPrivate": "Links work for 10 minutes. Documents are deleted 30 days after your decision.",
+  "contentPlaces": "Typed places",
+  "placesHelp": "Nearby places publishers typed that are not in the place list. Add real ones in Localities, then mark them added.",
+  "placesEmpty": "Nothing to curate",
+  "placesEmptyBody": "Places typed by publishers will appear here.",
+  "placeListings": "{count, plural, =1{Typed in 1 listing} other{Typed in {count} listings}}",
+  "@placeListings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "placeAdded": "Added to the list",
+  "placeDismiss": "Dismiss",
+  "placeAddedToast": "Marked as added",
+  "placeDismissedToast": "Dismissed",
+  "notFoundTitle": "Page not found",
+  "notFoundBody": "This address is not part of the staff panel. It may be mistyped or out of date.",
+  "openPanel": "Open the panel"
+}

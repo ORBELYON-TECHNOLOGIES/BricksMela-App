@@ -1,0 +1,305 @@
+{
+  "@@locale": "en",
+  "saveFavourite": "Save to favourites",
+  "removeFavourite": "Remove from favourites",
+  "signUpToSave": "Sign up as a tenant to save homes you like.",
+  "featured": "Featured",
+  "unlockCaption": "Unlock with a tenant plan",
+  "unlockTitle": "Unlock everything with a tenant plan",
+  "unlockBody": "One plan opens every listing on BricksMela while it is active.",
+  "unlockPhotos": "All photos of every home",
+  "unlockDetails": "Full details, rooms, rules and charges",
+  "unlockAddress": "Locality, PIN code and the full address",
+  "unlockContact": "The owner or broker's phone and WhatsApp",
+  "unlockReviews": "Reviews, replies and honest signals",
+  "unlockButtonPlain": "Unlock everything",
+  "previewOnlyPublisher": "Owners and brokers see the free preview only. Search and tenant plans are for tenant accounts.",
+  "photoCounter": "{index} of {total}",
+  "@photoCounter": {
+    "placeholders": {
+      "index": {},
+      "total": {}
+    }
+  },
+  "moveInTitle": "Total move-in cost",
+  "moveInPartial": "Total of the stated amounts",
+  "moveInNotStated": "Not stated by the publisher",
+  "roomOptions": "Room options",
+  "bedsAvailable": "{count, plural, =0{Full} =1{1 bed available} other{{count} beds available}}",
+  "@bedsAvailable": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "perPerson": "{amount} / person / month",
+  "@perPerson": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "deposit": "Security deposit",
+  "keyFacts": "Key facts",
+  "factType": "Type",
+  "factArea": "Built-up area",
+  "areaSqft": "{area} sq. ft.",
+  "@areaSqft": {
+    "placeholders": {
+      "area": {}
+    }
+  },
+  "factFloor": "Floor",
+  "floorOf": "{floor} of {total}",
+  "@floorOf": {
+    "placeholders": {
+      "floor": {},
+      "total": {}
+    }
+  },
+  "factWashrooms": "Washrooms",
+  "factAge": "Property age",
+  "ageYears": "{count, plural, =0{New} =1{1 year} other{{count} years}}",
+  "@ageYears": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "factFacing": "Facing",
+  "factFurnishing": "Furnishing",
+  "amenities": "Amenities",
+  "furnishingItems": "What is provided",
+  "food": "Food",
+  "foodExtra": "Extra {amount} / month",
+  "@foodExtra": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "charges": "Rent and charges",
+  "rent": "Monthly rent",
+  "advanceRent": "Advance rent",
+  "maintenance": "Maintenance",
+  "included": "Included in rent",
+  "extraAmount": "Extra {amount}",
+  "@extraAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "paidSeparately": "Paid separately",
+  "electricity": "Electricity",
+  "water": "Water",
+  "brokerage": "Brokerage",
+  "negotiable": "Rent negotiable",
+  "depositTerms": "Deposit refund",
+  "rules": "House rules",
+  "whoCanStay": "Who can stay",
+  "gender": "For",
+  "ruleCouples": "Unmarried couples",
+  "ruleVisitors": "Visitors",
+  "ruleOvernight": "Overnight guests",
+  "ruleSmoking": "Smoking",
+  "ruleAlcohol": "Alcohol",
+  "rulePets": "Pets",
+  "ruleNonVeg": "Non-veg cooking",
+  "ruleOwner": "Owner lives on premises",
+  "allowed": "Allowed",
+  "notAllowed": "Not allowed",
+  "gate": "Gate timings",
+  "gateHours": "{open} to {close}",
+  "@gateHours": {
+    "placeholders": {
+      "open": {},
+      "close": {}
+    }
+  },
+  "terms": "Rental terms",
+  "availability": "Availability",
+  "agreement": "Agreement",
+  "lockIn": "Lock-in period",
+  "notice": "Notice period",
+  "location": "Location",
+  "locationExact": "Exact location",
+  "locationApprox": "Approximate location",
+  "aboutKm": "About {km} km away",
+  "@aboutKm": {
+    "placeholders": {
+      "km": {}
+    }
+  },
+  "exactKm": "{km} km away",
+  "@exactKm": {
+    "placeholders": {
+      "km": {}
+    }
+  },
+  "addressOnCall": "Exact address shared on call",
+  "landmark": "Landmark",
+  "nearby": "Nearby places",
+  "asStated": "As stated by the publisher",
+  "about": "About this home",
+  "signalNewToday": "New today",
+  "signalUpdated": "Updated {when}",
+  "@signalUpdated": {
+    "placeholders": {
+      "when": {}
+    }
+  },
+  "signalViewed": "{count} people viewed today",
+  "@signalViewed": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "signalSaved": "Saved by {count} people",
+  "@signalSaved": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "signalBelowTypical": "Below typical rent for this area",
+  "signalConfirmed": "Recently confirmed",
+  "signalNotConfirmed": "Not confirmed recently",
+  "publisherSince": "On BricksMela since {date}",
+  "@publisherSince": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "whatsappVerified": "WhatsApp verified",
+  "showNumber": "Show number",
+  "bestTime": "Best time to call: {window}",
+  "@bestTime": {
+    "placeholders": {
+      "window": {}
+    }
+  },
+  "call": "Call",
+  "whatsapp": "WhatsApp",
+  "whatsappMessage": "Hi, I found \"{name}\" on BricksMela and I am interested. Is it still available?",
+  "@whatsappMessage": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactTitle": "Contact {name}",
+  "@contactTitle": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tapsLeft": "{count} number views left today",
+  "@tapsLeft": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "cannotOpen": "We couldn't open that app on this device.",
+  "tag": "I am interested",
+  "tagged": "Interest sent",
+  "tagTitle": "Share your interest",
+  "tagIntro": "Tag is optional. The owner sees only what you choose to share below, and only after you confirm.",
+  "tagShareName": "Your name: {name}",
+  "@tagShareName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagShareVia": "How may they contact you on +91 {number}?",
+  "@tagShareVia": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "tagShareNumberPending": "How may they contact you? You will verify your WhatsApp number next.",
+  "tagMessage": "Message",
+  "tagMessageHint": "For example, when you would like to visit",
+  "tagRoomOption": "Room option you are interested in",
+  "tagConsent": "I agree to share these details with the publisher of this listing.",
+  "tagNeedMethod": "Choose at least one way to be contacted.",
+  "tagConfirm": "Send my interest",
+  "tagSent": "Interest sent. The publisher can now contact you.",
+  "tagWithdraw": "Withdraw interest",
+  "tagWithdrawTitle": "Withdraw your interest?",
+  "tagWithdrawBody": "The publisher will no longer see your number. You can Tag again later.",
+  "tagWithdrawn": "Your interest has been withdrawn.",
+  "reviews": "Reviews",
+  "reviewWrite": "Rate this home",
+  "reviewEdit": "Edit your review",
+  "reviewStars": "{count, plural, =1{1 star} other{{count} stars}}",
+  "@reviewStars": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewComment": "Your comment",
+  "reviewHint": "What should the next tenant know?",
+  "reviewSaved": "Thank you. Your review has been submitted.",
+  "reviewDelete": "Delete my review",
+  "reviewDeleted": "Your review has been deleted.",
+  "reviewNeedsTag": "You can review a home after you Tag it, while your plan is active.",
+  "ownerReply": "Reply from the publisher",
+  "alsoListedBy": "Also listed by",
+  "reportTitle": "Report this listing",
+  "reportReviewTitle": "Report this review",
+  "reportReason": "What is wrong?",
+  "reportNote": "Anything else we should know?",
+  "reportSend": "Send report",
+  "reportSent": "Thank you. We will review it and tell you the outcome.",
+  "favouritesTitle": "Favourites",
+  "favouritesEmptyTitle": "No favourites yet",
+  "favouritesEmptyBody": "Tap the heart on any home to keep it here.",
+  "favouritesSignedOut": "Sign up as a tenant to save homes and compare them.",
+  "startSearching": "Search homes",
+  "compare": "Compare",
+  "compareSelected": "Compare ({count})",
+  "@compareSelected": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "comparePick": "Select 2 or 3 homes to compare",
+  "compareLocked": "Unlock to compare",
+  "compareTitle": "Compare homes",
+  "selectForCompare": "Select to compare",
+  "taggedTitle": "Tagged",
+  "taggedEmptyTitle": "Nothing tagged yet",
+  "taggedEmptyBody": "When you tell an owner you are interested, the home appears here.",
+  "taggedOn": "Tagged on {date}",
+  "@taggedOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "taggedShared": "You shared: {methods}",
+  "@taggedShared": {
+    "placeholders": {
+      "methods": {}
+    }
+  },
+  "withdrawnOn": "Withdrawn",
+  "contactHidden": "Subscribe again to see the contact details.",
+  "rate": "Rate",
+  "yourRating": "Your rating: {stars}",
+  "@yourRating": {
+    "placeholders": {
+      "stars": {}
+    }
+  },
+  "listingGone": "This listing is no longer available.",
+  "listingGoneBody": "It may have been rented out or removed by the publisher.",
+  "linkCopied": "Link copied",
+  "share": "Share listing",
+  "whatsappOn": "WhatsApp: +91 {number}",
+  "@whatsappOn": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "idVerified": "Verified ID"
+}

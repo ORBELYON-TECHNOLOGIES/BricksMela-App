@@ -1,0 +1,6 @@
+arb-dir: lib/l10n
+template-arb-file: plans_en.arb
+output-localization-file: plans_l10n.dart
+output-class: PlansL10n
+output-dir: lib/l10n/gen
+nullable-getter: false

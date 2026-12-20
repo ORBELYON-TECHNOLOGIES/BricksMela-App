@@ -1,0 +1,264 @@
+{
+  "@@locale": "en",
+  "appName": "BricksMela",
+  "poweredBy": "Powered by ORBELYON TECHNOLOGIES",
+  "actionContinue": "Continue",
+  "actionCancel": "Cancel",
+  "actionSave": "Save",
+  "actionRetry": "Try again",
+  "actionClose": "Close",
+  "actionDone": "Done",
+  "actionDelete": "Delete",
+  "actionEdit": "Edit",
+  "actionSubmit": "Submit",
+  "actionReport": "Report",
+  "actionSignIn": "Sign in",
+  "actionSignUp": "Sign up",
+  "optional": "(optional)",
+  "yes": "Yes",
+  "no": "No",
+  "notStated": "Not stated",
+  "showPassword": "Show or hide password",
+  "increase": "Increase",
+  "decrease": "Decrease",
+  "errTitle": "Something went wrong",
+  "errNetwork": "We couldn't reach BricksMela. Check your connection and try again.",
+  "errServer": "Something went wrong on our side. Please try again in a moment.",
+  "errRateLimited": "Please wait a moment and try again.",
+  "errRateLimitedSeconds": "Please wait {seconds} seconds and try again.",
+  "@errRateLimitedSeconds": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+  "errUnauthorized": "The email, password or code is not correct.",
+  "errSessionExpired": "You have been signed out. Please sign in again.",
+  "errForbidden": "This action is not available for your account.",
+  "errNotFound": "We couldn't find that. It may no longer be available.",
+  "errValidation": "Please correct the highlighted fields.",
+  "errInvalidCode": "That code is wrong or has expired. Check it and try again.",
+  "errPlanRequired": "You need an active plan to do this.",
+  "errNumberNotVerified": "Verify your WhatsApp number first.",
+  "errFairUse": "You have reached today's fair-use limit. It resets at midnight IST.",
+  "errAlreadyTagged": "You have already tagged this property.",
+  "errNameMismatch": "The name you typed does not match the name on your account.",
+  "errSuspended": "Your account is suspended. Open Help to see the reason or to appeal.",
+  "errIntegrity": "This action is not available on this device. You can still browse listings.",
+  "errPromo": "This promo code is not valid for this purchase.",
+  "errEmailInUse": "An account already exists for this email. Sign in instead.",
+  "errWeakPassword": "Choose a stronger password of 8 to 64 characters.",
+  "errDailyLimit": "You have reached today's limit. Please try again tomorrow.",
+  "errConflict": "This can't be done right now. Refresh and try again.",
+  "offlineTitle": "You are offline",
+  "amountPerMonth": "{amount} / month",
+  "@amountPerMonth": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "amountFromPerMonth": "From {amount} / month",
+  "@amountFromPerMonth": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "rentOnRequest": "Rent not stated",
+  "ratingSummary": "{rating} ({count})",
+  "@ratingSummary": {
+    "placeholders": {
+      "rating": {},
+      "count": {}
+    }
+  },
+  "ratingSemantics": "Rated {rating} out of 5 from {count} reviews",
+  "@ratingSemantics": {
+    "placeholders": {
+      "rating": {},
+      "count": {}
+    }
+  },
+  "noReviewsYet": "No reviews yet",
+  "morePhotos": "+{count} photos",
+  "@morePhotos": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "timeJustNow": "Just now",
+  "timeMinutesAgo": "{count} min ago",
+  "@timeMinutesAgo": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "timeHoursAgo": "{count} h ago",
+  "@timeHoursAgo": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "timeDaysAgo": "{count, plural, =1{1 day ago} other{{count} days ago}}",
+  "@timeDaysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "availableNow": "Available now",
+  "availableFrom": "Available from {date}",
+  "@availableFrom": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "hours24": "24 hours",
+  "daysCount": "{count, plural, =1{1 day} other{{count} days}}",
+  "@daysCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthsCount": "{count, plural, =1{1 month} other{{count} months}}",
+  "@monthsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roleLabel": "{role, select, owner{Owner} broker{Broker} tenant{Tenant} other{Member}}",
+  "@roleLabel": {
+    "placeholders": {
+      "role": {}
+    }
+  },
+  "categoryLabel": "{category, select, house{House} villa{Villa} flat{Flat / Apartment} pg{PG} hostel{Hostel} roommate{Room / Roommate} other{Property}}",
+  "@categoryLabel": {
+    "placeholders": {
+      "category": {}
+    }
+  },
+  "listingStatusLabel": "{status, select, draft{Draft} pendingReview{Pending review} changesRequested{Changes requested} live{Live} liveNotConfirmed{Live - not confirmed recently} pausedNotConfirmed{Paused - not confirmed} pausedPlanExpired{Paused - plan expired} pausedByPublisher{Paused by you} full{Full} rented{Rented} suspended{Suspended} rejected{Rejected} deleted{Deleted} other{Unknown}}",
+  "@listingStatusLabel": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "bhkLabel": "{bhk, select, rk1{1 RK} bhk1{1 BHK} bhk2{2 BHK} bhk3{3 BHK} bhk4{4 BHK} bhk5{5 BHK} privateRoom{Private room} sharedRoom{Shared room} other{Room}}",
+  "@bhkLabel": {
+    "placeholders": {
+      "bhk": {}
+    }
+  },
+  "sharingLabel": "{sharing, select, single{Single} twoSharing{Double sharing} threeSharing{Triple sharing} fourPlus{4 or more sharing} other{Sharing}}",
+  "@sharingLabel": {
+    "placeholders": {
+      "sharing": {}
+    }
+  },
+  "furnishingLabel": "{level, select, furnished{Furnished} semiFurnished{Semi-furnished} unfurnished{Unfurnished} other{Not stated}}",
+  "@furnishingLabel": {
+    "placeholders": {
+      "level": {}
+    }
+  },
+  "foodLabel": "{food, select, included{Food included in rent} extraCost{Food at extra cost} notAvailable{Food not available} other{Not stated}}",
+  "@foodLabel": {
+    "placeholders": {
+      "food": {}
+    }
+  },
+  "mealLabel": "{meal, select, breakfast{Breakfast} lunch{Lunch} dinner{Dinner} other{Meal}}",
+  "@mealLabel": {
+    "placeholders": {
+      "meal": {}
+    }
+  },
+  "dietLabel": "{diet, select, veg{Veg} nonVeg{Non-veg} both{Veg and non-veg} other{Not stated}}",
+  "@dietLabel": {
+    "placeholders": {
+      "diet": {}
+    }
+  },
+  "preferenceLabel": "{preference, select, family{Family} bachelorMen{Bachelor men} bachelorWomen{Bachelor women} students{Students} workingProfessionals{Working professionals} couples{Couples} other{Anyone}}",
+  "@preferenceLabel": {
+    "placeholders": {
+      "preference": {}
+    }
+  },
+  "genderLabel": "{gender, select, male{Men} female{Women} any{Any gender} other{Not stated}}",
+  "@genderLabel": {
+    "placeholders": {
+      "gender": {}
+    }
+  },
+  "nearbyLabel": "{category, select, metro{Metro} railway{Railway station} busStop{Bus stop} landmark{Landmark} market{Market} hospital{Hospital} school{School / College} office{Office area} other{Other}}",
+  "@nearbyLabel": {
+    "placeholders": {
+      "category": {}
+    }
+  },
+  "bandLabel": "{band, select, under500m{Under 500 m} km05to1{0.5 - 1 km} km1to2{1 - 2 km} km2to5{2 - 5 km} km5plus{5 km+} other{Nearby}}",
+  "@bandLabel": {
+    "placeholders": {
+      "band": {}
+    }
+  },
+  "photoLabel": "{label, select, mainRoom{Main room} livingRoom{Living room} diningRoom{Dining room} bedroom1{Bedroom 1} bedroom2{Bedroom 2} bedroom3{Bedroom 3} bedroom4{Bedroom 4} bedroom5{Bedroom 5} kitchen{Kitchen} washroom{Washroom} balcony{Balcony} exterior{Exterior} entrance{Entrance} parking{Parking} commonArea{Common area} amenities{Amenities} other{Photo}}",
+  "@photoLabel": {
+    "placeholders": {
+      "label": {}
+    }
+  },
+  "leadStatusLabel": "{status, select, fresh{New} contacted{Contacted} visitScheduled{Visit scheduled} negotiation{Negotiation} converted{Converted} closed{Closed} other{Unknown}}",
+  "@leadStatusLabel": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "sortLabel": "{sort, select, bestMatch{Best Match} nearest{Nearest first} farthest{Farthest first} rentLowToHigh{Rent: Low to High} rentHighToLow{Rent: High to Low} newest{Newest first} oldest{Oldest first} recentlyUpdated{Recently updated} depositLow{Lowest security deposit} depositHigh{Highest security deposit} rentPerSqftLow{Lowest rent per sq. ft.} rentPerSqftHigh{Highest rent per sq. ft.} areaLargest{Largest area first} areaSmallest{Smallest area first} availableSoonest{Available soonest} highestRated{Highest rated} mostReviewed{Most reviewed} mostComplete{Most photos / most complete} other{Sort}}",
+  "@sortLabel": {
+    "placeholders": {
+      "sort": {}
+    }
+  },
+  "flagLabel": "{flag, select, foodIncluded{Food included} foodAvailable{Food available} rating4Plus{Rated 4+ stars} recentlyConfirmed{Recently confirmed} electricityIncluded{Electricity included} maintenanceIncluded{Maintenance included} noBrokerage{No brokerage} couplesAllowed{Unmarried couples allowed} visitorsAllowed{Visitors allowed} petsAllowed{Pets allowed} nonVegAllowed{Non-veg allowed} smokingAllowed{Smoking allowed} access24h{24-hour access} ownerNotOnPremises{Owner not on premises} attachedWashroom{Attached washroom} bikeParking{Bike parking} carParking{Car parking} lift{Lift} powerBackup{Power backup} gasPipeline{Gas pipeline} wifi{Wi-Fi} gated{Gated / security} ac{AC} nearMetro{Metro nearby} nearRailway{Railway station nearby} nearBusStop{Bus stop nearby} other{Filter}}",
+  "@flagLabel": {
+    "placeholders": {
+      "flag": {}
+    }
+  },
+  "reportReasonLabel": "{reason, select, fake{Fake listing} rented{Already rented / not available} wrongDetails{Wrong details} wrongLocation{Wrong location} duplicate{Duplicate} offensive{Offensive content} brokerNotDisclosed{Broker not disclosed} discriminatoryRule{Discriminatory rule} other{Something else}}",
+  "@reportReasonLabel": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "ticketStatusLabel": "{status, select, open{Open} inProgress{In progress} waitingForUser{Waiting for you} resolved{Resolved} closed{Closed} other{Unknown}}",
+  "@ticketStatusLabel": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "moveInItemLabel": "{item, select, deposit{Security deposit} advanceRent{Advance rent} firstMonthRent{First month's rent} brokerage{Brokerage} oneTimeCharges{One-time charges} other{Charge}}",
+  "@moveInItemLabel": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "notificationTypeLabel": "{type, select, leads{New leads} listingStatus{Listing updates} plan{Plan reminders} availability{Availability reminders} reviews{New reviews} savedSearch{Saved-search alerts} support{Support replies} refunds{Refund status} other{Notifications}}",
+  "@notificationTypeLabel": {
+    "placeholders": {
+      "type": {}
+    }
+  },
+  "placeKindLabel": "{kind, select, pincode{PIN code} locality{Locality} city{City} landmark{Landmark} area{Area} district{District} state{State} other{Place}}",
+  "@placeKindLabel": {
+    "placeholders": {
+      "kind": {}
+    }
+  }
+}

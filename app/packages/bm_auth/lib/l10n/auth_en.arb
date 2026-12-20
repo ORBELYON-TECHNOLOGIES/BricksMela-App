@@ -1,0 +1,118 @@
+{
+  "@@locale": "en",
+  "intro1Title": "Homes to rent, all across India",
+  "intro1Body": "Houses, villas, flats, PGs, hostels and rooms. Rent only: never for sale.",
+  "intro2Title": "Search free. Unlock everything with one plan.",
+  "intro2Body": "See a free preview of every home. A tenant plan opens all photos, details, the address and the owner's number.",
+  "intro3Title": "Honest, verified, respectful",
+  "intro3Body": "Signed declarations, WhatsApp-verified numbers and real reviews. No commission and no fake urgency.",
+  "introSkip": "Skip",
+  "introNext": "Next",
+  "getStarted": "Create an account",
+  "haveAccount": "I already have an account",
+  "browseAsGuest": "Browse as a guest",
+  "roleTitle": "How will you use BricksMela?",
+  "roleSubtitle": "Choose one. The app adapts to your role.",
+  "roleOwnerBody": "I own a property and want to rent it out.",
+  "roleBrokerBody": "I list properties for owners and disclose my brokerage.",
+  "roleTenantBody": "I am looking for a home, a PG or a roommate.",
+  "roleFixedNote": "Your role cannot be changed later. If you need a second role, sign up again with a second email address.",
+  "roleContinueAs": "Continue as {role}",
+  "@roleContinueAs": {
+    "placeholders": {
+      "role": {}
+    }
+  },
+  "signUpTitle": "Create your account",
+  "signUpSubtitle": "You are signing up as {role}.",
+  "@signUpSubtitle": {
+    "placeholders": {
+      "role": {}
+    }
+  },
+  "fullName": "Full name",
+  "fullNameHint": "As it should appear on your signature",
+  "fullNameError": "Enter your first and last name.",
+  "email": "Email address",
+  "emailError": "Enter a valid email address.",
+  "password": "Password",
+  "passwordHelper": "8 to 64 characters.",
+  "passwordError": "Use 8 to 64 characters.",
+  "usePassword": "Set a password as well",
+  "usePasswordHint": "Otherwise you sign in with a code sent to your email.",
+  "ageConfirm": "I confirm that I am 18 years of age or older.",
+  "termsAccept": "I accept the Terms of use and the Privacy notice.",
+  "viewTerms": "Terms of use",
+  "viewPrivacy": "Privacy notice",
+  "promoOptIn": "Send me offers and news. You can turn this off at any time.",
+  "consentRequired": "Please confirm both statements to continue.",
+  "continueWithGoogle": "Continue with Google",
+  "orDivider": "or",
+  "signInTitle": "Welcome back",
+  "signInSubtitle": "Sign in to continue.",
+  "signInWithCode": "Email me a code",
+  "signInWithPassword": "Use my password",
+  "forgotPassword": "Forgot password?",
+  "noAccount": "New to BricksMela? Create an account",
+  "googleNoAccount": "No BricksMela account uses this Google account yet. Choose a role to create one.",
+  "resetTitle": "Reset your password",
+  "resetBody": "We will email you a code. Enter it with your new password. Resetting signs you out on other devices.",
+  "resetSend": "Email me a code",
+  "newPassword": "New password",
+  "resetDone": "Your password has been changed. Please sign in.",
+  "codeTitle": "Enter the 6-digit code",
+  "codeSentEmail": "We sent a code to {email}. It is valid for 10 minutes.",
+  "@codeSentEmail": {
+    "placeholders": {
+      "email": {}
+    }
+  },
+  "codeSentWhatsApp": "We sent a code on WhatsApp to +91 {number}. It is valid for 10 minutes.",
+  "@codeSentWhatsApp": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "codeLabel": "Verification code",
+  "codeResend": "Resend code",
+  "codeResendIn": "Resend in {seconds} s",
+  "@codeResendIn": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+  "codeResent": "A new code has been sent.",
+  "codeVerify": "Verify",
+  "waTitle": "Verify your WhatsApp number",
+  "waBody": "Your number is verified once before it is ever shown or shared. Verification proves you control the number.",
+  "waNumber": "WhatsApp number",
+  "waNumberError": "Enter a 10-digit Indian mobile number.",
+  "waSend": "Send code on WhatsApp",
+  "waVerified": "Your WhatsApp number is verified.",
+  "codeSentSms": "We sent a code by SMS to +91 {number}. It is valid for 10 minutes.",
+  "@codeSentSms": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "codeSentSmsIfKnown": "If +91 {number} is verified on a BricksMela account, we sent it a code by SMS. It is valid for 10 minutes.",
+  "@codeSentSmsIfKnown": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "smsSend": "Send code by SMS",
+  "callTitle": "Add a calling number",
+  "callBody": "Tenants call this number; WhatsApp messages still go to your WhatsApp number. We verify it with a code by SMS.",
+  "callNumber": "Calling number",
+  "callVerified": "Your calling number is verified.",
+  "phoneSignInAction": "Sign in with your phone number",
+  "phoneSignInTitle": "Sign in with your phone",
+  "phoneSignInBody": "Enter the WhatsApp or calling number verified on your account. We will send a code by SMS.",
+  "phoneNumber": "Mobile number",
+  "legalUpdateTitle": "Our terms have changed",
+  "legalUpdateBody": "We have made an important change to our terms and privacy notice. Please read and accept them to continue.",
+  "legalAccept": "I accept the updated terms",
+  "legalRead": "Read the terms",
+  "signOut": "Sign out"
+}

@@ -1,0 +1,57 @@
+# BricksMela apps (public app, Super Admin app, shared packages, website).
+
+# Secrets never belong in the repository (SRS SEC-05).
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.p12
+
+# Flutter and Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec_overrides.yaml
+**/test/**/failures/
+
+# Android
+.gradle/
+.kotlin/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+*.hprof
+output-metadata.json
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# Website tooling (Cloudflare Pages)
+node_modules/
+.wrangler/
+
+# Logs, editors and OS files
+*.log
+.idea/
+.vscode/
+*.iml
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+*.swp
+.DS_Store
+Thumbs.db

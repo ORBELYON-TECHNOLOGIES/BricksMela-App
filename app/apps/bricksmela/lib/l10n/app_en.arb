@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+  "tabHome": "Home",
+  "tabFavourites": "Favourites",
+  "tabTagged": "Tagged",
+  "tabAccount": "Account",
+  "tabDashboard": "Dashboard",
+  "tabListings": "Listings",
+  "tabLeads": "Leads",
+  "notFoundTitle": "Page not found",
+  "notFoundBody": "This link does not open anything in BricksMela.",
+  "goHome": "Go to home",
+  "updateTitle": "Update BricksMela",
+  "updateBody": "This version is no longer supported. Please update to continue.",
+  "configMissingTitle": "App not configured",
+  "configMissingBody": "This build has no API address. Build it with --dart-define=BM_API_BASE_URL=https://api.bricksmela.com/v1"
+}

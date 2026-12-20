@@ -1,0 +1,6 @@
+arb-dir: lib/l10n
+template-arb-file: post_en.arb
+output-localization-file: post_l10n.dart
+output-class: PostL10n
+output-dir: lib/l10n/gen
+nullable-getter: false

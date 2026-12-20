@@ -1,0 +1,22 @@
+name: bricksmela_workspace
+description: BricksMela public app, its packages and the website. Independent of the Super Admin app.
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+
+workspace:
+  - packages/bm_design
+  - packages/bm_api
+  - packages/bm_core
+  - packages/bm_auth
+  - packages/bm_listing
+  - packages/bm_search
+  - packages/bm_plans
+  - packages/bm_post
+  - packages/bm_leads
+  - packages/bm_account
+  - apps/bricksmela
+
+dev_dependencies:
+  flutter_lints: ^6.0.0

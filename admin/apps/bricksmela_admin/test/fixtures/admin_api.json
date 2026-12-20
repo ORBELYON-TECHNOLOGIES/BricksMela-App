@@ -1,0 +1,1907 @@
+{
+  "GET /audit": {
+    "items": [
+      {
+        "action": "wordList.set",
+        "after": "{\"count\": 2}",
+        "at": "2026-11-02T10:02:24+05:30",
+        "before": "",
+        "id": "01a27078-d1fb-766e-b723-ec4b5cd17282",
+        "reason": "",
+        "staffName": "Owner Admin",
+        "target": "wordList:blocked"
+      },
+      {
+        "action": "legal.publish",
+        "after": "{\"version\": 1, \"material\": true}",
+        "at": "2026-11-02T10:02:24+05:30",
+        "before": "",
+        "id": "01a27078-d1f8-7ae8-82b0-b07c14e082de",
+        "reason": "",
+        "staffName": "Owner Admin",
+        "target": "legal:terms"
+      },
+      {
+        "action": "cost.save",
+        "after": "150000",
+        "at": "2026-11-02T10:02:24+05:30",
+        "before": "null",
+        "id": "01a27078-d1ff-720f-b674-a7d45f89e867",
+        "reason": "",
+        "staffName": "Owner Admin",
+        "target": "cost:2026-11:vps"
+      },
+      {
+        "action": "moderation.reject",
+        "after": "",
+        "at": "2026-11-02T10:02:24+05:30",
+        "before": "",
+        "id": "01a27078-d253-7009-a993-7e74485a58f4",
+        "reason": "saleOrRera Sale listings are not allowed.",
+        "staffName": "Owner Admin",
+        "target": "listing:01a27078-cfdc-7d52-b610-ece33721a4ff"
+      },
+      {
+        "action": "declaration.viewed",
+        "after": "",
+        "at": "2026-11-02T10:02:24+05:30",
+        "before": "",
+        "id": "01a27078-d226-7b4f-a1ae-0b2561bfbefe",
+        "reason": "",
+        "staffName": "Owner Admin",
+        "target": "listing:01a27078-cfdc-7d52-b610-ece33721a4ff"
+      },
+      {
+        "action": "promo.save",
+        "after": "{\"code\": \"MONSOON20\", \"kind\": \"percentOff\", \"totp\": \"386577\", \"roles\": [], \"value\": 20, \"endsAt\": null, \"startsAt\": null, \"planCodes\": [\"tenant30\"], \"totalLimit\": null, \"perUserLimit\": 1, \"minPayablePaise\": 0, \"pincodePrefixes\": [], \"firstPurchaseOnly\": false}",
+        "at": "2026-11-02T10:01:53+05:30",
+        "before": "",
+        "id": "01a27078-d1f4-79fd-a105-976f9d5d94e6",
+        "reason": "",
+        "staffName": "Owner Admin",
+        "target": "promo:MONSOON20"
+      },
+      {
+        "action": "faq.save",
+        "after": "{\"id\": \"01a27078-d1ed-7c3a-83c3-d295a799fb6a\", \"answer\": \"Refunds go back to the original payment method.\", \"category\": \"payments\", \"question\": \"How do refunds work?\", \"published\": true}",
+        "at": "2026-11-02T10:01:22+05:30",
+        "before": "",
+        "id": "01a27078-d1f0-7257-9825-2055e7951962",
+        "reason": "",
+        "staffName": "Owner Admin",
+        "target": "faq:01a27078-d1ed-7c3a-83c3-d295a799fb6a"
+      },
+      {
+        "action": "moderation.askDocuments",
+        "after": "",
+        "at": "2026-11-02T10:01:22+05:30",
+        "before": "",
+        "id": "01a27078-d1c5-7eb8-be51-367d21d70977",
+        "reason": "documentsNeeded Please send the electricity bill.",
+        "staffName": "Owner Admin",
+        "target": "listing:01a27078-cfdc-7d52-b610-ece33721a4ff"
+      },
+      {
+        "action": "ticket.reply",
+        "after": "{\"resolve\": false}",
+        "at": "2026-11-02T10:01:22+05:30",
+        "before": "",
+        "id": "01a27078-d1ec-7ab3-9963-a3a00d5ff3bb",
+        "reason": "",
+        "staffName": "Owner Admin",
+        "target": "ticket:01a27078-d1e2-7ab4-a4be-c52474f2f3e6"
+      },
+      {
+        "action": "staff.passwordChanged",
+        "after": "",
+        "at": "2026-11-02T10:01:02+05:30",
+        "before": "",
+        "id": "01a27078-cfae-7b88-88dd-df63e84e7c5c",
+        "reason": "",
+        "staffName": "Mita Bose",
+        "target": "staff:01a27078-ce29-78dc-be1f-1b799404be70"
+      },
+      {
+        "action": "staff.signIn",
+        "after": "{\"kind\": \"phone\"}",
+        "at": "2026-11-02T10:00:31+05:30",
+        "before": "",
+        "id": "01a27078-ceaa-7cb3-bb39-d3e7ea76194e",
+        "reason": "",
+        "staffName": "Mita Bose",
+        "target": "staff:01a27078-ce29-78dc-be1f-1b799404be70"
+      },
+      {
+        "action": "staff.passwordChanged",
+        "after": "",
+        "at": "2026-11-02T10:00:31+05:30",
+        "before": "",
+        "id": "01a27078-cda4-734b-8f03-a510b9581dae",
+        "reason": "",
+        "staffName": "Owner Admin",
+        "target": "staff:01a27078-cc05-732e-aa66-20d97bb25d7e"
+      },
+      {
+        "action": "staff.signIn",
+        "after": "{\"kind\": \"phone\"}",
+        "at": "2026-11-02T10:00:00+05:30",
+        "before": "",
+        "id": "01a27078-cca4-751b-bd27-2bb09e53315c",
+        "reason": "",
+        "staffName": "Owner Admin",
+        "target": "staff:01a27078-cc05-732e-aa66-20d97bb25d7e"
+      }
+    ]
+  },
+  "GET /content/faq": {
+    "items": [
+      {
+        "answer": "Refunds go back to the original payment method.",
+        "category": "payments",
+        "id": "01a27078-d1ed-7c3a-83c3-d295a799fb6a",
+        "published": true,
+        "question": "How do refunds work?"
+      }
+    ]
+  },
+  "GET /content/legal": {
+    "items": [
+      {
+        "material": true,
+        "publishedAt": "2026-11-02T10:02:24+05:30",
+        "sections": [
+          {
+            "body": "Renting only.",
+            "heading": "1. Use"
+          }
+        ],
+        "title": "Terms of use",
+        "type": "terms",
+        "version": 1
+      }
+    ]
+  },
+  "GET /content/localities": {
+    "items": [
+      {
+        "aliases": [
+          {
+            "kind": "oldName",
+            "alias": "Bidhannagar"
+          }
+        ],
+        "city": "Kolkata",
+        "district": "North 24 Parganas",
+        "id": "01936b2f-0000-7000-8000-00000000a001",
+        "lat": 22.5867,
+        "lng": 88.4106,
+        "name": "Salt Lake",
+        "pincodes": [
+          "700091"
+        ],
+        "state": "West Bengal"
+      }
+    ]
+  },
+  "GET /content/place-requests": {
+    "items": [
+      {
+        "category": "market",
+        "city": "Kolkata",
+        "id": "01a27078-d1b2-7a15-ac7c-b04a65cb79a4",
+        "listings": 1,
+        "name": "Ganguly Sweets",
+        "pincode": "700091",
+        "status": "open",
+        "updatedAt": "2026-11-02T10:01:22+05:30"
+      }
+    ]
+  },
+  "GET /content/reason-codes": {
+    "items": [
+      {
+        "active": true,
+        "code": "unclearPhotos",
+        "decision": "requestChanges",
+        "label": "Unclear photos"
+      },
+      {
+        "active": true,
+        "code": "wrongCategory",
+        "decision": "requestChanges",
+        "label": "Wrong category"
+      },
+      {
+        "active": true,
+        "code": "wrongLocation",
+        "decision": "requestChanges",
+        "label": "Wrong location"
+      },
+      {
+        "active": true,
+        "code": "missingDetails",
+        "decision": "requestChanges",
+        "label": "Missing details"
+      },
+      {
+        "active": true,
+        "code": "contactInContent",
+        "decision": "requestChanges",
+        "label": "Contact details in text or photos"
+      },
+      {
+        "active": true,
+        "code": "misleadingAlias",
+        "decision": "requestChanges",
+        "label": "Misleading alias"
+      },
+      {
+        "active": true,
+        "code": "discriminatoryRule",
+        "decision": "requestChanges",
+        "label": "Discriminatory rule"
+      },
+      {
+        "active": true,
+        "code": "saleOrRera",
+        "decision": "reject",
+        "label": "Sale or RERA-type property"
+      },
+      {
+        "active": true,
+        "code": "fakeOrFraud",
+        "decision": "reject",
+        "label": "Fake or fraud"
+      },
+      {
+        "active": true,
+        "code": "duplicateListing",
+        "decision": "reject",
+        "label": "Duplicate of another listing"
+      },
+      {
+        "active": true,
+        "code": "prohibitedContent",
+        "decision": "reject",
+        "label": "Prohibited content"
+      },
+      {
+        "active": true,
+        "code": "noRightToRent",
+        "decision": "reject",
+        "label": "Publisher has no right to rent"
+      },
+      {
+        "active": true,
+        "code": "documentsNeeded",
+        "decision": "askDocuments",
+        "label": "Supporting documents needed"
+      },
+      {
+        "active": true,
+        "code": "policyViolation",
+        "decision": "suspend",
+        "label": "Policy violation"
+      },
+      {
+        "active": true,
+        "code": "repeatedFraud",
+        "decision": "banPublisher",
+        "label": "Repeated fraud or abuse"
+      }
+    ]
+  },
+  "GET /content/ticket-categories": {
+    "items": [
+      {
+        "active": true,
+        "code": "account",
+        "label": "Account"
+      },
+      {
+        "active": true,
+        "code": "payment",
+        "label": "Payment / refund"
+      },
+      {
+        "active": true,
+        "code": "listing",
+        "label": "Listing"
+      },
+      {
+        "active": true,
+        "code": "reportFollowUp",
+        "label": "Report follow-up"
+      },
+      {
+        "active": true,
+        "code": "technical",
+        "label": "Technical problem"
+      },
+      {
+        "active": true,
+        "code": "other",
+        "label": "Other"
+      }
+    ]
+  },
+  "GET /content/word-lists/{kind}": {
+    "phrases": [
+      "for sale",
+      "resale"
+    ]
+  },
+  "GET /costs": {
+    "month": "2026-11",
+    "items": [
+      {
+        "item": "vps",
+        "amountPaise": 150000,
+        "note": "Invoice 4411",
+        "updatedAt": "2026-11-02T10:02:24+05:30"
+      },
+      {
+        "item": "r2",
+        "amountPaise": null,
+        "note": "",
+        "updatedAt": null
+      },
+      {
+        "item": "zeptomail",
+        "amountPaise": null,
+        "note": "",
+        "updatedAt": null
+      },
+      {
+        "item": "firebase",
+        "amountPaise": null,
+        "note": "",
+        "updatedAt": null
+      },
+      {
+        "item": "metaWhatsapp",
+        "amountPaise": null,
+        "note": "",
+        "updatedAt": null
+      },
+      {
+        "item": "razorpayFees",
+        "amountPaise": null,
+        "note": "",
+        "updatedAt": null
+      },
+      {
+        "item": "cashfreeFees",
+        "amountPaise": null,
+        "note": "",
+        "updatedAt": null
+      },
+      {
+        "item": "googleFees",
+        "amountPaise": null,
+        "note": "",
+        "updatedAt": null
+      },
+      {
+        "item": "msg91",
+        "amountPaise": null,
+        "note": "",
+        "updatedAt": null
+      },
+      {
+        "item": "setu",
+        "amountPaise": null,
+        "note": "",
+        "updatedAt": null
+      },
+      {
+        "item": "other",
+        "amountPaise": null,
+        "note": "",
+        "updatedAt": null
+      }
+    ],
+    "totalPaise": 150000,
+    "previousTotalPaise": 0,
+    "usage": {
+      "email": 0,
+      "kyc": 0,
+      "push": 0,
+      "smsOtp": 0,
+      "smsText": 0,
+      "whatsappOtp": 0,
+      "whatsappText": 0
+    },
+    "storage": {
+      "photos": 2,
+      "privateBytes": 59336,
+      "publicBytes": 0
+    },
+    "payments": {
+      "cashfree": {
+        "amountPaise": 11800,
+        "count": 2
+      }
+    }
+  },
+  "GET /dashboard": {
+    "activeSubscriptions": 0,
+    "errorRatePercent": 0,
+    "listingsByStatus": {
+      "pendingReview": 2
+    },
+    "newUsersByRole": {
+      "owner": 2,
+      "tenant": 1
+    },
+    "oldestQueueHours": 0,
+    "queueSize": 2,
+    "refundsPending": 0,
+    "revenuePaiseByPlan": {
+      "publisher7": 11800
+    },
+    "tagsToday": 0,
+    "topCities": {}
+  },
+  "GET /me": {
+    "id": "01a27078-cc05-732e-aa66-20d97bb25d7e",
+    "name": "Owner Admin",
+    "email": "owner@bricksmela.com",
+    "isSuperAdmin": true,
+    "disabled": false,
+    "permissions": {},
+    "mustChangePassword": false
+  },
+  "GET /moderation/queue": {
+    "items": [
+      {
+        "id": "01a27078-cfdc-7d52-b610-ece33721a4ff",
+        "listingName": "Lake View Residency",
+        "category": "flat",
+        "publisherName": "Sunil Ghosh",
+        "publisherRole": "owner",
+        "city": "Kolkata",
+        "submittedAt": "2026-11-02T10:01:12+05:30",
+        "flags": [
+          "photoSafetyPending"
+        ]
+      },
+      {
+        "id": "01a27078-d0fc-7e03-b974-57ed798f4a89",
+        "listingName": "Lake View Residency",
+        "category": "flat",
+        "publisherName": "Ravi Sen",
+        "publisherRole": "owner",
+        "city": "Kolkata",
+        "submittedAt": "2026-11-02T10:01:22+05:30",
+        "flags": [
+          "duplicateAddress",
+          "duplicateName",
+          "duplicatePhotos",
+          "photoSafetyPending"
+        ]
+      }
+    ]
+  },
+  "GET /moderation/queue/{id}": {
+    "content": {
+      "category": "flat",
+      "name": "Lake View Residency",
+      "address": {
+        "fullAddress": "12 Lake Road, Block AB",
+        "pincode": "700091",
+        "locality": "Salt Lake",
+        "city": "Kolkata",
+        "district": "",
+        "state": "West Bengal",
+        "street": "",
+        "landmark": "Near City Centre",
+        "floorLabel": "",
+        "directions": "",
+        "hasExactGps": false,
+        "showFullAddress": true
+      },
+      "keyword": "Salt Lake",
+      "aliases": [
+        "Bidhannagar"
+      ],
+      "nearby": null,
+      "photos": [
+        {
+          "id": "01a27078-cff8-78e7-b281-aea7d66a7862",
+          "label": "mainRoom",
+          "roomOptionId": null,
+          "isCover": true,
+          "url": "https://r2.test/private/photos/01a27078-cfdc-7d52-b610-ece33721a4ff/01a27078-cff8-78e7-b281-aea7d66a7862.webp?signed=get",
+          "thumbUrl": "https://r2.test/private/photos/01a27078-cfdc-7d52-b610-ece33721a4ff/01a27078-cff8-78e7-b281-aea7d66a7862-thumb.webp?signed=get",
+          "blurHash": "LVD9PKELM{s:kCj[j[f70J$*s;WV",
+          "bytes": 22680
+        }
+      ],
+      "specs": {
+        "bhk": "bhk2",
+        "livingRooms": null,
+        "washrooms": null,
+        "areaSqft": 950,
+        "floor": null,
+        "totalFloors": null,
+        "propertyAgeYears": null,
+        "capacity": null,
+        "facing": ""
+      },
+      "roomOptions": null,
+      "furnishing": "semiFurnished",
+      "furnishingItems": [],
+      "amenities": [
+        "lift",
+        "wifi"
+      ],
+      "food": {
+        "availability": null,
+        "meals": [],
+        "diet": null,
+        "extraCostPaise": null
+      },
+      "rent": {
+        "rentPaise": 1800000,
+        "depositPaise": 3600000,
+        "depositTerms": "",
+        "advanceRentMonths": 1,
+        "firstMonthAtMoveIn": null,
+        "maintenanceIncluded": null,
+        "maintenancePaise": null,
+        "electricityIncluded": false,
+        "electricityNote": "",
+        "waterNote": "",
+        "oneTimeChargesPaise": 0,
+        "negotiable": null,
+        "brokeragePaise": null,
+        "brokerageNote": ""
+      },
+      "rules": {
+        "whoCanStay": [
+          "family",
+          "workingProfessionals"
+        ],
+        "gender": null,
+        "unmarriedCouples": null,
+        "visitors": null,
+        "overnightGuests": null,
+        "smoking": null,
+        "alcohol": null,
+        "pets": true,
+        "nonVegCooking": null,
+        "ownerOnPremises": null,
+        "otherRules": ""
+      },
+      "gate": {
+        "access24h": true,
+        "opensAtMinutes": null,
+        "closesAtMinutes": null,
+        "notes": ""
+      },
+      "terms": {
+        "availableFrom": "2026-11-04T04:31:02Z",
+        "agreementMonths": 11,
+        "lockInMonths": null,
+        "noticeDays": null,
+        "callWindow": "10 am to 7 pm"
+      },
+      "description": "Bright two-bedroom flat. Call for a visit."
+    },
+    "declaration": {
+      "sha256": "c9979c2d2d84c08ef4b94ba014e496f03f44804fbfcbced972504cefe1ae3b73",
+      "signedAt": "2026-11-02T10:01:12+05:30",
+      "typedName": "SUNIL GHOSH",
+      "version": 1
+    },
+    "documents": [
+      {
+        "bytes": 7,
+        "contentType": "image/jpeg",
+        "id": "01a27078-d1cc-76b9-92bb-da1e04dbc216",
+        "uploadedAt": "2026-11-02T10:01:22+05:30",
+        "url": "https://r2.test/private/documents/01a27078-cfdc-7d52-b610-ece33721a4ff/01a27078-d1cc-76b9-92bb-da1e04dbc216?signed=get"
+      }
+    ],
+    "duplicates": [
+      {
+        "id": "01a27078-d0fc-7e03-b974-57ed798f4a89",
+        "name": "Lake View Residency",
+        "status": "pendingReview",
+        "publisherRole": "owner",
+        "samePublisher": false,
+        "reasons": [
+          "address",
+          "name",
+          "photo"
+        ],
+        "confirmed": false
+      }
+    ],
+    "item": {
+      "id": "01a27078-cfdc-7d52-b610-ece33721a4ff",
+      "listingName": "Lake View Residency",
+      "category": "flat",
+      "publisherName": "Sunil Ghosh",
+      "publisherRole": "owner",
+      "city": "Kolkata",
+      "submittedAt": "2026-11-02T10:01:12+05:30",
+      "flags": [
+        "photoSafetyPending"
+      ]
+    },
+    "photoFlags": {
+      "01a27078-cff8-78e7-b281-aea7d66a7862": "Not checked by the safety model"
+    },
+    "publisherHistory": {
+      "live": 0,
+      "rejected": 0,
+      "reports": 0
+    },
+    "reasonCodes": [
+      {
+        "code": "unclearPhotos",
+        "decision": "requestChanges",
+        "label": "Unclear photos"
+      },
+      {
+        "code": "wrongCategory",
+        "decision": "requestChanges",
+        "label": "Wrong category"
+      },
+      {
+        "code": "wrongLocation",
+        "decision": "requestChanges",
+        "label": "Wrong location"
+      },
+      {
+        "code": "missingDetails",
+        "decision": "requestChanges",
+        "label": "Missing details"
+      },
+      {
+        "code": "contactInContent",
+        "decision": "requestChanges",
+        "label": "Contact details in text or photos"
+      },
+      {
+        "code": "misleadingAlias",
+        "decision": "requestChanges",
+        "label": "Misleading alias"
+      },
+      {
+        "code": "discriminatoryRule",
+        "decision": "requestChanges",
+        "label": "Discriminatory rule"
+      },
+      {
+        "code": "saleOrRera",
+        "decision": "reject",
+        "label": "Sale or RERA-type property"
+      },
+      {
+        "code": "fakeOrFraud",
+        "decision": "reject",
+        "label": "Fake or fraud"
+      },
+      {
+        "code": "duplicateListing",
+        "decision": "reject",
+        "label": "Duplicate of another listing"
+      },
+      {
+        "code": "prohibitedContent",
+        "decision": "reject",
+        "label": "Prohibited content"
+      },
+      {
+        "code": "noRightToRent",
+        "decision": "reject",
+        "label": "Publisher has no right to rent"
+      },
+      {
+        "code": "documentsNeeded",
+        "decision": "askDocuments",
+        "label": "Supporting documents needed"
+      },
+      {
+        "code": "policyViolation",
+        "decision": "suspend",
+        "label": "Policy violation"
+      },
+      {
+        "code": "repeatedFraud",
+        "decision": "banPublisher",
+        "label": "Repeated fraud or abuse"
+      }
+    ]
+  },
+  "GET /prices": {
+    "items": [
+      {
+        "active": false,
+        "audience": "boost",
+        "code": "boost7",
+        "days": 7,
+        "playProductId": "",
+        "playSynced": true,
+        "pricePaise": 0,
+        "priceVersion": 0,
+        "razorpayPlanId": "",
+        "shownPaise": 0
+      },
+      {
+        "active": false,
+        "audience": "boost",
+        "code": "boost30",
+        "days": 30,
+        "playProductId": "",
+        "playSynced": true,
+        "pricePaise": 0,
+        "priceVersion": 0,
+        "razorpayPlanId": "",
+        "shownPaise": 0
+      },
+      {
+        "active": true,
+        "audience": "publisher",
+        "code": "publisher7",
+        "days": 7,
+        "playProductId": "",
+        "playSynced": true,
+        "pricePaise": 5000,
+        "priceVersion": 1,
+        "razorpayPlanId": "",
+        "shownPaise": 30000
+      },
+      {
+        "active": true,
+        "audience": "publisher",
+        "code": "publisher30",
+        "days": 30,
+        "playProductId": "",
+        "playSynced": true,
+        "pricePaise": 10000,
+        "priceVersion": 1,
+        "razorpayPlanId": "",
+        "shownPaise": 50000
+      },
+      {
+        "active": true,
+        "audience": "tenant",
+        "code": "tenant7",
+        "days": 7,
+        "playProductId": "",
+        "playSynced": true,
+        "pricePaise": 5000,
+        "priceVersion": 1,
+        "razorpayPlanId": "",
+        "shownPaise": 30000
+      },
+      {
+        "active": true,
+        "audience": "tenant",
+        "code": "tenant30",
+        "days": 30,
+        "playProductId": "",
+        "playSynced": true,
+        "pricePaise": 10000,
+        "priceVersion": 1,
+        "razorpayPlanId": "",
+        "shownPaise": 50000
+      }
+    ]
+  },
+  "GET /promo": {
+    "items": [
+      {
+        "code": "MONSOON20",
+        "firstPurchaseOnly": false,
+        "kind": "percentOff",
+        "paused": false,
+        "perUserLimit": 1,
+        "totalLimit": null,
+        "used": 0,
+        "value": 20
+      }
+    ]
+  },
+  "GET /refunds": {
+    "items": [
+      {
+        "id": "01a27078-d24f-7df0-89e3-e4186ecc0d2f",
+        "userName": "Sunil Ghosh",
+        "planCode": "publisher7",
+        "amountPaise": 5900,
+        "status": "due",
+        "requestedAt": "2026-11-02T10:02:24+05:30"
+      }
+    ]
+  },
+  "GET /reports": {
+    "items": [
+      {
+        "target": "review",
+        "targetId": "01a27078-d2a4-7ed3-ac0d-ca819ec98cd8",
+        "listingId": "01a27078-d0fc-7e03-b974-57ed798f4a89",
+        "listingName": "Lake View Residency",
+        "reviewText": "Rubbish service.",
+        "itemStatus": "flagged",
+        "status": "open",
+        "reporters": 1,
+        "reasons": {
+          "offensive": 1
+        },
+        "notes": [],
+        "firstAt": "2026-11-02T10:02:24+05:30",
+        "lastAt": "2026-11-02T10:02:24+05:30"
+      },
+      {
+        "target": "listing",
+        "targetId": "01a27078-d0fc-7e03-b974-57ed798f4a89",
+        "listingId": "01a27078-d0fc-7e03-b974-57ed798f4a89",
+        "listingName": "Lake View Residency",
+        "reviewText": null,
+        "itemStatus": "live",
+        "status": "open",
+        "reporters": 1,
+        "reasons": {
+          "fake": 1
+        },
+        "notes": [
+          "Seen elsewhere"
+        ],
+        "firstAt": "2026-11-02T10:02:24+05:30",
+        "lastAt": "2026-11-02T10:02:24+05:30"
+      }
+    ]
+  },
+  "GET /reviews": {
+    "items": [
+      {
+        "id": "01a27078-d2a4-7ed3-ac0d-ca819ec98cd8",
+        "listingId": "01a27078-d0fc-7e03-b974-57ed798f4a89",
+        "listingName": "Lake View Residency",
+        "author": "Tina P.",
+        "stars": 1,
+        "text": "Rubbish service.",
+        "status": "flagged",
+        "reply": "Sorry to hear that.",
+        "replyStatus": "visible",
+        "createdAt": "2026-11-02T10:02:24+05:30"
+      }
+    ]
+  },
+  "GET /search/zero-results": {
+    "days": 7,
+    "items": [
+      {
+        "placeId": "pin:700064",
+        "name": "700064",
+        "kind": "pincode",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "searches": 1,
+        "zeroResults": 1,
+        "withFilters": 1
+      }
+    ]
+  },
+  "GET /security/flags": {
+    "items": [
+      {
+        "kind": "account",
+        "userId": "01a27078-d2ba-752d-a55f-04266168ffd2",
+        "userName": "Asha Roy",
+        "email": "reporter@example.com",
+        "endpoint": "search",
+        "blocks": 1,
+        "firstAt": "2026-11-02T10:02:24+05:30",
+        "lastAt": "2026-11-02T10:02:24+05:30"
+      }
+    ]
+  },
+  "GET /settings": {
+    "items": [
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.tag",
+        "kind": "toggle",
+        "label": "Tag",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.favourites",
+        "kind": "toggle",
+        "label": "Favourites",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.compare",
+        "kind": "toggle",
+        "label": "Compare",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.reviews",
+        "kind": "toggle",
+        "label": "Reviews",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.replies",
+        "kind": "toggle",
+        "label": "Review replies",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.roommateListings",
+        "kind": "toggle",
+        "label": "Roommate listings",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.savedSearchAlerts",
+        "kind": "toggle",
+        "label": "Saved-search alerts",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.voiceSearch",
+        "kind": "toggle",
+        "label": "Voice search",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.priceInsight",
+        "kind": "toggle",
+        "label": "Price insight",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.honestSignals",
+        "kind": "toggle",
+        "label": "Honest signals",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.promoCodes",
+        "kind": "toggle",
+        "label": "Promo codes",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.boost",
+        "kind": "toggle",
+        "label": "Boost",
+        "value": false
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.smsOtp",
+        "kind": "toggle",
+        "label": "SMS OTP",
+        "value": false
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.ekyc",
+        "kind": "toggle",
+        "label": "e-KYC",
+        "value": false
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.photoSafety",
+        "kind": "toggle",
+        "label": "Photo safety check",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.promoNotifications",
+        "kind": "toggle",
+        "label": "Promotional notifications",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.googleSignIn",
+        "kind": "toggle",
+        "label": "Google sign-in",
+        "value": true
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.whatsappNotifications",
+        "kind": "toggle",
+        "label": "WhatsApp notifications",
+        "value": false
+      },
+      {
+        "description": "",
+        "group": "Features",
+        "key": "feature.smsNotifications",
+        "kind": "toggle",
+        "label": "SMS notifications",
+        "value": false
+      },
+      {
+        "description": "Auto-live after the wait below, manual approval, or auto-live for e-KYC verified publishers only.",
+        "group": "Moderation",
+        "key": "moderation.goLiveMode",
+        "kind": "choice",
+        "label": "Go-live mode",
+        "options": [
+          "autoLive",
+          "manual",
+          "ekyc"
+        ],
+        "value": "autoLive"
+      },
+      {
+        "description": "",
+        "group": "Moderation",
+        "key": "moderation.autoLiveMinutes",
+        "kind": "number",
+        "label": "Auto-live wait (minutes)",
+        "max": 1440,
+        "min": 0,
+        "value": 60
+      },
+      {
+        "description": "",
+        "group": "Moderation",
+        "key": "moderation.amberHours",
+        "kind": "number",
+        "label": "Queue amber after (hours)",
+        "max": 72,
+        "min": 1,
+        "value": 12
+      },
+      {
+        "description": "",
+        "group": "Moderation",
+        "key": "moderation.redHours",
+        "kind": "number",
+        "label": "Queue red after (hours)",
+        "max": 96,
+        "min": 1,
+        "value": 24
+      },
+      {
+        "description": "",
+        "group": "Moderation",
+        "key": "moderation.reportThreshold",
+        "kind": "number",
+        "label": "Reports before automatic suspension",
+        "max": 50,
+        "min": 1,
+        "value": 3
+      },
+      {
+        "description": "",
+        "group": "Moderation",
+        "key": "moderation.reportWindowDays",
+        "kind": "number",
+        "label": "Report window (days)",
+        "max": 90,
+        "min": 1,
+        "value": 7
+      },
+      {
+        "description": "",
+        "group": "GST",
+        "key": "gst.rateBasisPoints",
+        "kind": "number",
+        "label": "GST rate (basis points)",
+        "max": 2800,
+        "min": 0,
+        "value": 1800
+      },
+      {
+        "description": "",
+        "group": "GST",
+        "key": "gst.gstin",
+        "kind": "text",
+        "label": "BricksMela GSTIN",
+        "value": ""
+      },
+      {
+        "description": "",
+        "group": "GST",
+        "key": "gst.sacCode",
+        "kind": "text",
+        "label": "SAC code",
+        "value": ""
+      },
+      {
+        "description": "",
+        "group": "GST",
+        "key": "gst.registeredState",
+        "kind": "text",
+        "label": "Registered state",
+        "value": ""
+      },
+      {
+        "description": "",
+        "group": "GST",
+        "key": "gst.registeredStateCode",
+        "kind": "text",
+        "label": "Registered state code (2 digits)",
+        "value": ""
+      },
+      {
+        "description": "",
+        "group": "GST",
+        "key": "gst.legalName",
+        "kind": "text",
+        "label": "Legal name on invoices",
+        "value": "ORBELYON TECHNOLOGIES"
+      },
+      {
+        "description": "",
+        "group": "GST",
+        "key": "gst.invoicePrefix",
+        "kind": "text",
+        "label": "Invoice prefix",
+        "value": "BM"
+      },
+      {
+        "description": "Approved utility template with a document header and one body variable (the invoice number); empty: invoices go by email only.",
+        "group": "Payments",
+        "key": "payments.invoiceWhatsAppTemplate",
+        "kind": "text",
+        "label": "WhatsApp template for invoices",
+        "value": ""
+      },
+      {
+        "description": "",
+        "group": "Retention",
+        "key": "retention.pausedPlanExpiredDays",
+        "kind": "number",
+        "label": "Days a 'Paused - plan expired' listing is kept",
+        "max": 90,
+        "min": 1,
+        "value": 7
+      },
+      {
+        "description": "",
+        "group": "Retention",
+        "key": "retention.draftLifetimeDays",
+        "kind": "number",
+        "label": "Draft lifetime (days)",
+        "max": 365,
+        "min": 1,
+        "value": 30
+      },
+      {
+        "description": "",
+        "group": "Fair use",
+        "key": "fairUse.showNumberPerDay",
+        "kind": "number",
+        "label": "'Show number' taps per day",
+        "max": 1000,
+        "min": 1,
+        "value": 40
+      },
+      {
+        "description": "",
+        "group": "Fair use",
+        "key": "fairUse.tagsPerDay",
+        "kind": "number",
+        "label": "Tags per day",
+        "max": 500,
+        "min": 1,
+        "value": 20
+      },
+      {
+        "description": "",
+        "group": "Fair use",
+        "key": "fairUse.detailViewsPerDay",
+        "kind": "number",
+        "label": "Listing detail views per day",
+        "max": 10000,
+        "min": 10,
+        "value": 300
+      },
+      {
+        "description": "",
+        "group": "Devices",
+        "key": "devices.maxPerAccount",
+        "kind": "number",
+        "label": "Devices per account",
+        "max": 5,
+        "min": 1,
+        "value": 2
+      },
+      {
+        "description": "",
+        "group": "Devices",
+        "key": "alerts.quietStartMinute",
+        "kind": "number",
+        "label": "Quiet hours start (minutes after midnight IST)",
+        "max": 1439,
+        "min": 0,
+        "value": 1320
+      },
+      {
+        "description": "",
+        "group": "Devices",
+        "key": "alerts.quietEndMinute",
+        "kind": "number",
+        "label": "Quiet hours end (minutes after midnight IST)",
+        "max": 1439,
+        "min": 0,
+        "value": 480
+      },
+      {
+        "description": "",
+        "group": "Listings",
+        "key": "listing.maxPhotos",
+        "kind": "number",
+        "label": "Photos per listing",
+        "max": 30,
+        "min": 1,
+        "value": 10
+      },
+      {
+        "description": "",
+        "group": "Listings",
+        "key": "listings.newPerDay",
+        "kind": "number",
+        "label": "New listings per publisher per day",
+        "max": 500,
+        "min": 1,
+        "value": 20
+      },
+      {
+        "description": "",
+        "group": "Listings",
+        "key": "photoSafety.nudityThresholdPct",
+        "kind": "number",
+        "label": "Photo safety: nudity score that holds a photo (%)",
+        "max": 99,
+        "min": 30,
+        "value": 80
+      },
+      {
+        "description": "",
+        "group": "Availability",
+        "key": "availability.reminderDays",
+        "kind": "number",
+        "label": "Days to availability reminder",
+        "max": 60,
+        "min": 1,
+        "value": 7
+      },
+      {
+        "description": "",
+        "group": "Availability",
+        "key": "availability.notConfirmedDays",
+        "kind": "number",
+        "label": "Days after reminder to 'Not confirmed'",
+        "max": 30,
+        "min": 1,
+        "value": 3
+      },
+      {
+        "description": "",
+        "group": "Availability",
+        "key": "availability.pauseDays",
+        "kind": "number",
+        "label": "Days after reminder to pause",
+        "max": 60,
+        "min": 1,
+        "value": 14
+      },
+      {
+        "description": "",
+        "group": "Saved searches",
+        "key": "savedSearch.maxPerTenant",
+        "kind": "number",
+        "label": "Saved searches per tenant",
+        "max": 50,
+        "min": 1,
+        "value": 10
+      },
+      {
+        "description": "",
+        "group": "Saved searches",
+        "key": "savedSearch.alertsPerDay",
+        "kind": "number",
+        "label": "Alert pushes per day",
+        "max": 20,
+        "min": 0,
+        "value": 3
+      },
+      {
+        "description": "",
+        "group": "WhatsApp OTP",
+        "key": "whatsappOtp.validityMinutes",
+        "kind": "number",
+        "label": "Code validity (minutes)",
+        "max": 30,
+        "min": 2,
+        "value": 10
+      },
+      {
+        "description": "",
+        "group": "WhatsApp OTP",
+        "key": "whatsappOtp.attempts",
+        "kind": "number",
+        "label": "Attempts per code",
+        "max": 10,
+        "min": 1,
+        "value": 5
+      },
+      {
+        "description": "",
+        "group": "WhatsApp OTP",
+        "key": "whatsappOtp.perDay",
+        "kind": "number",
+        "label": "Codes per number per day",
+        "max": 20,
+        "min": 1,
+        "value": 5
+      },
+      {
+        "description": "",
+        "group": "WhatsApp OTP",
+        "key": "whatsappOtp.resendSeconds",
+        "kind": "number",
+        "label": "Resend after (seconds)",
+        "max": 600,
+        "min": 15,
+        "value": 60
+      },
+      {
+        "description": "",
+        "group": "Boost",
+        "key": "boost.slotFirst",
+        "kind": "number",
+        "label": "First Featured position",
+        "max": 20,
+        "min": 1,
+        "value": 1
+      },
+      {
+        "description": "",
+        "group": "Boost",
+        "key": "boost.slotSecond",
+        "kind": "number",
+        "label": "Second Featured position",
+        "max": 20,
+        "min": 1,
+        "value": 6
+      },
+      {
+        "description": "",
+        "group": "Boost",
+        "key": "boost.carouselSize",
+        "kind": "number",
+        "label": "Home carousel size",
+        "max": 30,
+        "min": 0,
+        "value": 10
+      },
+      {
+        "description": "",
+        "group": "Best Match",
+        "key": "bestMatch.relevance",
+        "kind": "number",
+        "label": "Relevance weight (%)",
+        "max": 100,
+        "min": 0,
+        "value": 30
+      },
+      {
+        "description": "",
+        "group": "Best Match",
+        "key": "bestMatch.distance",
+        "kind": "number",
+        "label": "Distance weight (%)",
+        "max": 100,
+        "min": 0,
+        "value": 25
+      },
+      {
+        "description": "",
+        "group": "Best Match",
+        "key": "bestMatch.budgetFit",
+        "kind": "number",
+        "label": "Budget fit weight (%)",
+        "max": 100,
+        "min": 0,
+        "value": 20
+      },
+      {
+        "description": "",
+        "group": "Best Match",
+        "key": "bestMatch.freshness",
+        "kind": "number",
+        "label": "Freshness weight (%)",
+        "max": 100,
+        "min": 0,
+        "value": 15
+      },
+      {
+        "description": "",
+        "group": "Best Match",
+        "key": "bestMatch.quality",
+        "kind": "number",
+        "label": "Listing quality weight (%)",
+        "max": 100,
+        "min": 0,
+        "value": 10
+      },
+      {
+        "description": "",
+        "group": "Honest signals",
+        "key": "signals.minViewers",
+        "kind": "number",
+        "label": "Minimum viewers before showing",
+        "max": 1000,
+        "min": 1,
+        "value": 5
+      },
+      {
+        "description": "",
+        "group": "Honest signals",
+        "key": "signals.minSaves",
+        "kind": "number",
+        "label": "Minimum saves before showing",
+        "max": 1000,
+        "min": 1,
+        "value": 3
+      },
+      {
+        "description": "",
+        "group": "App",
+        "key": "app.maintenanceMessage",
+        "kind": "text",
+        "label": "Maintenance banner",
+        "value": ""
+      },
+      {
+        "description": "",
+        "group": "App",
+        "key": "app.minVersion",
+        "kind": "text",
+        "label": "Minimum app version",
+        "value": ""
+      },
+      {
+        "description": "",
+        "group": "App",
+        "key": "app.forceUpdate",
+        "kind": "toggle",
+        "label": "Force update below the minimum version",
+        "value": false
+      },
+      {
+        "description": "",
+        "group": "Support",
+        "key": "support.grievanceOfficerName",
+        "kind": "text",
+        "label": "Grievance officer name",
+        "value": ""
+      },
+      {
+        "description": "",
+        "group": "Support",
+        "key": "support.grievanceOfficerEmail",
+        "kind": "text",
+        "label": "Grievance officer email",
+        "value": ""
+      },
+      {
+        "description": "",
+        "group": "Support",
+        "key": "support.email",
+        "kind": "text",
+        "label": "Support email",
+        "value": "support@bricksmela.com"
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.searchPerMinute",
+        "kind": "number",
+        "label": "Searches and counts per minute",
+        "max": 10000,
+        "min": 10,
+        "value": 120
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.scrapePer5Minutes",
+        "kind": "number",
+        "label": "Listing reads per 5 minutes before scraping protection (per account and device; 5x per network)",
+        "max": 1000,
+        "min": 20,
+        "value": 60
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.suggestionsPerMinute",
+        "kind": "number",
+        "label": "Suggestions per minute",
+        "max": 10000,
+        "min": 10,
+        "value": 600
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.detailsPerMinute",
+        "kind": "number",
+        "label": "Listing details per minute",
+        "max": 10000,
+        "min": 5,
+        "value": 60
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.showNumberPerMinute",
+        "kind": "number",
+        "label": "'Show number' per minute",
+        "max": 1000,
+        "min": 1,
+        "value": 10
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.tagPerMinute",
+        "kind": "number",
+        "label": "Tags per minute",
+        "max": 1000,
+        "min": 1,
+        "value": 5
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.uploadUrlsPerMinute",
+        "kind": "number",
+        "label": "Photo upload URLs per minute",
+        "max": 1000,
+        "min": 1,
+        "value": 30
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.listingWritesPerMinute",
+        "kind": "number",
+        "label": "Listing writes per minute",
+        "max": 1000,
+        "min": 1,
+        "value": 60
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.reviewsPerDay",
+        "kind": "number",
+        "label": "Reviews per day",
+        "max": 1000,
+        "min": 1,
+        "value": 10
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.reportsPerDay",
+        "kind": "number",
+        "label": "Reports per day",
+        "max": 1000,
+        "min": 1,
+        "value": 20
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.ticketsPerDay",
+        "kind": "number",
+        "label": "Support tickets per day",
+        "max": 1000,
+        "min": 1,
+        "value": 10
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.emailOtpPerHour",
+        "kind": "number",
+        "label": "Email codes per hour per email",
+        "max": 100,
+        "min": 1,
+        "value": 5
+      },
+      {
+        "description": "",
+        "group": "Rate limits",
+        "key": "rate.signInFailures",
+        "kind": "number",
+        "label": "Failed sign-ins before a 15-minute lock",
+        "max": 100,
+        "min": 3,
+        "value": 10
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "WhatsApp templates",
+        "key": "textTemplates.whatsapp.leads",
+        "kind": "text",
+        "label": "WhatsApp template name - leads",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "WhatsApp templates",
+        "key": "textTemplates.whatsapp.listingStatus",
+        "kind": "text",
+        "label": "WhatsApp template name - listingStatus",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "WhatsApp templates",
+        "key": "textTemplates.whatsapp.plan",
+        "kind": "text",
+        "label": "WhatsApp template name - plan",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "WhatsApp templates",
+        "key": "textTemplates.whatsapp.availability",
+        "kind": "text",
+        "label": "WhatsApp template name - availability",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "WhatsApp templates",
+        "key": "textTemplates.whatsapp.reviews",
+        "kind": "text",
+        "label": "WhatsApp template name - reviews",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "WhatsApp templates",
+        "key": "textTemplates.whatsapp.savedSearch",
+        "kind": "text",
+        "label": "WhatsApp template name - savedSearch",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "WhatsApp templates",
+        "key": "textTemplates.whatsapp.support",
+        "kind": "text",
+        "label": "WhatsApp template name - support",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "WhatsApp templates",
+        "key": "textTemplates.whatsapp.refunds",
+        "kind": "text",
+        "label": "WhatsApp template name - refunds",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "SMS templates",
+        "key": "textTemplates.sms.leads",
+        "kind": "text",
+        "label": "DLT template ID - leads",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "SMS templates",
+        "key": "textTemplates.sms.listingStatus",
+        "kind": "text",
+        "label": "DLT template ID - listingStatus",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "SMS templates",
+        "key": "textTemplates.sms.plan",
+        "kind": "text",
+        "label": "DLT template ID - plan",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "SMS templates",
+        "key": "textTemplates.sms.availability",
+        "kind": "text",
+        "label": "DLT template ID - availability",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "SMS templates",
+        "key": "textTemplates.sms.reviews",
+        "kind": "text",
+        "label": "DLT template ID - reviews",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "SMS templates",
+        "key": "textTemplates.sms.savedSearch",
+        "kind": "text",
+        "label": "DLT template ID - savedSearch",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "SMS templates",
+        "key": "textTemplates.sms.support",
+        "kind": "text",
+        "label": "DLT template ID - support",
+        "value": ""
+      },
+      {
+        "description": "Approved template with one variable for the message text; empty: not sent.",
+        "group": "SMS templates",
+        "key": "textTemplates.sms.refunds",
+        "kind": "text",
+        "label": "DLT template ID - refunds",
+        "value": ""
+      }
+    ]
+  },
+  "GET /staff": {
+    "items": [
+      {
+        "id": "01a27078-cc05-732e-aa66-20d97bb25d7e",
+        "name": "Owner Admin",
+        "email": "owner@bricksmela.com",
+        "isSuperAdmin": true,
+        "disabled": false,
+        "permissions": {},
+        "mustChangePassword": false
+      },
+      {
+        "id": "01a27078-ce29-78dc-be1f-1b799404be70",
+        "name": "Mita Bose",
+        "email": "mod@bricksmela.com",
+        "isSuperAdmin": false,
+        "disabled": false,
+        "permissions": {
+          "moderation": [
+            "view",
+            "approve"
+          ]
+        },
+        "mustChangePassword": false
+      }
+    ]
+  },
+  "GET /tickets": {
+    "items": [
+      {
+        "source": "app",
+        "ticket": {
+          "id": "01a27078-d1e2-7ab4-a4be-c52474f2f3e6",
+          "category": "payment",
+          "categoryLabel": "Payment / refund",
+          "status": "waitingForUser",
+          "createdAt": "2026-11-02T10:01:22+05:30",
+          "resolvedAt": null,
+          "messages": [
+            {
+              "text": "I was charged twice.",
+              "at": "2026-11-02T10:01:22+05:30",
+              "fromStaff": false
+            },
+            {
+              "text": "We are checking.",
+              "at": "2026-11-02T10:01:22+05:30",
+              "fromStaff": true
+            }
+          ]
+        },
+        "userName": "Tina Paul"
+      }
+    ]
+  },
+  "GET /users": {
+    "items": [
+      {
+        "createdAt": "2026-11-02T10:01:22+05:30",
+        "email": "tina@example.com",
+        "id": "01a27078-d1d6-7773-beb6-a4bfe0b46776",
+        "listingCount": 0,
+        "name": "Tina Paul",
+        "reason": null,
+        "role": "tenant",
+        "status": "active",
+        "suspendedUntil": null
+      },
+      {
+        "createdAt": "2026-11-02T10:01:12+05:30",
+        "email": "second@example.com",
+        "id": "01a27078-d0f8-73c3-9545-f2a3ee72d505",
+        "listingCount": 1,
+        "name": "Ravi Sen",
+        "reason": null,
+        "role": "owner",
+        "status": "active",
+        "suspendedUntil": null
+      },
+      {
+        "createdAt": "2026-11-02T10:01:02+05:30",
+        "email": "owner@example.com",
+        "id": "01a27078-cfc5-702f-b923-718780ef73f9",
+        "listingCount": 1,
+        "name": "Sunil Ghosh",
+        "reason": null,
+        "role": "owner",
+        "status": "active",
+        "suspendedUntil": null
+      }
+    ]
+  },
+  "POST /auth/login": {
+    "challenge": "redacted-challenge"
+  },
+  "POST /auth/totp": {
+    "accessToken": "redacted-accessToken",
+    "refreshToken": "redacted-refreshToken",
+    "staff": {
+      "disabled": false,
+      "email": "owner@bricksmela.com",
+      "id": "01a27078-cc05-732e-aa66-20d97bb25d7e",
+      "isSuperAdmin": true,
+      "mustChangePassword": false,
+      "name": "Owner Admin",
+      "permissions": {}
+    }
+  },
+  "POST /moderation/queue/{id}/declaration-pdf": {
+    "url": "https://r2.test/private/declarations/01a27078-d0d6-772c-ab81-0715504c2303.pdf?signed=get"
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "@@locale": "en",
+  "postTitle": "Post a property",
+  "editTitle": "Edit property",
+  "progress": "{done} of {total} sections complete",
+  "@progress": {
+    "placeholders": {
+      "done": {},
+      "total": {}
+    }
+  },
+  "strength": "Listing strength {percent}%",
+  "@strength": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "strengthHint": "Photos and optional details raise your listing strength and your place in Best Match.",
+  "saved": "Draft saved",
+  "saving": "Saving…",
+  "savedOffline": "Saved on this phone. It will sync when you are online.",
+  "reviewAndSign": "Review and sign",
+  "fixSection": "Complete section {number}: {title}",
+  "@fixSection": {
+    "placeholders": {
+      "number": {},
+      "title": {}
+    }
+  },
+  "editNeedsReview": "You changed the type, address or search keywords. The listing will go back to Pending review and needs a new signature.",
+  "saveChanges": "Save changes",
+  "changesSaved": "Your changes are saved.",
+  "s1": "Identity and address",
+  "s2": "Search keywords",
+  "s3": "Nearby places",
+  "s4": "Photos",
+  "s5": "Rooms and specifications",
+  "s6": "Furnishing",
+  "s7": "Food",
+  "s8": "Rent and charges",
+  "s9": "Move-in cost",
+  "s10": "House rules and who can stay",
+  "s11": "Gate timings",
+  "s12": "Rental terms",
+  "s13": "Description",
+  "s14": "Review and sign",
+  "propertyType": "Property type",
+  "tenantRoommateOnly": "Tenants can post Room / Roommate listings for a room they rent.",
+  "propertyName": "Property or building name",
+  "pincode": "PIN code",
+  "pincodeUnknown": "We don't have this PIN code yet. Check it and try again.",
+  "locality": "Locality",
+  "cityStateAuto": "{city}, {district}, {state}",
+  "@cityStateAuto": {
+    "placeholders": {
+      "city": {},
+      "district": {},
+      "state": {}
+    }
+  },
+  "fullAddress": "Full address",
+  "street": "Street",
+  "landmark": "Landmark",
+  "floor": "Floor",
+  "directions": "Entrance directions",
+  "atProperty": "I am at the property",
+  "atPropertyHint": "Adds your exact location so tenants see exact distances. The point itself is never shown to anyone.",
+  "gpsAdded": "Exact location added.",
+  "gpsRemove": "Remove exact location",
+  "gpsFailed": "We couldn't get your location. Distances will be shown as approximate.",
+  "showFullAddress": "Show full address to subscribed tenants",
+  "showFullAddressOff": "Tenants will see the locality, landmark and “Exact address shared on call”.",
+  "keyword": "Top location keyword",
+  "keywordHint": "The place name people search for most, e.g. Salt Lake",
+  "aliases": "Search aliases",
+  "aliasesHint": "1 to 5 nearby well-known names people search for",
+  "aliasAdd": "Add alias",
+  "aliasField": "Alias",
+  "aliasNote": "Aliases are moderated. Misleading aliases are removed.",
+  "nearbyAdd": "Add a nearby place",
+  "nearbyName": "Place name",
+  "nearbyCategory": "Category",
+  "nearbyDistance": "Distance",
+  "nearbyLimit": "Up to 10 places, shown as stated by you.",
+  "remove": "Remove",
+  "photosHint": "1 to {max} photos. Each is reduced on your phone to 100 KB and location data is removed.",
+  "@photosHint": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "photoGallery": "Choose from gallery",
+  "photoCamera": "Take a photo",
+  "photoLabelTitle": "What does this photo show?",
+  "photoCover": "Cover",
+  "photoMakeCover": "Make cover",
+  "photoMoveEarlier": "Move earlier",
+  "photoMoveLater": "Move later",
+  "photoUploading": "Uploading…",
+  "photoCompressed": "{kb} KB",
+  "@photoCompressed": {
+    "placeholders": {
+      "kb": {}
+    }
+  },
+  "photoTooSmall": "Photo too small. It must be at least 800 px on the long side.",
+  "photoCannotReduce": "This photo couldn't be reduced to 100 KB without losing quality. Please choose another photo under 100 KB or retake it.",
+  "photoUnreadable": "We couldn't read this photo. Please choose another.",
+  "photoChooseAnother": "Choose another",
+  "photoRetake": "Retake",
+  "photoLimit": "You can add up to {max} photos.",
+  "@photoLimit": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "photoUploadFailed": "Upload failed. Check your connection and try again.",
+  "bhk": "BHK or room type",
+  "roomOptionsHint": "A PG or hostel is one listing with up to 8 room options.",
+  "roomOptionAdd": "Add a room option",
+  "roomOption": "Room option {number}",
+  "@roomOption": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "sharing": "Sharing type",
+  "rentPerPerson": "Rent per person / month",
+  "deposit": "Security deposit",
+  "beds": "Available beds",
+  "facilities": "Facilities",
+  "facStudyTable": "Study table",
+  "facBalcony": "Balcony",
+  "washrooms": "Washrooms",
+  "area": "Built-up area (sq. ft.)",
+  "floorNumber": "Floor number",
+  "totalFloors": "Total floors",
+  "age": "Property age (years)",
+  "facing": "Facing",
+  "amenities": "Amenities",
+  "furnishing": "Furnishing",
+  "furnishingItems": "What is provided",
+  "foodAvailability": "Food",
+  "meals": "Meals",
+  "diet": "Diet",
+  "foodCost": "Extra cost per month",
+  "rent": "Monthly rent",
+  "rentHelper": "500 to 10,00,000",
+  "rentRangeError": "Rent must be between 500 and 10,00,000.",
+  "depositHelper": "0 to 24 times the rent",
+  "depositRangeError": "Deposit must be between 0 and 24 times the rent.",
+  "depositTerms": "Deposit refund conditions",
+  "advanceMonths": "Advance rent (months)",
+  "firstMonth": "First month's rent payable at move-in",
+  "maintenance": "Maintenance included in rent",
+  "maintenanceAmount": "Maintenance per month",
+  "electricity": "Electricity included in rent",
+  "electricityNote": "How is electricity charged?",
+  "electricityNoteHint": "Separate meter, sub-meter or per-unit rate",
+  "water": "Water supply and charges",
+  "oneTime": "Other one-time charges",
+  "negotiable": "Rent negotiable",
+  "brokerage": "Brokerage amount",
+  "brokerageNote": "Brokerage method",
+  "brokerageNoteHint": "e.g. Half a month's rent, payable once",
+  "brokerageRequired": "Brokers must disclose the brokerage amount or method on every listing.",
+  "numberError": "Enter a whole number.",
+  "moveInExplain": "Calculated from what you entered. Tenants see amounts you leave blank as “Not stated”.",
+  "whoCanStay": "Who can stay",
+  "genderFor": "For",
+  "ruleCouples": "Unmarried couples accepted",
+  "ruleVisitors": "Visitors allowed",
+  "ruleOvernight": "Overnight guests allowed",
+  "ruleSmoking": "Smoking allowed",
+  "ruleAlcohol": "Alcohol allowed",
+  "rulePets": "Pets allowed",
+  "ruleNonVeg": "Non-veg cooking allowed",
+  "ruleOwner": "Owner lives on premises",
+  "otherRules": "Other rules",
+  "rulesLawful": "Rules based on religion, caste, community or similar are not accepted and are removed.",
+  "access24": "24-hour access",
+  "gateOpens": "Gate opens",
+  "gateCloses": "Gate closes",
+  "gateNotes": "Late-entry rules and notes",
+  "pickTime": "Choose time",
+  "availableFrom": "Available from",
+  "availableFromHint": "Today to 90 days ahead",
+  "pickDate": "Choose date",
+  "agreementMonths": "Agreement duration (months, up to 11)",
+  "lockIn": "Lock-in period (months)",
+  "notice": "Notice period (days)",
+  "callWindow": "Best time to call",
+  "callWindowHint": "e.g. Call 9 am to 8 pm. WhatsApp is always available.",
+  "description": "Describe the home",
+  "descriptionHint": "Light, neighbourhood, what makes it comfortable. Phone numbers, emails and links are removed automatically.",
+  "issueLabel": "{issue, select, categoryMissing{Choose the property type.} categoryNotAllowed{Tenants can post Room / Roommate only.} nameMissing{Enter the property name.} nameTooLong{The name can be up to 80 characters.} addressMissing{Enter the full address.} pincodeInvalid{Enter a valid 6-digit PIN code.} localityMissing{Choose or enter the locality.} keywordMissing{Enter the top location keyword.} aliasesMissing{Add at least one search alias.} tooManyAliases{Keep up to 5 aliases.} aliasTooLong{Each alias can be up to 40 characters.} tooManyNearby{Keep up to 10 nearby places.} photoMissing{Add at least one photo.} tooManyPhotos{Too many photos.} roomTypeMissing{Choose the BHK or room type.} roomOptionMissing{Add at least one room option.} roomOptionIncomplete{Complete the sharing type, rent and deposit of every room option.} tooManyRoomOptions{Keep up to 8 room options.} furnishingMissing{Choose the furnishing level.} rentMissing{Enter the monthly rent.} rentOutOfRange{Rent must be between 500 and 10,00,000.} depositMissing{Enter the security deposit (0 if none).} depositOutOfRange{Deposit must be between 0 and 24 times the rent.} electricityMissing{Say whether electricity is included.} brokerageMissing{Disclose your brokerage amount or method.} whoCanStayMissing{Choose who can stay.} gateMissing{Answer 24-hour access, or give the gate timings.} availableFromMissing{Choose the available-from date.} availableFromOutOfRange{Available from must be today to 90 days ahead.} agreementTooLong{The agreement can be at most 11 months.} descriptionTooLong{The description can be up to 2,000 characters.} other{Please check this section.}}",
+  "@issueLabel": {
+    "placeholders": {
+      "issue": {}
+    }
+  },
+  "reviewTitle": "Review your listing",
+  "freePreviewTitle": "Free preview",
+  "freePreviewBody": "This is all that guests and tenants without a plan can see.",
+  "fullPreviewTitle": "What subscribed tenants see",
+  "continueToSign": "Continue to declaration",
+  "needPlanTitle": "A publisher plan is needed to submit",
+  "needPlanBody": "One plan covers unlimited properties. Its days start only when your first listing goes live.",
+  "choosePlan": "Choose a plan",
+  "declarationTitle": "Property Listing Declaration",
+  "declarationVersion": "Version {version} for {role}",
+  "@declarationVersion": {
+    "placeholders": {
+      "version": {},
+      "role": {}
+    }
+  },
+  "declarationCommon": "I confirm that:",
+  "typedName": "Type your full name",
+  "typedNameHelper": "It must match the name on your account: {name}",
+  "@typedNameHelper": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "nameMismatch": "This does not match the name on your account.",
+  "signatureTitle": "Draw your signature",
+  "signatureHint": "Sign here with your finger",
+  "signatureClear": "Clear",
+  "signatureMissing": "Please draw your signature.",
+  "agree": "I agree to this declaration",
+  "agreeMissing": "Please tick to agree.",
+  "signatureLegal": "A drawn signature is your electronic record of this declaration. It is not an Aadhaar e-Sign or digital signature certificate.",
+  "submit": "Sign and submit",
+  "submittedTitle": "Listing submitted",
+  "submittedBody": "It is now Pending review. Automatic checks are running and you will be notified when it goes live.",
+  "viewListings": "View my listings",
+  "listingsTitle": "Listings",
+  "roommateTitle": "My roommate listings",
+  "postProperty": "Post property",
+  "listingsEmptyTitle": "Post your first property",
+  "listingsEmptyBody": "A rich listing with good photos brings better leads. Your draft saves as you go.",
+  "untitled": "Untitled draft",
+  "statViews": "Views",
+  "statSaves": "Saves",
+  "statTaps": "Number taps",
+  "statTags": "Tags",
+  "confirmAvailable": "Still available",
+  "confirmedToast": "Thanks. Your listing is confirmed as available.",
+  "pause": "Pause",
+  "resume": "Resume",
+  "markRented": "Mark rented",
+  "relist": "Relist",
+  "deleteTitle": "Delete this listing?",
+  "deleteBody": "The listing, its photos and its reviews are deleted. This cannot be undone.",
+  "deleted": "Listing deleted.",
+  "bedsFor": "Beds: {option}",
+  "@bedsFor": {
+    "placeholders": {
+      "option": {}
+    }
+  },
+  "notConfirmedBanner": "Please confirm this home is still available, or it will be paused.",
+  "planExpiredBanner": "Your plan has ended. Renew to restore this listing before it is deleted.",
+  "rejectedBanner": "This listing was rejected and can only be deleted.",
+  "renew": "Renew plan",
+  "liveTitle": "Your listing is live",
+  "liveBody": "“{name}” is now visible to tenants across BricksMela.",
+  "@liveBody": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "liveShare": "Copy share link",
+  "linkCopied": "Link copied",
+  "nearbyPickHint": "Pick from the list, or type a new place",
+  "nearbyFromList": "From the BricksMela place list.",
+  "nearbyTyped": "A new place: shown as you typed it, and sent to our team to add to the list.",
+  "documentsTitle": "Send documents",
+  "documentsSend": "Send documents",
+  "documentsAsked": "Documents requested",
+  "documentsAskedDefault": "Our moderator needs a supporting document to finish the review.",
+  "documentsNone": "Nothing sent yet.",
+  "documentItem": "Document {number}",
+  "@documentItem": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "documentTake": "Take photo",
+  "documentChoose": "Choose photo",
+  "documentSent": "Document sent",
+  "documentTooBig": "This file is over 5 MB. Please take a closer photo of just the document.",
+  "documentUnreadable": "This file can't be read. Please choose a photo (JPEG, PNG or WebP).",
+  "documentsPrivacy": "Only BricksMela moderators see these. They are stored privately and deleted 30 days after the decision."
+}
