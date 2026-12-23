@@ -469,10 +469,16 @@ class _ModerationCaseScreenState extends ConsumerState<ModerationCaseScreen> {
     final decision = _decision;
     if (_busy || decision == null) return;
     if (decision.needsReason && _reason == null) return BmToast.show(context, l.reasonRequired, tone: BmTone.warning);
+    // A permanent ban is re-confirmed with the authenticator code.
+    final ban = decision == ModerationDecision.banPublisher;
+    final totp = ban ? await askTotp(context) : null;
+    if ((ban && totp == null) || !mounted) return;
     setState(() => _busy = true);
     final ok = await runAction(
       context,
-      () => ref.read(adminApiProvider).decide(widget.id, decision, reasonCode: _reason, message: _message.text.trim()),
+      () => ref
+          .read(adminApiProvider)
+          .decide(widget.id, decision, reasonCode: _reason, message: _message.text.trim(), totp: totp),
     );
     if (!mounted) return;
     setState(() => _busy = false);
@@ -1033,7 +1039,7 @@ class RefundsScreen extends ConsumerWidget {
                 children: [
                   for (final r in refunds)
                     BmCard(
-                      premium: r.isDue,
+                      premium: r.needsApproval,
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
@@ -1042,13 +1048,13 @@ class RefundsScreen extends ConsumerWidget {
                               Expanded(child: Text(r.userName, style: context.text.titleMedium)),
                               BmBadge(
                                 label: l.refundStatusLabel(r.status),
-                                tone: r.isDue ? BmTone.gold : BmTone.neutral,
+                                tone: r.needsApproval ? BmTone.gold : BmTone.neutral,
                               ),
                             ],
                           ),
                           Text(l.refundLine(r.planCode, BmFormat.inr(r.amountPaise)), style: context.text.bodyMedium),
                           Text('${l.refundReason}  ·  ${BmFormat.date(r.requestedAt)}', style: context.text.bodySmall),
-                          if (r.isDue && canApprove) ...[
+                          if (r.needsApproval && canApprove) ...[
                             const Gap.x2(),
                             BmButton(
                               label: l.approveRefund,

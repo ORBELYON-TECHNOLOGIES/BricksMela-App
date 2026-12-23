@@ -211,6 +211,9 @@ void main() {
     expect(monsoon.paused, isFalse);
     await api.setPromoPaused('MONSOON20', paused: true);
     expect(_body(server.last('PATCH', '/promo/MONSOON20')), {'paused': true});
+    // Resuming gives the discount out again: the authenticator code goes with it.
+    await api.setPromoPaused('MONSOON20', paused: false, totp: '123456');
+    expect(_body(server.last('PATCH', '/promo/MONSOON20')), {'paused': false, 'totp': '123456'});
 
     final settings = await api.settings();
     expect(settings.length, greaterThan(30));

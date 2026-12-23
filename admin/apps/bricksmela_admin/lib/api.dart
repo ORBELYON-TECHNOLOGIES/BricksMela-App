@@ -487,7 +487,9 @@ class RefundCase {
   final String status;
   final DateTime requestedAt;
 
-  bool get isDue => status == 'due';
+  /// Waiting for Finance. A failed refund is one the payment gateway
+  /// accepted and then did not pay: approving it again makes it anew.
+  bool get needsApproval => status == 'due' || status == 'failed';
 }
 
 @immutable
@@ -699,7 +701,9 @@ abstract interface class AdminApi {
 
   Future<List<QueueItem>> moderationQueue();
   Future<ModerationCase> moderationCase(String id);
-  Future<void> decide(String id, ModerationDecision decision, {String? reasonCode, String message = ''});
+
+  /// A ban ([ModerationDecision.banPublisher]) needs the authenticator code.
+  Future<void> decide(String id, ModerationDecision decision, {String? reasonCode, String message = '', String? totp});
   Future<String> declarationPdfUrl(String id);
 
   /// Confirms that [id] and [of] are the same property (BR-34, MOD-04).
@@ -731,7 +735,9 @@ abstract interface class AdminApi {
 
   Future<List<AdminPromo>> promos();
   Future<void> savePromo(AdminPromo promo, {required String totp});
-  Future<void> setPromoPaused(String code, {required bool paused});
+
+  /// Resuming a code (paused false) needs the authenticator code.
+  Future<void> setPromoPaused(String code, {required bool paused, String? totp});
 
   Future<List<SystemSetting>> settings();
   Future<void> setSetting(String key, Object value, {required String totp});
@@ -1057,10 +1063,16 @@ class HttpAdminApi implements AdminApi {
   }
 
   @override
-  Future<void> decide(String id, ModerationDecision decision, {String? reasonCode, String message = ''}) => _c.post(
+  Future<void> decide(
+    String id,
+    ModerationDecision decision, {
+    String? reasonCode,
+    String message = '',
+    String? totp,
+  }) => _c.post(
     '/moderation/queue/$id/decision',
     idempotencyKey: newIdempotencyKey(),
-    body: {'decision': decision.name, 'reasonCode': ?reasonCode, 'message': message},
+    body: {'decision': decision.name, 'reasonCode': ?reasonCode, 'message': message, 'totp': ?totp},
   );
 
   @override
@@ -1199,8 +1211,8 @@ class HttpAdminApi implements AdminApi {
   );
 
   @override
-  Future<void> setPromoPaused(String code, {required bool paused}) =>
-      _c.patch('/promo/$code', body: {'paused': paused});
+  Future<void> setPromoPaused(String code, {required bool paused, String? totp}) =>
+      _c.patch('/promo/$code', body: {'paused': paused, 'totp': ?totp});
 
   @override
   Future<List<SystemSetting>> settings() async => _list(

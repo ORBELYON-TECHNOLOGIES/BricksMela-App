@@ -291,7 +291,14 @@ class PromoCodesScreen extends ConsumerWidget {
                             BmLink(
                               label: p.paused ? l.promoResume : l.promoPause,
                               onTap: () async {
-                                if (await runAction(context, () => api.setPromoPaused(p.code, paused: !p.paused))) {
+                                // Giving a discount out again is confirmed
+                                // with the authenticator code.
+                                final totp = p.paused ? await askTotp(context) : null;
+                                if ((p.paused && totp == null) || !context.mounted) return;
+                                if (await runAction(
+                                  context,
+                                  () => api.setPromoPaused(p.code, paused: !p.paused, totp: totp),
+                                )) {
                                   ref.invalidate(_promosProvider);
                                 }
                               },
