@@ -184,6 +184,11 @@ final routerProvider = Provider<GoRouter>((ref) {
         redirect: only('type', LegalDocType.values),
       ),
       page(BmRoutes.privacy, (_) => const PrivacyScreen()),
+      page(
+        BmRoutes.licences,
+        (_) => LicencesScreen(onOpen: (context, package) => context.push(BmRoutes.licence(package))),
+      ),
+      page(BmRoutes.licencePath, (s) => LicenceScreen(package: s.pathParameters['package']!)),
     ],
   );
   // The router listens to the platform for links; release that with it.

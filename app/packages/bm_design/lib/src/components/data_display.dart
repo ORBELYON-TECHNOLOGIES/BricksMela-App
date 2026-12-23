@@ -213,6 +213,7 @@ class KeyValueRow extends StatelessWidget {
 class BmSkeleton extends StatefulWidget {
   const BmSkeleton({super.key, this.width, this.height = 16, this.radius = 8});
 
+  /// Null fills the width the parent offers, as a photo or a card does.
   final double? width;
   final double height;
   final double radius;
@@ -240,7 +241,7 @@ class _BmSkeletonState extends State<BmSkeleton> with SingleTickerProviderStateM
   @override
   Widget build(BuildContext context) {
     final c = context.bm;
-    final box = SizedBox(width: widget.width, height: widget.height);
+    final box = SizedBox(width: widget.width ?? double.infinity, height: widget.height);
     if (BmMotion.reduced(context)) {
       return ExcludeSemantics(
         child: DecoratedBox(

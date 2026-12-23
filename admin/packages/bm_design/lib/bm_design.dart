@@ -13,5 +13,6 @@ export 'src/components/media.dart';
 export 'src/components/signature_pad.dart';
 export 'src/components/surfaces.dart';
 export 'src/tokens/colors.dart';
+export 'src/tokens/font_licences.dart';
 export 'src/tokens/foundations.dart';
 export 'src/tokens/theme.dart';

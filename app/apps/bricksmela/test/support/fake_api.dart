@@ -783,14 +783,26 @@ class RecordingLauncher extends ContactLauncher {
 }
 
 class FakeBackend {
-  FakeBackend({UserRole? role, bool verified = true})
-    : auth = FakeAuth(role == null ? null : testUser(role, verified: verified));
+  /// The four services can be replaced, for a server that is slow to answer
+  /// or an account with nothing in it.
+  FakeBackend({
+    UserRole? role,
+    bool verified = true,
+    FakeListings? listings,
+    FakePublisher? publisher,
+    FakeBilling? billing,
+    FakeAccount? account,
+  }) : auth = FakeAuth(role == null ? null : testUser(role, verified: verified)),
+       listings = listings ?? FakeListings(),
+       publisher = publisher ?? FakePublisher(),
+       billing = billing ?? FakeBilling(),
+       account = account ?? FakeAccount();
 
   final FakeAuth auth;
-  final FakeListings listings = FakeListings();
-  final FakePublisher publisher = FakePublisher();
-  final FakeBilling billing = FakeBilling();
-  final FakeAccount account = FakeAccount();
+  final FakeListings listings;
+  final FakePublisher publisher;
+  final FakeBilling billing;
+  final FakeAccount account;
   final RecordingLauncher launcher = RecordingLauncher();
 
   /// Fires when the server refuses to refresh the session.

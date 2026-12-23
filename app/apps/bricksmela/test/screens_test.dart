@@ -1,4 +1,7 @@
+import 'dart:async';
+
 import 'package:bm_api/bm_api.dart';
+import 'package:bm_design/bm_design.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -130,4 +133,27 @@ void main() {
     }
     expect(Theme.of(tester.element(find.byType(Scaffold).first)).brightness, Brightness.dark);
   });
+
+  testWidgets('a listing that is still loading shows its outline and keeps Back', (tester) async {
+    final backend = FakeBackend(role: UserRole.tenant, listings: _SlowListings());
+    final router = await pumpApp(tester, backend);
+    router.go('/results');
+    await settle(tester);
+    unawaited(router.push('/l/bm-1'));
+    await settle(tester);
+    expect(tester.takeException(), isNull);
+    // The photo block of the outline spans the window; it used to be 0 wide.
+    expect(tester.getSize(find.byType(BmSkeleton).first).width, phone.width);
+    await tester.tap(find.byTooltip('Back'));
+    await settle(tester);
+    expect(router.state.uri.path, '/results');
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump(const Duration(seconds: 11));
+  });
+}
+
+/// A server that never answers for a listing.
+class _SlowListings extends FakeListings {
+  @override
+  Future<ListingView> listing(String id) => Completer<ListingView>().future;
 }

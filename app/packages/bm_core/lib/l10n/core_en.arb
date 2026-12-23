@@ -49,6 +49,7 @@
   "errWeakPassword": "Choose a stronger password of 8 to 64 characters.",
   "errDailyLimit": "You have reached today's limit. Please try again tomorrow.",
   "errConflict": "This can't be done right now. Refresh and try again.",
+  "errSentDifferently": "This request was already sent with different details. Please start it again.",
   "offlineTitle": "You are offline",
   "amountPerMonth": "{amount} / month",
   "@amountPerMonth": {
@@ -259,6 +260,17 @@
   "@placeKindLabel": {
     "placeholders": {
       "kind": {}
+    }
+  },
+  "licencesTitle": "Open-source licences",
+  "licencesIntro": "BricksMela is built with the free software and fonts listed here. Choose one to read its licence.",
+  "licencesDataCredit": "PIN code data: Department of Posts, Government of India, from the Open Government Data Platform India (data.gov.in), under the Government Open Data Licence - India.",
+  "licenceCount": "{count, plural, =1{1 licence} other{{count} licences}}",
+  "@licenceCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
     }
   }
 }

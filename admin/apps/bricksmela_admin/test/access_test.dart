@@ -133,4 +133,28 @@ void main() {
       expect(_go('/no-access', staff: _superAdmin), '/dashboard');
     });
   });
+
+  group('open-source licences', () {
+    test('any signed-in staff member may open them, whatever their permissions', () {
+      for (final staff in [_superAdmin, _admin(const {}), _admin(StaffUser.template(PermissionTemplate.support))]) {
+        expect(_go(AdminRoutes.licences, staff: staff), isNull);
+        expect(_go(AdminRoutes.licence('flutter'), staff: staff), isNull);
+      }
+    });
+
+    test('signed out, they lead to sign-in first', () {
+      expect(_go(AdminRoutes.licences), startsWith(AdminRoutes.login));
+    });
+
+    test('a temporary password still comes first', () {
+      const fresh = StaffUser(
+        id: 's2',
+        name: 'New Admin',
+        email: 'n@b.co',
+        isSuperAdmin: false,
+        mustChangePassword: true,
+      );
+      expect(_go(AdminRoutes.licences, staff: fresh), AdminRoutes.password);
+    });
+  });
 }

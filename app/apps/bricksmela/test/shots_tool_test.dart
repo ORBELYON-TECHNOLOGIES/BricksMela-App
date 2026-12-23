@@ -98,6 +98,124 @@ Future<void> _shoot(WidgetTester tester, String name) async {
   file.writeAsBytesSync(bytes!.buffer.asUint8List());
 }
 
+/// The screens that have an empty state of their own.
+const List<String> _tenantLists = [
+  '/results',
+  '/favourites',
+  '/tagged',
+  '/saved-searches',
+  '/invoices',
+  '/account/tickets',
+];
+const List<String> _ownerLists = ['/listings', '/leads', '/reviews'];
+
+/// An answer that never arrives: the screen stays in its loading state.
+Future<T> _never<T>() => Completer<T>().future;
+
+/// A server that has not answered yet.
+FakeBackend _held(UserRole role) => FakeBackend(
+  role: role,
+  listings: _HeldListings(),
+  publisher: _HeldPublisher(),
+  billing: _HeldBilling(),
+  account: _HeldAccount(),
+);
+
+/// An account with nothing in it, and a search that finds nothing.
+FakeBackend _empty(UserRole role) => FakeBackend(
+  role: role,
+  listings: _EmptyListings()..resultCount = 0,
+  publisher: _EmptyPublisher(),
+  billing: _EmptyBilling(),
+  account: _EmptyAccount(),
+);
+
+class _HeldListings extends FakeListings {
+  @override
+  Future<SearchPage> search(
+    SearchQuery query, {
+    String? cursor,
+    GeoPoint? position,
+    ReadFrom from = ReadFrom.network,
+    Cancel? cancel,
+  }) => from == ReadFrom.cache ? super.search(query, from: from) : _never();
+  @override
+  Future<ListingView> listing(String id) => _never();
+  @override
+  Future<List<ListingPreview>> favourites({ReadFrom from = ReadFrom.network}) =>
+      from == ReadFrom.cache ? super.favourites(from: from) : _never();
+  @override
+  Future<List<TaggedListing>> tagged() => _never();
+  @override
+  Future<List<SavedSearch>> savedSearches() => _never();
+}
+
+class _HeldPublisher extends FakePublisher {
+  @override
+  Future<List<PublisherListing>> myListings({ReadFrom from = ReadFrom.network}) =>
+      from == ReadFrom.cache ? super.myListings(from: from) : _never();
+  @override
+  Future<DashboardOverview> overview() => _never();
+  @override
+  Future<List<Lead>> leads() => _never();
+  @override
+  Future<List<Review>> reviews() => _never();
+  @override
+  Future<AnalyticsSeries> analytics({required int days, String? listingId}) => _never();
+}
+
+class _HeldBilling extends FakeBilling {
+  @override
+  Future<List<Invoice>> invoices() => _never();
+}
+
+class _HeldAccount extends FakeAccount {
+  @override
+  Future<List<SupportTicket>> tickets() => _never();
+  @override
+  Future<List<FaqArticle>> faq({String query = ''}) => _never();
+}
+
+class _EmptyListings extends FakeListings {
+  @override
+  Future<SearchPage> search(
+    SearchQuery query, {
+    String? cursor,
+    GeoPoint? position,
+    ReadFrom from = ReadFrom.network,
+    Cancel? cancel,
+  }) async => from == ReadFrom.cache ? throw const CacheMiss() : const SearchPage(items: [], total: 0);
+  @override
+  Future<List<ListingPreview>> favourites({ReadFrom from = ReadFrom.network}) async =>
+      from == ReadFrom.cache ? throw const CacheMiss() : const [];
+  @override
+  Future<Set<String>> favouriteIds() async => const {};
+  @override
+  Future<List<TaggedListing>> tagged() async => const [];
+  @override
+  Future<List<SavedSearch>> savedSearches() async => const [];
+}
+
+class _EmptyPublisher extends FakePublisher {
+  @override
+  Future<List<PublisherListing>> myListings({ReadFrom from = ReadFrom.network}) async =>
+      from == ReadFrom.cache ? throw const CacheMiss() : const [];
+  @override
+  Future<List<Lead>> leads() async => const [];
+  @override
+  Future<List<Review>> reviews() async => const [];
+}
+
+class _EmptyBilling extends FakeBilling {
+  @override
+  Future<List<Invoice>> invoices() async => const [];
+}
+
+class _EmptyAccount extends FakeAccount {
+  @override
+  Future<List<SupportTicket>> tickets() async => const [];
+}
+
 /// A payment gateway that answers with [result]; null never answers, which
 /// holds the checkout on its "paying" screen.
 class _Gateway extends TestGateway {
@@ -234,6 +352,58 @@ void main() {
         await _shoot(tester, '$group/search_$name');
       }
       await _finish(tester);
+    });
+
+    testWidgets('$group loading and empty', (tester) async {
+      for (final (state, role, make, routes) in [
+        ('loading', UserRole.tenant, _held, ['/l/bm-1', '/account/help', ..._tenantLists]),
+        ('loading', UserRole.owner, _held, ['/dashboard', '/analytics', ..._ownerLists]),
+        ('empty', UserRole.tenant, _empty, _tenantLists),
+        ('empty', UserRole.owner, _empty, _ownerLists),
+      ]) {
+        final router = await open(tester, make(role));
+        for (final route in routes) {
+          router.go(route);
+          await settle(tester);
+          final error = tester.takeException();
+          await _shoot(tester, '$group/${state}_${_slug(route)}');
+          if (error != null) debugPrint('SHOT ERROR $group $state $route: $error');
+        }
+        await tester.pumpWidget(const SizedBox.shrink());
+        await tester.pump(const Duration(seconds: 11));
+      }
+      debugDisableShadows = true;
+    });
+
+    testWidgets('$group code entry', (tester) async {
+      final backend = FakeBackend(role: UserRole.tenant, verified: false);
+      backend.billing.refuseNextOnline = const ApiException(ApiErrorCode.numberNotVerified);
+      final router = await open(tester, backend);
+      router.go('/plans/tenant');
+      await settle(tester);
+      await tester.ensureVisible(find.text('UPI, cards, net banking, wallets'));
+      await tester.tap(find.text('UPI, cards, net banking, wallets'));
+      await settle(tester);
+      await tester.enterText(
+        find.descendant(of: find.widgetWithText(BmTextField, 'Billing PIN code'), matching: find.byType(TextField)),
+        '700091',
+      );
+      await tester.tap(find.text('Pay ₹59'));
+      await settle(tester);
+      await tester.enterText(
+        find.descendant(of: find.widgetWithText(BmTextField, 'WhatsApp number'), matching: find.byType(TextField)),
+        '9830012345',
+      );
+      await tester.tap(find.text('Send code on WhatsApp'));
+      await settle(tester);
+      final error = tester.takeException();
+      await _shoot(tester, '$group/sheet_code_entry');
+      if (error != null) debugPrint('SHOT ERROR $group code entry: $error');
+      await tester.pumpWidget(const SizedBox.shrink());
+      for (var i = 0; i < 20; i++) {
+        await tester.pump(const Duration(seconds: 11));
+      }
+      debugDisableShadows = true;
     });
 
     testWidgets('$group checkout', (tester) async {

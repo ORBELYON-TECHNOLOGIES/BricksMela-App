@@ -50,19 +50,45 @@ class ListingDetailScreen extends ConsumerWidget {
     if (error is ApiException && error.code == ApiErrorCode.notFound) {
       return const Scaffold(body: SafeArea(child: _Gone()));
     }
+    final page = AsyncView<ListingView>(
+      value: value,
+      onRetry: () => ref.invalidate(listingProvider(id)),
+      loading: const _DetailSkeleton(),
+      builder: (view) => switch (view) {
+        LockedListing(:final preview) => _Locked(preview: preview, heroTag: heroTag ?? 'cover-$id'),
+        UnlockedListing(:final details) => _Unlocked(details: details, heroTag: heroTag ?? 'cover-$id'),
+      },
+    );
     return Scaffold(
-      body: AsyncView<ListingView>(
-        value: value,
-        onRetry: () => ref.invalidate(listingProvider(id)),
-        loading: const _DetailSkeleton(),
-        builder: (view) => switch (view) {
-          LockedListing(:final preview) => _Locked(preview: preview, heroTag: heroTag ?? 'cover-$id'),
-          UnlockedListing(:final details) => _Unlocked(details: details, heroTag: heroTag ?? 'cover-$id'),
-        },
-      ),
+      // While the listing loads, or could not be loaded, Back stays where the
+      // loaded page has it.
+      body: view != null
+          ? page
+          : Stack(
+              children: [
+                Positioned.fill(child: page),
+                const Positioned(
+                  left: BmSpace.x1,
+                  top: 0,
+                  child: SafeArea(bottom: false, child: _BackDisc()),
+                ),
+              ],
+            ),
       bottomNavigationBar: view == null ? null : _ActionBar(view: view),
     );
   }
+}
+
+class _BackDisc extends StatelessWidget {
+  const _BackDisc();
+
+  @override
+  Widget build(BuildContext context) => BmIconButton(
+    icon: Icons.arrow_back_rounded,
+    filled: true,
+    tooltip: MaterialLocalizations.of(context).backButtonTooltip,
+    onPressed: () => context.canPop() ? context.pop() : context.go(BmRoutes.boot),
+  );
 }
 
 /// Top photo area with back, share and save controls on glass discs.
@@ -86,12 +112,7 @@ class _Header extends StatelessWidget {
             bottom: false,
             child: Row(
               children: [
-                BmIconButton(
-                  icon: Icons.arrow_back_rounded,
-                  filled: true,
-                  tooltip: MaterialLocalizations.of(context).backButtonTooltip,
-                  onPressed: () => context.canPop() ? context.pop() : context.go(BmRoutes.boot),
-                ),
+                const _BackDisc(),
                 const Spacer(),
                 BmIconButton(
                   icon: Icons.ios_share_rounded,

@@ -200,7 +200,17 @@ class _PlansScreenState extends ConsumerState<PlansScreen> {
                     ),
                     if (checkout.error != null) ...[
                       const Gap.x4(),
-                      BmBanner(message: errorMessage(core, checkout.error!), tone: BmTone.error),
+                      BmBanner(
+                        // No order yet and a conflict: the server holds this
+                        // request's key with other details. The next Pay is
+                        // sent as a new request (see CheckoutController).
+                        message: switch (checkout.error) {
+                          ApiException(code: ApiErrorCode.conflict) when checkout.order == null =>
+                            core.errSentDifferently,
+                          final error => errorMessage(core, error!),
+                        },
+                        tone: BmTone.error,
+                      ),
                     ],
                     const Gap.x6(),
                     _PlanPicker(plans: list, selected: _plan, onSelect: _selectPlan),

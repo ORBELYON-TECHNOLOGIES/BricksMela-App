@@ -1,7 +1,9 @@
 import 'package:bm_api/bm_api.dart';
+import 'package:bm_core/bm_core.dart' show PackageNotices, licencesProvider;
 import 'package:bricksmela_admin/api.dart';
 import 'package:bricksmela_admin/app.dart';
 import 'package:bricksmela_admin/screens_ops.dart' show flagLabel;
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -335,11 +337,16 @@ class _Api implements AdminApi {
 
 const _owner = StaffUser(id: 's1', name: 'Owner Account', email: 'o@b.co', isSuperAdmin: true);
 
-Future<GoRouterHolder> _pump(WidgetTester tester, _Api api, {Size size = const Size(420, 900)}) async {
+Future<GoRouterHolder> _pump(
+  WidgetTester tester,
+  _Api api, {
+  Size size = const Size(420, 900),
+  List<Override> overrides = const [],
+}) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
-  final container = ProviderContainer(overrides: [adminApiProvider.overrideWithValue(api)]);
+  final container = ProviderContainer(overrides: [adminApiProvider.overrideWithValue(api), ...overrides]);
   addTearDown(container.dispose);
   await tester.pumpWidget(UncontrolledProviderScope(container: container, child: const AdminApp()));
   await tester.pumpAndSettle();
@@ -372,6 +379,63 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Change your password'), findsOneWidget);
     expect(tester.takeException(), isNull);
+  });
+
+  group('open-source licences', () {
+    final notices = licencesProvider.overrideWith(
+      (ref) async => const [
+        PackageNotices('alpha_kit', [
+          LicenseEntryWithLineBreaks(['alpha_kit'], 'Copyright (c) Alpha Authors\n\nPermission is hereby granted.'),
+        ]),
+      ],
+    );
+    const support = StaffUser(
+      id: 's4',
+      name: 'Asha Rao',
+      email: 'a@b.co',
+      isSuperAdmin: false,
+      permissions: {
+        AdminFeature.tickets: {AdminAction.view},
+      },
+    );
+
+    for (final staff in [_owner, support]) {
+      testWidgets('on a phone the More tab opens them: ${staff.name}', (tester) async {
+        await _pump(tester, _Api(staff), overrides: [notices]);
+        await tester.tap(find.text('More'));
+        await tester.pumpAndSettle();
+        // The same sheet holds the password and sign-out rows for everyone.
+        expect(find.text('Sign out'), findsOneWidget);
+        await tester.tap(find.text('Open-source licences'));
+        await tester.pumpAndSettle();
+        expect(find.textContaining('Government Open Data Licence - India'), findsOneWidget);
+        expect(find.text('1 licence'), findsOneWidget);
+        await tester.tap(find.text('alpha_kit'));
+        await tester.pumpAndSettle();
+        expect(find.text('Copyright (c) Alpha Authors'), findsOneWidget);
+        expect(find.text('Permission is hereby granted.'), findsOneWidget);
+        await tester.pageBack();
+        await tester.pumpAndSettle();
+        expect(find.text('alpha_kit'), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      });
+    }
+
+    testWidgets('on a wide screen the side rail opens them', (tester) async {
+      await _pump(tester, _Api(_owner), size: const Size(1366, 800), overrides: [notices]);
+      await tester.tap(find.byTooltip('Open-source licences'));
+      await tester.pumpAndSettle();
+      expect(find.text('alpha_kit'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('an address for a package that is not in the app shows a clear message', (tester) async {
+      final app = await _pump(tester, _Api(_owner), overrides: [notices]);
+      app.go(AdminRoutes.licence('nope'));
+      await tester.pumpAndSettle();
+      expect(find.text('Something went wrong'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
   });
 
   testWidgets('a mistyped or old address shows a clear page with a way back, never a crash', (tester) async {

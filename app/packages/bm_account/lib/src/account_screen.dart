@@ -93,6 +93,7 @@ class AccountScreen extends ConsumerWidget {
         ),
         if (user != null)
           BmListRow(icon: Icons.lock_person_outlined, title: l.privacy, onTap: () => context.push(BmRoutes.privacy)),
+        BmListRow(icon: Icons.code_rounded, title: core.licencesTitle, onTap: () => context.push(BmRoutes.licences)),
       ],
     );
     final appearance = _Group(

@@ -429,4 +429,25 @@ void main() {
     expect((badge.decoration as ShapeDecoration).color, BmColors.dark.brandFill);
     expect(tester.widget<Text>(find.text('Owner')).style!.color, BmColors.dark.onBrand);
   });
+
+  testWidgets('a skeleton block with no width fills the width it is given', (tester) async {
+    await tester.pumpWidget(
+      _host(
+        const Scaffold(
+          body: Center(
+            child: SizedBox(
+              width: 300,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [BmSkeleton(height: 120), BmSkeleton(width: 72, height: 22)],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    expect(tester.getSize(find.byType(BmSkeleton).first), const Size(300, 120));
+    expect(tester.getSize(find.byType(BmSkeleton).last), const Size(72, 22));
+    await tester.pumpWidget(const SizedBox.shrink());
+  });
 }

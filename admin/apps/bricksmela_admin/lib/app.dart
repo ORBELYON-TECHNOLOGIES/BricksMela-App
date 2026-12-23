@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:bm_api/bm_api.dart';
-import 'package:bm_core/bm_core.dart' show CoreL10n;
+import 'package:bm_core/bm_core.dart' show CoreL10n, CoreL10nContext, LicenceScreen, LicencesScreen;
 import 'package:bm_design/bm_design.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -220,6 +220,16 @@ final adminRouterProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(path: AdminRoutes.login, builder: (_, _) => const LoginScreen()),
       GoRoute(path: AdminRoutes.password, builder: (_, _) => const ChangePasswordScreen()),
+      GoRoute(
+        path: AdminRoutes.licences,
+        builder: (_, _) => LicencesScreen(onOpen: (context, package) => context.push(AdminRoutes.licence(package))),
+        routes: [
+          GoRoute(
+            path: AdminRoutes.licenceSegment,
+            builder: (_, s) => LicenceScreen(package: s.pathParameters['package']!),
+          ),
+        ],
+      ),
       ShellRoute(
         builder: (context, state, child) => _AdminShell(location: state.matchedLocation, child: child),
         routes: [
@@ -278,8 +288,10 @@ class _AdminShell extends ConsumerWidget {
     ];
     if (sections.isEmpty) return Scaffold(body: SafeArea(child: child));
     final compact = BmBreakpoints.of(context) == BmWindow.compact;
-    final visible = compact && sections.length > _phoneTabs ? sections.take(_phoneTabs - 1).toList() : sections;
-    final hasMore = visible.length < sections.length;
+    // A phone always has the 'more' tab: besides the sections that do not
+    // fit, it holds the password, licences and sign-out rows.
+    final visible = compact && sections.length >= _phoneTabs ? sections.take(_phoneTabs - 1).toList() : sections;
+    final hasMore = compact || visible.length < sections.length;
     var index = visible.indexWhere((s) => AdminRoutes.within(location, s.$2));
     if (index < 0) index = hasMore ? visible.length : 0;
 
@@ -304,6 +316,14 @@ class _AdminShell extends ConsumerWidget {
             onTap: () {
               Navigator.of(ctx).pop();
               context.push(AdminRoutes.password);
+            },
+          ),
+          BmListRow(
+            icon: Icons.code_rounded,
+            title: context.core.licencesTitle,
+            onTap: () {
+              Navigator.of(ctx).pop();
+              context.push(AdminRoutes.licences);
             },
           ),
           BmListRow(
@@ -341,6 +361,11 @@ class _AdminShell extends ConsumerWidget {
             icon: Icons.password_rounded,
             tooltip: l.changePasswordAction,
             onPressed: () => context.push(AdminRoutes.password),
+          ),
+          BmIconButton(
+            icon: Icons.code_rounded,
+            tooltip: context.core.licencesTitle,
+            onPressed: () => context.push(AdminRoutes.licences),
           ),
           BmIconButton(
             icon: Icons.logout_rounded,

@@ -108,6 +108,9 @@ abstract final class BmRoutes {
   static const String legalPath = '$_legal/:type';
   static String legal(LegalDocType type) => '$_legal/${type.name}';
   static const String privacy = '$account/privacy';
+  static const String licences = '$account/licences';
+  static const String licencePath = '$licences/:package';
+  static String licence(String package) => '$licences/${Uri.encodeComponent(package)}';
 
   /// The first screen for a signed-in role (J1): tenants search, owners and
   /// brokers manage.
@@ -133,6 +136,8 @@ abstract final class BmRoutes {
     account: RouteAccess.everyone,
     listingPath: RouteAccess.everyone,
     legalPath: RouteAccess.everyone,
+    licences: RouteAccess.everyone,
+    licencePath: RouteAccess.everyone,
     compare: RouteAccess.tenants,
     savedSearches: RouteAccess.tenants,
     roommateListings: RouteAccess.tenants,

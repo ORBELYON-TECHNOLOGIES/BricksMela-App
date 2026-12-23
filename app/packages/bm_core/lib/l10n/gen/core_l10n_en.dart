@@ -143,6 +143,9 @@ class CoreL10nEn extends CoreL10n {
   String get errConflict => 'This can\'t be done right now. Refresh and try again.';
 
   @override
+  String get errSentDifferently => 'This request was already sent with different details. Please start it again.';
+
+  @override
   String get offlineTitle => 'You are offline';
 
   @override
@@ -558,6 +561,23 @@ class CoreL10nEn extends CoreL10n {
       'state': 'State',
       'other': 'Place',
     });
+    return '$_temp0';
+  }
+
+  @override
+  String get licencesTitle => 'Open-source licences';
+
+  @override
+  String get licencesIntro =>
+      'BricksMela is built with the free software and fonts listed here. Choose one to read its licence.';
+
+  @override
+  String get licencesDataCredit =>
+      'PIN code data: Department of Posts, Government of India, from the Open Government Data Platform India (data.gov.in), under the Government Open Data Licence - India.';
+
+  @override
+  String licenceCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count licences', one: '1 licence');
     return '$_temp0';
   }
 }

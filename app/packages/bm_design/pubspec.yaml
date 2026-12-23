@@ -22,6 +22,9 @@ flutter:
   uses-material-design: true
   assets:
     - assets/brand/
+    # The fonts' licence texts, shown on the open-source licences screen.
+    - assets/fonts/Inter-OFL.txt
+    - assets/fonts/CormorantGaramond-OFL.txt
   # Both families are SIL Open Font License and bundled (SRS 26.3: no network font loading).
   fonts:
     - family: Inter

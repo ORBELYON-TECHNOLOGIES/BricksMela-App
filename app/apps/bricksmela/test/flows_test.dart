@@ -133,9 +133,10 @@ void main() {
       router.go('/l/bm-1');
       await settle(tester);
       final sent = backend.listings.tagRequests;
-      Future<void> send(ApiErrorCode refusedWith) async {
+      Future<void> send(ApiErrorCode refusedWith, {String? says}) async {
         backend.listings.refuseNextTag = ApiException(refusedWith);
         await _tap(tester, find.text('Send my interest'));
+        if (says != null) expect(find.text(says), findsOneWidget);
         // Let the error toast leave, so it never covers the button.
         await tester.pump(const Duration(seconds: 5));
         await tester.pumpAndSettle();
@@ -153,7 +154,10 @@ void main() {
 
       // The form changed: a new request, so a new key.
       await _tap(tester, find.widgetWithText(BmChip, 'Call'));
-      await send(ApiErrorCode.conflict);
+      await send(
+        ApiErrorCode.conflict,
+        says: 'This request was already sent with different details. Please start it again.',
+      );
       expect(sent[2].shareCall, isTrue);
       expect(sent[2].idempotencyKey, isNot(sent[1].idempotencyKey));
       // The server refused that key as already used with other details: the
@@ -498,7 +502,7 @@ void main() {
 
     // The server refused that key as used with other details: the screen says
     // so, stays on the form, and the next try is sent as a new request.
-    expect(find.text("This can't be done right now. Refresh and try again."), findsOneWidget);
+    expect(find.text('This request was already sent with different details. Please start it again.'), findsOneWidget);
     await pay(ApiErrorCode.network);
     expect(orders[4].idempotencyKey, isNot(orders[3].idempotencyKey));
   });

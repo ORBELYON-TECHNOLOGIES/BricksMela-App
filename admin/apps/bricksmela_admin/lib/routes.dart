@@ -29,6 +29,13 @@ abstract final class AdminRoutes {
   static const String audit = '/audit';
   static const String content = '/content';
 
+  /// Open-source licences: open to every signed-in staff member, outside the
+  /// sections. One package's notices are under it; the router declares
+  /// [licenceSegment] and reads its `package`.
+  static const String licences = '/licences';
+  static const String licenceSegment = ':package';
+  static String licence(String package) => '$licences/${Uri.encodeComponent(package)}';
+
   /// Whether [location] is [section] itself or a screen inside it. Matched by
   /// whole path segments: '/prices' never matches '/prices-old'.
   static bool within(String location, String section) => location == section || location.startsWith('$section/');

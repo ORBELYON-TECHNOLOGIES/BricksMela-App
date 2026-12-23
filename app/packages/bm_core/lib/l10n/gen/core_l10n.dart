@@ -355,6 +355,12 @@ abstract class CoreL10n {
   /// **'This can\'t be done right now. Refresh and try again.'**
   String get errConflict;
 
+  /// No description provided for @errSentDifferently.
+  ///
+  /// In en, this message translates to:
+  /// **'This request was already sent with different details. Please start it again.'**
+  String get errSentDifferently;
+
   /// No description provided for @offlineTitle.
   ///
   /// In en, this message translates to:
@@ -588,6 +594,30 @@ abstract class CoreL10n {
   /// In en, this message translates to:
   /// **'{kind, select, pincode{PIN code} locality{Locality} city{City} landmark{Landmark} area{Area} district{District} state{State} other{Place}}'**
   String placeKindLabel(String kind);
+
+  /// No description provided for @licencesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Open-source licences'**
+  String get licencesTitle;
+
+  /// No description provided for @licencesIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'BricksMela is built with the free software and fonts listed here. Choose one to read its licence.'**
+  String get licencesIntro;
+
+  /// No description provided for @licencesDataCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'PIN code data: Department of Posts, Government of India, from the Open Government Data Platform India (data.gov.in), under the Government Open Data Licence - India.'**
+  String get licencesDataCredit;
+
+  /// No description provided for @licenceCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 licence} other{{count} licences}}'**
+  String licenceCount(int count);
 }
 
 class _CoreL10nDelegate extends LocalizationsDelegate<CoreL10n> {

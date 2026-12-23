@@ -136,6 +136,7 @@ class _TagBodyState extends ConsumerState<_TagBody> {
     setState(() => _showErrors = !valid);
     if (_busy || !valid) return;
     final l = ListingL10n.of(context);
+    final core = context.core;
     // A tenant's number is verified before it is first shared (BR-33).
     if (!await WhatsAppVerification.ensure(context, ref) || !mounted) return;
     setState(() => _busy = true);
@@ -144,7 +145,7 @@ class _TagBodyState extends ConsumerState<_TagBody> {
     if (_keyFor != null && _keyFor != details) _idempotencyKey = newIdempotencyKey();
     _keyFor = details;
     final listings = ref.read(apiProvider).listings;
-    final tag = await guarded(context, () async {
+    final tag = await guarded<TagInfo?>(context, () async {
       try {
         return await listings.tag(
           TagRequest(
@@ -157,10 +158,12 @@ class _TagBodyState extends ConsumerState<_TagBody> {
           ),
         );
       } on ApiException catch (e) {
-        // The server holds this key with other details: send the next try
-        // as a new request. The message is shown by [guarded].
-        if (e.code == ApiErrorCode.conflict) _idempotencyKey = newIdempotencyKey();
-        rethrow;
+        if (e.code != ApiErrorCode.conflict) rethrow;
+        // The server holds this key with other details: say exactly that,
+        // and send the next try as a new request.
+        _idempotencyKey = newIdempotencyKey();
+        if (mounted) BmToast.show(context, core.errSentDifferently, tone: BmTone.error);
+        return null;
       }
     });
     if (!mounted) return;
