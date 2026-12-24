@@ -52,6 +52,16 @@ identifiers, never secrets:
 A build without its API address shows an "App not configured" screen instead
 of calling the wrong server.
 
+The public app also needs its Firebase project (App Check and push
+notifications): download `google-services.json` for the Android app
+`com.bricksmela.app` from the Firebase console (Project settings, General,
+Your apps) into `apps/bricksmela/android/app/`. It is never committed. A
+build without it shows the same "App not configured" screen. A release build
+proves itself to the server with Play Integrity, so its signing certificate
+(SHA-256) must be registered for the app in the Firebase console, App Check.
+A debug build prints an App Check debug token on first start; register it
+under App Check, Manage debug tokens, to call the live server from it.
+
 ## Commands
 
 Run from this folder unless noted.

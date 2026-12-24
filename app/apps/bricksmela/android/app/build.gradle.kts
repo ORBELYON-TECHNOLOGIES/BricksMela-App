@@ -64,3 +64,13 @@ android {
 flutter {
     source = "../.."
 }
+
+// The Firebase project (App Check and push) is read from google-services.json,
+// downloaded from the Firebase console for the Android app com.bricksmela.app.
+// A build without the file compiles and then stops at its "not configured"
+// screen instead of calling the server.
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+} else {
+    logger.warn("android/app/google-services.json is missing: this build has no Firebase project.")
+}

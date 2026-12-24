@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:ui' show PlatformDispatcher;
 
 import 'package:bm_account/bm_account.dart';
+import 'package:bm_api/bm_api.dart';
 import 'package:bm_auth/bm_auth.dart';
 import 'package:bm_core/bm_core.dart';
 import 'package:bm_design/bm_design.dart';
@@ -17,10 +18,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'l10n/gen/app_l10n.dart';
+import 'push.dart';
 import 'router.dart';
 
 const int _imageCacheBytes = 48 << 20;
 const int _imageCacheEntries = 160;
+
+/// Where the phone keeps the address its push messages are sent to.
+const String _pushAddressKey = 'push.address';
 
 /// Starts the app with the given backend wiring. Production and
 /// verification builds differ only in the overrides they pass.
@@ -60,10 +65,29 @@ class _BricksMelaAppState extends ConsumerState<BricksMelaApp> {
   bool _orientationSet = false;
   final GlobalKey<ScaffoldMessengerState> _messenger = GlobalKey<ScaffoldMessengerState>();
   StreamSubscription<void>? _sessionEnded;
+  PushCoordinator? _push;
+  ProviderSubscription<String?>? _signedInUser;
 
   @override
   void initState() {
     super.initState();
+    final source = ref.read(pushSourceProvider);
+    if (source != null) {
+      final prefs = ref.read(sharedPreferencesProvider);
+      final push = _push = PushCoordinator(
+        source: source,
+        register: (address) => ref.read(apiProvider).account.registerDevice(address),
+        saved: prefs.getString(_pushAddressKey),
+        save: (address) => unawaited(prefs.setString(_pushAddressKey, address)),
+        onReceived: _showPush,
+        onOpened: (message, {required launch}) => unawaited(_openPush(message, launch: launch)),
+      )..start();
+      _signedInUser = ref.listenManual(
+        currentUserProvider.select((user) => user?.id),
+        (_, id) => id == null ? push.signedOut() : unawaited(push.signedIn()),
+        fireImmediately: true,
+      );
+    }
     // A session can end without the user signing out: a third device signed
     // in, or the account was suspended. Say so, rather than silently showing
     // the guest app (AUTH-05).
@@ -74,9 +98,43 @@ class _BricksMelaAppState extends ConsumerState<BricksMelaApp> {
     });
   }
 
+  /// A message that arrived while the app is open: Android shows nothing
+  /// for it, so the app does.
+  void _showPush(PushMessage message) {
+    final messenger = _messenger.currentState;
+    final text = [message.title, message.body].where((part) => part.isNotEmpty).join('\n');
+    if (messenger == null || !messenger.mounted || text.isEmpty) return;
+    BmToast.showOn(messenger, text);
+  }
+
+  /// Opens the screen a tapped message is about. A tap that started the app
+  /// makes that screen the first one, as a link does; a tap while the app
+  /// was in the background opens it over the screen the user was on.
+  Future<void> _openPush(PushMessage message, {required bool launch}) async {
+    final AppUser? user;
+    try {
+      // The session is restored first, so the screen is chosen for the
+      // person the message was sent to.
+      user = await ref.read(sessionProvider.future);
+    } on Exception {
+      return;
+    }
+    if (!mounted || user == null) return;
+    final location = pushLocation(message.data, user.role);
+    if (location == null) return;
+    final router = ref.read(routerProvider);
+    if (launch || pushTabs.contains(location)) {
+      router.go(location);
+    } else {
+      unawaited(router.push(location));
+    }
+  }
+
   @override
   void dispose() {
     _sessionEnded?.cancel();
+    _signedInUser?.close();
+    _push?.dispose();
     super.dispose();
   }
 

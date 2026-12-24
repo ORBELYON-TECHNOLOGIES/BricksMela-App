@@ -13,5 +13,5 @@
   "updateTitle": "Update BricksMela",
   "updateBody": "This version is no longer supported. Please update to continue.",
   "configMissingTitle": "App not configured",
-  "configMissingBody": "This build has no API address. Build it with --dart-define=BM_API_BASE_URL=https://api.bricksmela.com/v1"
+  "configMissingBody": "This build has no API address or no Firebase project. Build it with --dart-define=BM_API_BASE_URL=https://api.bricksmela.com/v1 and with android/app/google-services.json in place."
 }

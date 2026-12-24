@@ -703,6 +703,11 @@ class FakeAccount implements AccountApi {
       NotificationPrefs(enabled: NotificationType.values.toSet(), promotional: false);
   @override
   Future<NotificationPrefs> saveNotificationPrefs(NotificationPrefs prefs) async => prefs;
+
+  /// The push addresses the app registered, in order.
+  final List<String> pushTokens = [];
+  @override
+  Future<void> registerDevice(String pushToken) async => pushTokens.add(pushToken);
   @override
   Future<List<FaqArticle>> faq({String query = ''}) async => const [
     FaqArticle(

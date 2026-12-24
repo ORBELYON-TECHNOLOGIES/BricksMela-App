@@ -172,7 +172,7 @@ abstract class AppL10n {
   /// No description provided for @configMissingBody.
   ///
   /// In en, this message translates to:
-  /// **'This build has no API address. Build it with --dart-define=BM_API_BASE_URL=https://api.bricksmela.com/v1'**
+  /// **'This build has no API address or no Firebase project. Build it with --dart-define=BM_API_BASE_URL=https://api.bricksmela.com/v1 and with android/app/google-services.json in place.'**
   String get configMissingBody;
 }
 

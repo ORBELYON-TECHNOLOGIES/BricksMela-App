@@ -49,5 +49,5 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get configMissingBody =>
-      'This build has no API address. Build it with --dart-define=BM_API_BASE_URL=https://api.bricksmela.com/v1';
+      'This build has no API address or no Firebase project. Build it with --dart-define=BM_API_BASE_URL=https://api.bricksmela.com/v1 and with android/app/google-services.json in place.';
 }

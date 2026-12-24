@@ -225,6 +225,11 @@ abstract interface class AccountApi {
   Future<NotificationPrefs> notificationPrefs();
   Future<NotificationPrefs> saveNotificationPrefs(NotificationPrefs prefs);
 
+  /// Registers the address push messages for this install are sent to (its
+  /// Firebase Installation ID) for the signed-in session (NOTIF-01). The
+  /// server keeps one per session and forgets it when the session ends.
+  Future<void> registerDevice(String pushToken);
+
   Future<List<FaqArticle>> faq({String query = ''});
   Future<List<SupportTicket>> tickets();
 

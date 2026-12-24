@@ -623,6 +623,10 @@ class HttpAccountApi implements AccountApi {
       prefsFromJson(await _c.patch('/me/notifications', body: prefsToJson(prefs)));
 
   @override
+  Future<void> registerDevice(String pushToken) =>
+      _c.post('/me/devices', body: {'pushToken': pushToken, 'platform': 'android'});
+
+  @override
   Future<List<FaqArticle>> faq({String query = ''}) async =>
       listOf((await _c.get('/help/faq', query: {'q': query}, auth: false))['items'], faqFromJson);
 

@@ -141,7 +141,7 @@ void main() {
   });
 
   test('a subscribed tenant: details, Show number, favourites, saved searches, Tag, review, plans', () async {
-    final (api, _) = _api();
+    final (api, server) = _api();
     final user = await api.auth.signInWithCode('tina@example.com', '123456');
     expect(user.role, UserRole.tenant);
     expect(user.email, 'tina@example.com');
@@ -202,6 +202,12 @@ void main() {
     expect(order.checkout?.sandbox, isFalse);
     expect(order.breakdown.basePaise + order.breakdown.gstPaise, 11800);
     await api.account.notificationPrefs();
+    // The push address goes to the server as the backend's handler reads it
+    // (identity handleDevice: pushToken, platform); the answer has no body.
+    server.replace['POST /me/devices'] = <String, Object?>{};
+    await api.account.registerDevice('installation-1');
+    expect(server.requests.last.path, '/me/devices');
+    expect(server.requests.last.data, {'pushToken': 'installation-1', 'platform': 'android'});
     final ticket = await api.account.createTicket(
       const TicketCategory(code: 'other', label: 'Other'),
       'How do I change my plan?',

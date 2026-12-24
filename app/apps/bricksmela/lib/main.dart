@@ -11,9 +11,14 @@ import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
+import 'firebase.dart';
 import 'payments.dart';
+import 'push.dart';
 import 'response_cache.dart';
 
+/// The Firebase project (App Check and push) comes from
+/// android/app/google-services.json, downloaded from the Firebase console.
+///
 /// Build configuration, supplied with `--dart-define` (never hard-coded):
 ///
 /// * `BM_API_BASE_URL`: the API, e.g. `https://api.bricksmela.com/v1`.
@@ -27,12 +32,14 @@ Future<void> main() async {
   final uri = Uri.tryParse(_apiBaseUrl);
   // Only HTTPS is accepted: tokens and personal data never travel in clear.
   if (uri == null || uri.scheme != 'https' || uri.host.isEmpty) return runApp(const ConfigMissingApp());
+  if (!await startFirebase()) return runApp(const ConfigMissingApp());
 
   final info = await PackageInfo.fromPlatform();
   final version = '${info.version}+${info.buildNumber}';
   final client = ApiClient(
     config: ApiConfig(baseUrl: _apiBaseUrl, clientVersion: version, installId: await _installId()),
     tokens: SecureTokenStore(),
+    appCheck: appCheckToken,
     cache: FileResponseCache(getApplicationCacheDirectory),
   );
 
@@ -40,6 +47,7 @@ Future<void> main() async {
     apiProvider.overrideWithValue(createHttpApi(client)),
     sessionExpiredProvider.overrideWithValue(client.sessionExpired),
     paymentGatewayProvider.overrideWithValue(StorePaymentGateway()),
+    pushSourceProvider.overrideWithValue(const FirebasePush()),
     appVersionProvider.overrideWithValue(version),
     if (_googleServerClientId.isNotEmpty) googleIdTokenProvider.overrideWithValue(_googleIdToken),
   ]);

@@ -1,5 +1,8 @@
 package com.bricksmela.app
 
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.os.Bundle
 import android.view.WindowManager
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
@@ -11,6 +14,16 @@ import io.flutter.plugin.common.MethodChannel
  * are open and cleared when they close, so other screens allow screenshots.
  */
 class MainActivity : FlutterActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        // The channel push notifications arrive on; the manifest names it.
+        // Creating it again changes nothing, and what the user set for it in
+        // the phone's settings is kept.
+        getSystemService(NotificationManager::class.java).createNotificationChannel(
+            NotificationChannel(UPDATES_CHANNEL, getString(R.string.updates_channel), NotificationManager.IMPORTANCE_DEFAULT),
+        )
+    }
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, SECURE_SCREEN_CHANNEL)
@@ -31,5 +44,6 @@ class MainActivity : FlutterActivity() {
 
     private companion object {
         const val SECURE_SCREEN_CHANNEL = "com.bricksmela/secure_screen"
+        const val UPDATES_CHANNEL = "updates"
     }
 }
